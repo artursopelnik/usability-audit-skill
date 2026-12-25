@@ -1,0 +1,11 @@
+{
+  "name": "usability-audit",
+  "version": "1.0.0",
+  "description": "Usability audit for websites and web apps: first click, ISO 9241-110 interaction principles and evidence for every finding.",
+  "author": {
+    "name": "Artur Sopelnik",
+    "url": "https://artursopelnik.de"
+  },
+  "repository": "https://github.com/artursopelnik/usability-audit-skill",
+  "license": "MIT"
+}
