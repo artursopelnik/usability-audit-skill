@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Prüft eine bestehende Website darauf, ob sich Besucher ohne Nachdenken zurechtfinden. Menschzentriert, vom Besucher und seinem Anliegen über den ersten Klick bis zu belegten Befunden. Fester Kern sind die sieben Interaktionsprinzipien aus ISO 9241-110, dazu je nach Seite ein Aufsatz für Formulare und Programme, für Zahlen und Übersichten oder für Shops. Verwenden bei UX-Audit, heuristischer Evaluierung, Usability-Inspektion, "findet man sich zurecht", "warum meldet sich niemand" oder einem Menü, das niemand versteht. Ersetzt keinen Test mit echten Nutzern.
+description: Prüft eine bestehende Website darauf, ob sich Besucher ohne Nachdenken zurechtfinden. Menschzentriert, vom Besucher und seinem Anliegen über fehlende Wörter im Menü bis zu belegten Befunden. Fester Kern sind die sieben Interaktionsprinzipien aus ISO 9241-110, dazu je nach Seite ein Aufsatz für Formulare und Programme, für Zahlen und Übersichten oder für Shops. Verwenden bei UX-Audit, heuristischer Evaluierung, Usability-Inspektion, "findet man sich zurecht", "warum meldet sich niemand" oder einem Menü, das niemand versteht. Ersetzt keinen Test mit echten Nutzern.
 license: MIT
 ---
 
@@ -23,17 +23,21 @@ Zwei bis drei Besuchergruppen in je einem Satz: wer, auf welchem Gerät, in welc
 ## 2. Anliegen: Was wollen sie erledigen?
 Die drei bis fünf häufigsten Aufgaben, als Aufgabe des Besuchers und nicht als Funktion der Website. „Herausfinden, ob die auch kleine Aufträge machen“, nicht „Leistungsseite ansehen“. **Kontakt aufnehmen gehört immer dazu**, oft auch Preis, Öffnungszeiten, Anfahrt und die Frage, wer dahintersteckt.
 
-## 3. Erster Klick: Steht das gesuchte Wort da?
-Lies nur die Beschriftungen in Menü und Fuß, ohne den Rest der Seite. Für jede Aufgabe:
-1. Welches Wort würde diese Person suchen?
-2. Steht genau dieses Wort da?
-3. Wo würde sie zuerst tippen, und führt das zum Ziel?
+## 3. Fehlende Wörter: Steht das gesuchte Wort da?
+**Bevor du das Menü ansiehst**, notier für jede Aufgabe das eine oder die zwei Wörter, die diese Person suchen würde. Hast du die Seite schon gesehen, nimm die Wörter aus der Aufgabe, nicht aus dem Menü. Lies dann nur die Beschriftungen in Menü und Fuß:
+1. Steht das Wort da, oder ein Synonym, das diese Person klar versteht? „Kontakt aufnehmen“ zählt für „Kontakt“.
+2. Wenn nicht: Welche Beschriftung würde sie stattdessen versuchen, und führt die zum Ziel?
 
-Ein Knopf mit anderem Namen ersetzt das gesuchte Wort nicht. „Entwurf anfragen“ hilft niemandem, der „Kontakt“ sucht und nur eine Frage hat. Prüf auch Adressen, die Leute eintippen, etwa `/kontakt`.
+Ein Knopf mit anderem Zweck ersetzt das fehlende Wort nicht. „Entwurf anfragen“ hilft niemandem, der „Kontakt“ sucht und nur eine Frage hat. Prüf auch Adressen, die Leute eintippen, etwa `/kontakt`.
 
-Geh danach jede Aufgabe bis zum Ende durch, am Handy und am Computer. Jede Stelle, an der du raten musst, ist ein Befund.
+Menü und Fuß kommen zuerst, weil sie zeigen, was die Website anbietet, und ein fehlendes Wort auf einer vollen Seite leicht untergeht. Links und Knöpfe im Inhalt zählen in Schritt 4. Findet man den Weg dort ohne Raten, senk die Schwere oder streich den Befund und nenn den Grund.
 
-## 4. Durchgang: Kern und Aufsatz
+Das ist eine Prüfung durch Fachleute, angelehnt an den Cognitive Walkthrough. Es ist kein First-Click-Test, dafür braucht es echte Nutzer.
+
+## 4. Jede Aufgabe bis zum Ende durchgehen
+Am Handy und am Computer, von der ganzen Seite aus, wie Besucher sie sehen, nicht nur vom Menü. Jede Stelle, an der du raten musst, ist ein Befund. Hör auf, bevor etwas abgeschickt, gebucht oder gekauft wird.
+
+## 5. Sieben Prinzipien und Aufsatz
 Lies [references/prinzipien.md](references/prinzipien.md) und beurteile **immer alle sieben** Prinzipien: gut, teilweise, fehlt oder offen, je mit Beleg.
 
 Nimm dann den Aufsatz dazu, der zur Seite passt:
@@ -46,7 +50,7 @@ Nimm dann den Aufsatz dazu, der zur Seite passt:
 
 Höchstens zwei, und nur für die Seiten, die es betrifft. Eine Firmenwebsite mit kurzem Kontaktformular braucht keinen. Nenn im Bericht, welchen du genommen hast und warum. Aus den Aufsätzen entstehen Befunde, keine zweite Liste mit Noten. Trifft eine Frage dasselbe wie ein Prinzip, zählt es einmal.
 
-## 5. Befunde
+## 6. Befunde
 Jeder Befund nennt:
 - **Ort**: Seite, Bildschirm, Element
 - **Beobachtung**: was da ist oder fehlt, in einem Satz
@@ -74,7 +78,8 @@ Was zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
 ## Quellen
 Eigene Zusammenfassung und eigene Prüffragen auf Grundlage von:
 - UXQB e.V., CPUX-F Curriculum, Version 4.01 DE, 9. Januar 2023, www.uxqb.org
-- ISO 9241-110 (Interaktionsprinzipien) und ISO 9241-210 (Menschzentrierte Gestaltung)
+- ISO 9241-110 (Interaktionsprinzipien), ISO 9241-112 (Darstellung von Informationen) und ISO 9241-210 (Menschzentrierte Gestaltung)
+- Cathleen Wharton, John Rieman, Clayton Lewis und Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, als Anregung für Schritt 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
 - Jakob Nielsen, 10 Usability Heuristics for User Interface Design, www.nngroup.com, nur als Querverweis

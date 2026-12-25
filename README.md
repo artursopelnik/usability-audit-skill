@@ -10,7 +10,7 @@
 <p align="center">
   <b>Can people find their way around your website?</b><br>
   A skill for AI agents that starts with your visitors, not with a checklist.<br>
-  First click, seven ISO principles, evidence for every finding.
+  Missing words, seven ISO principles, evidence for every finding.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/first-click.png" alt="Two phone menus of the same website. Before: a red box marks that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item." width="900">
+  <img src="docs/images/missing-words.png" alt="Two phone menus of the same website. Before: a red box marks that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item." width="900">
 </p>
 
 ## Why this exists
@@ -83,9 +83,11 @@ It covers six parts:
 
 **2. Tasks.** What they want to get done, in their words. Getting in touch is always on the list.
 
-**3. First click.** Only the labels in the menu and footer. Is the word there that this person looks for?
+**3. Missing words.** The agent writes down the word a visitor would look for before it opens the menu. Then it reads only the labels in the menu and footer: is the word there, or a clear synonym? This is an expert check, not a first-click test. Nobody clicks here.
 
-**4. Walkthrough.** The core is always the same. An add-on joins only if the page needs it.
+**4. Every task to the end.** On phone and desktop, starting from the whole page. Every place where you have to guess is a finding.
+
+**5. Principles.** The core is always the same. An add-on joins only if the page needs it.
 
 | | When | Based on |
 |---|---|---|
@@ -94,7 +96,7 @@ It covers six parts:
 | **Data** | dashboards, reports, calculators | inspired by Gerhardt-Powals |
 | **Shop** | cart and checkout | our own questions |
 
-**5. Findings.** Each one with place, consequence, evidence, cause and a suggestion. "User error" is never the cause.
+**6. Findings.** Each one with place, consequence, evidence, cause and a suggestion. "User error" is never the cause.
 
 ## Where the questions come from
 
@@ -119,6 +121,10 @@ The mapping is ours and a reading aid. Many findings touch more than one princip
 - **Forms and apps** follow Ben Shneiderman's eight golden rules: consistency, usability for everyone, feedback, a clear end, error prevention, undo, control, and little to remember. They fit where people do something step by step.
 - **Data** takes its idea from Jill Gerhardt-Powals: the page should do the thinking work, such as calculating and comparing, so that people do not have to.
 - **Shop** has our own questions from practice. For research, we point to the [Baymard Institute](https://baymard.com/blog). Its content is protected, so none of it is in here.
+
+**The missing words: our own step, inspired by the cognitive walkthrough.** That method asks, step by step, whether people will notice the right action and connect it with what they want. We ask it first about the menu and footer, because there you can see what is not on offer.
+
+**One question from the sister standard.** ISO 9241-112 is about presenting information. From it we took the question whether something distracts from the task.
 
 **Before all that: human-centred design.** Context of use and tasks come first because ISO 9241-210 and the UXQB curriculum start there. You cannot judge a page without knowing who uses it, and for what.
 
@@ -165,7 +171,8 @@ Issues and pull requests are welcome, above all real cases: a problem people ran
 The questions and examples are our own wording. They are based on:
 
 - UXQB e.V., [CPUX-F Curriculum](https://www.uxqb.org/public/documents/CPUX-F_DE_Curriculum.pdf) (German), version 4.01
-- ISO 9241-110 and ISO 9241-210
+- ISO 9241-110, ISO 9241-112 and ISO 9241-210
+- Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994
 - Ben Shneiderman, [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/~ben/goldenrules.html)
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
 - Jakob Nielsen, [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), as a cross reference

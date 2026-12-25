@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are in the menu (first click), then walks the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
+description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
 license: MIT
 ---
 
@@ -27,17 +27,21 @@ Describe two or three visitor groups in one sentence each: who, which device, wh
 ## 2. Tasks: what do they want to get done?
 List the three to five most common tasks from the visitor's point of view, not as features of the site. "Find out whether they take small jobs", not "view services page". **Getting in touch is always one of them.** Price, opening hours, directions and who is behind the site often are too.
 
-## 3. First click: is the word they look for there?
-Read only the labels in the menu and the footer, without the rest of the page. For each task:
-1. Which word would this person look for?
-2. Is exactly that word there?
-3. Where would they click first, and does that lead to the goal?
+## 3. Missing words: is the word they look for there?
+**Before you open the menu**, write down for each task the one or two words this person would look for. If you have already seen the page, take the words from the task, not from the menu. Then read only the labels in the menu and the footer:
+1. Is the word there, or a synonym this person would clearly understand? "Get in touch" counts for "Contact".
+2. If not, which label would they try instead, and does it lead to the goal?
 
-A button with another name does not replace the missing word. "Request a draft" does not help someone who looks for "Contact" and only has a question. Also check addresses people type in, such as `/contact`.
+A button with another purpose does not replace the missing word. "Request a draft" does not help someone who looks for "Contact" and only has a question. Also check addresses people type in, such as `/contact`.
 
-Then walk every task to the end, on phone and desktop. Every place where you have to guess is a finding. Stop before anything is sent, booked or bought.
+Menu and footer come first because they show what the site offers, and a missing word is easy to overlook on a full page. Links and buttons in the content count in step 4. If a visitor finds the way there without guessing, lower the severity or drop the finding, and say why.
 
-## 4. Walkthrough: core and add-on
+This is an expert check, inspired by the cognitive walkthrough. It is not a first-click test, which needs real users.
+
+## 4. Walk every task to the end
+On phone and desktop, starting from the whole page as visitors see it, not only from the menu. Every place where you have to guess is a finding. Stop before anything is sent, booked or bought.
+
+## 5. Seven principles and add-on
 Read [references/principles.md](references/principles.md) and judge **all seven** principles every time: good, partly, missing or open, each with evidence.
 
 Then take the add-on that fits the page:
@@ -50,7 +54,7 @@ Then take the add-on that fits the page:
 
 Two at most, and only for the pages they concern. A company website with a short contact form needs none. Say in the report which one you took and why. Add-ons produce findings, not a second list of grades. If a question hits the same thing as a principle, it counts once.
 
-## 5. Findings
+## 6. Findings
 Each finding names:
 - **Place**: page, screen, element
 - **Observation**: what is there or missing, in one sentence
@@ -78,7 +82,8 @@ What to fix first is decided by whoever knows the business and its goals.
 ## Sources
 Own summary and own questions, based on:
 - UXQB e.V., CPUX-F Curriculum, version 4.01, www.uxqb.org
-- ISO 9241-110 (interaction principles) and ISO 9241-210 (human-centred design)
+- ISO 9241-110 (interaction principles), ISO 9241-112 (presentation of information) and ISO 9241-210 (human-centred design)
+- Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, as inspiration for step 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
 - Jakob Nielsen, 10 Usability Heuristics for User Interface Design, www.nngroup.com, as a cross reference only

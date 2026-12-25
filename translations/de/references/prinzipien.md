@@ -3,7 +3,7 @@
 Prinzipien nach ISO 9241-110, Namen nach dem CPUX-F Curriculum des UXQB. Fragen und Beispiele sind eigene Formulierungen für Websites. Der Querverweis hilft allen, die mit den zehn Heuristiken von Jakob Nielsen arbeiten. Er ist eine Lesehilfe, viele Befunde berühren mehrere Prinzipien.
 
 ## 1. Aufgabenangemessenheit
-Kommt man ohne Umweg zu dem, was man erledigen will, oder stehen überflüssige Schritte, Texte und Knöpfe im Weg?
+Kommt man ohne Umweg zu dem, was man erledigen will, oder stehen überflüssige Schritte, Texte und Knöpfe im Weg? Lenkt etwas von der Aufgabe ab, etwa Bewegung, Pop-ups oder mehrere Elemente, die alle die Hauptsache sein wollen? (Ablenkungsfreiheit, nach ISO 9241-112)
 
 Gut: Die Telefonnummer lässt sich am Handy direkt antippen. Jeder Bildschirm hat eine Hauptsache.
 

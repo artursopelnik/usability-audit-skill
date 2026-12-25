@@ -3,7 +3,7 @@
 Principles from ISO 9241-110. Questions and examples are our own wording for websites. The cross reference helps everyone who works with Jakob Nielsen's ten heuristics. It is a reading aid, and many findings touch more than one principle.
 
 ## 1. Suitability for the user's tasks
-Can people do what they came for without detours, or are extra steps, texts and buttons in the way?
+Can people do what they came for without detours, or are extra steps, texts and buttons in the way? Does anything pull attention away from the task, such as motion, pop-ups or several elements competing to be the main thing? (freedom from distraction, after ISO 9241-112)
 
 Good: the phone number can be tapped on a phone. Every screen has one main thing.
 

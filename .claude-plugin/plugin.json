@@ -1,7 +1,7 @@
 {
   "name": "usability-audit",
-  "version": "1.2.0",
-  "description": "Usability audit for websites and web apps: first click, ISO 9241-110 interaction principles and evidence for every finding.",
+  "version": "1.3.0",
+  "description": "Usability audit for websites and web apps: missing words, ISO 9241-110 interaction principles and evidence for every finding.",
   "author": {
     "name": "Artur Sopelnik",
     "url": "https://artursopelnik.de"
