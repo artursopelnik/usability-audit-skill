@@ -37,13 +37,15 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 ## Findings at a glance
 
-| No. | Severity | Finding | Place | Evidence |
-|---|---|---|---|---|
-| 1 | 🟠 3 | [request, under 80 characters] | [page, element] | seen / measured |
+| No. | Severity | Effort | Finding | Place | Evidence |
+|---|---|---|---|---|---|
+| 1 | 🟠 3 | small / medium / large | [request, under 80 characters] | [page, element] | seen / measured |
 
 ## Findings in detail
 
 ### 1. [same title as in the table]
+
+[Marked screenshot, if there is one. The alt text says what is marked.]
 
 - **Place:** [page, screen, element]
 - **Observation:** [what is there or missing]
@@ -51,6 +53,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 - **Evidence:** [exact label, measured value or screenshot. For a missing word: the expected word and its source, marked as an assumption if it is one]
 - **Cause:** [why people get stuck, if you can tell]
 - **Suggestion:** [smallest change, and how to check that it worked]
+- **Effort:** [small, medium or large, and what it depends on]
 - **Principle:** [number and name, plus the add-on if it produced the finding]
 
 ## The seven principles
@@ -73,5 +76,5 @@ Add-on: [which one and why, or "none" and why]
 
 - [what you could not check, and what only a test with real users can answer]
 
-Severity is an estimate. What to fix first is decided by whoever knows the business and its goals.
+Severity and effort are estimates. What to fix first is decided by whoever knows the business and its goals.
 ```

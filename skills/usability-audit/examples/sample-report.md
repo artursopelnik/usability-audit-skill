@@ -21,15 +21,17 @@
 
 ## Findings at a glance
 
-| No. | Severity | Finding | Place | Evidence |
-|---|---|---|---|---|
-| 1 | 🔴 4 | Make the emergency number tappable | Emergency page, header picture | seen |
-| 2 | 🟠 3 | Name the contact page "Contact" | Menu, all pages | seen |
-| 3 | 🟡 2 | Say when an answer will come | Contact page, after the form | seen |
+| No. | Severity | Effort | Finding | Place | Evidence |
+|---|---|---|---|---|---|
+| 1 | 🔴 4 | small | Make the emergency number tappable | Emergency page, header picture | seen |
+| 2 | 🟠 3 | small | Name the contact page "Contact" | Menu, all pages | seen |
+| 3 | 🟡 2 | small | Say when an answer will come | Contact page, after the form | seen |
 
 ## Findings in detail
 
 ### 1. Make the emergency number tappable
+
+<img src="images/emergency-marked.png" alt="Emergency page on a phone. Mark 1 is on the phone number in the header picture." width="360">
 
 - **Place:** Emergency page on the phone, header picture
 - **Observation:** The number is part of the picture. There is no text and no link.
@@ -37,9 +39,12 @@
 - **Evidence:** Tapped at 390 px, nothing happens. The page has no `tel:` link.
 - **Cause:** The number was placed in the picture as decoration, not as something to use.
 - **Suggestion:** Put a button "Call now" with the number as text below the headline. Check: open the page on a phone and start the call with one tap.
+- **Effort:** small, one button on one page. The code was not checked.
 - **Principle:** 1, suitability for the user's tasks
 
 ### 2. Name the contact page "Contact"
+
+<img src="images/menu-marked.png" alt="Open menu on a phone. Mark 2 is a dashed box with the word Contact next to Project start." width="360">
 
 - **Place:** Main menu and footer, all pages
 - **Observation:** The menu says "Project start". The word "Contact" does not appear anywhere.
@@ -47,6 +52,7 @@
 - **Evidence:** Labels in the menu: Services, Prices, Emergency, About us, Project start. Expected word: "Contact". Source: the owner, callers often ask where to find the contact page.
 - **Cause:** The label describes what the company hopes for, not what the visitor is looking for.
 - **Suggestion:** Rename the menu item to "Contact" and leave the page as it is. Check: ask someone who does not know the site where they would click with a question.
+- **Effort:** small, one label in the menu and footer. The code was not checked.
 - **Principle:** 3, conformity with user expectations
 
 ### 3. Say when an answer will come
@@ -57,6 +63,7 @@
 - **Evidence:** Screenshot from the owner. The form was not submitted during the audit.
 - **Cause:** Missing feedback about the next step.
 - **Suggestion:** Add one sentence about who answers and by when. The company has to be able to keep it. Check: count how many people call to ask whether their message arrived.
+- **Effort:** small, one sentence. The code was not checked.
 - **Principle:** 2, self-descriptiveness
 
 ## The seven principles
@@ -87,4 +94,4 @@ Add-on: none. The contact form has three fields, and there is no booking, dashbo
 - How the form reacts to a wrong email address. Nothing was sent during the audit.
 - Whether people in a hurry notice the menu item "Emergency" at all. Only a test with real users can answer that.
 
-Severity is an estimate. What to fix first is decided by whoever knows the business and its goals.
+Severity and effort are estimates. What to fix first is decided by whoever knows the business and its goals.

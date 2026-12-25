@@ -37,13 +37,15 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 
 ## Befunde im Überblick
 
-| Nr. | Schwere | Befund | Ort | Beleg |
-|---|---|---|---|---|
-| 1 | 🟠 3 | [Aufforderung, unter 80 Zeichen] | [Seite, Element] | gesehen / gemessen |
+| Nr. | Schwere | Aufwand | Befund | Ort | Beleg |
+|---|---|---|---|---|---|
+| 1 | 🟠 3 | klein / mittel / groß | [Aufforderung, unter 80 Zeichen] | [Seite, Element] | gesehen / gemessen |
 
 ## Befunde im Einzelnen
 
 ### 1. [derselbe Titel wie in der Tabelle]
+
+[Markierter Screenshot, wenn es einen gibt. Der Alternativtext sagt, was markiert ist.]
 
 - **Ort:** [Seite, Bildschirm, Element]
 - **Beobachtung:** [was da ist oder fehlt]
@@ -51,6 +53,7 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 - **Beleg:** [genaue Beschriftung, Messwert oder Screenshot. Bei einem fehlenden Wort: das erwartete Wort und seine Quelle, Annahmen als Annahmen]
 - **Ursache:** [warum es hakt, wenn erkennbar]
 - **Vorschlag:** [kleinste Änderung, und woran man merkt, dass sie geholfen hat]
+- **Aufwand:** [klein, mittel oder groß, und wovon es abhängt]
 - **Prinzip:** [Nummer und Name, dazu der Aufsatz, falls er den Befund geliefert hat]
 
 ## Die sieben Prinzipien
@@ -73,5 +76,5 @@ Aufsatz: [welcher und warum, oder „keiner“ und warum]
 
 - [was nicht zu prüfen war, und was nur ein Test mit echten Nutzern klären kann]
 
-Die Schwere ist geschätzt. Was zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
+Schwere und Aufwand sind geschätzt. Was zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
 ```
