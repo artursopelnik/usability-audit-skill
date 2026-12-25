@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <sub>Our own website. The automated UX check said nothing. Then a person asked: "Where is the contact page?"</sub>
+  <sub>Our own website, a small company that people visit to get in touch. The automated UX check said nothing. Then a person asked: "Where is the contact page?"<br>In a web app or an internal tool, the same gap might not be a finding at all. It depends on who comes and what they want to do.</sub>
 </p>
 
 <p align="center">

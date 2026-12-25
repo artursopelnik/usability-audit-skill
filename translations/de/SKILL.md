@@ -25,7 +25,7 @@ Der häufigste Fehler dabei: Man prüft, ob das Vorhandene funktioniert, und üb
 Zwei bis drei Besuchergruppen in je einem Satz: wer, auf welchem Gerät, in welcher Situation, mit welchem Vorwissen. Beispiel: „Hausbesitzerin, abends am Handy, Wasserfleck an der Decke, kennt den Betrieb nicht.“ Quellen sind Angaben des Betriebs, Suchbegriffe und Besucherzahlen. Fehlen sie, triff Annahmen und kennzeichne sie.
 
 ## 2. Anliegen: Was wollen sie erledigen?
-Die drei bis fünf häufigsten Aufgaben, als Aufgabe des Besuchers und nicht als Funktion der Website. „Herausfinden, ob die auch kleine Aufträge machen“, nicht „Leistungsseite ansehen“. **Kontakt aufnehmen gehört immer dazu**, oft auch Preis, Öffnungszeiten, Anfahrt und die Frage, wer dahintersteckt.
+Die drei bis fünf häufigsten Aufgaben, als Aufgabe des Besuchers und nicht als Funktion der Website. „Herausfinden, ob die auch kleine Aufträge machen“, nicht „Leistungsseite ansehen“. Auf der Website einer Firma, die man beauftragen oder besuchen will, **gehört Kontakt aufnehmen fast immer dazu**, oft auch Preis, Öffnungszeiten, Anfahrt und die Frage, wer dahintersteckt. In einer Web-App oder einem internen Werkzeug oft nicht: Dort wollen die Leute ihre Arbeit erledigen und suchen Hilfe, wenn sie nicht weiterkommen. Ein fehlender „Kontakt“ ist nur dann ein Befund, wenn diese Besucher ihn brauchen.
 
 ## 3. Fehlende Wörter: Steht das gesuchte Wort da?
 Intuitiv wirkt eine Website, wenn man das Wort findet, das man schon im Kopf hat. Genau das prüft dieser Schritt.
@@ -79,6 +79,8 @@ Jeder Befund nennt:
 - **Schwere**, geschätzt: 1 kosmetisch, 2 klein, 3 groß, 4 verhindert die Aufgabe
 
 Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
+
+**Bewusste Entscheidungen sind keine Fehler.** Hat der Betreiber gesagt oder festgehalten, dass etwas so sein soll, etwa erst die Hilfeseiten und dann der Kontakt, führ es als Entscheidung auf und schreib dazu, was sie Besucher kostet, ohne Schwere und Vorschlag. Rate die Absicht nicht: Ist es nur vielleicht gewollt, bleibt es ein Befund, und die Frage danach kommt unter „Offen“.
 
 ### Markierte Screenshots, wenn es geht
 Hast du einen Screenshot der Stelle und kannst Python 3 ausführen, markier darauf die Befunde mit Schwere 3 und 4. [scripts/mark.py](scripts/mark.py) braucht keine Installation, das Format steht am Anfang der Datei. Die Nummern sind die der Befunde. Ein fehlendes Wort bekommt einen gestrichelten Kasten an der Stelle, wo es hingehört. Sieh dir jedes Ergebnis an: Sitzt eine Markierung falsch, korrigier sie einmal, und sitzt sie dann noch falsch, lass das Bild weg. Keine Screenshots mit persönlichen Daten nehmen. Auch ohne Bilder ist der Bericht vollständig.

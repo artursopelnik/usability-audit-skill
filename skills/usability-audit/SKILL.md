@@ -27,7 +27,7 @@ Write the report in the language the user writes in. Quote labels in their origi
 Describe two or three visitor groups in one sentence each: who, which device, which situation, what they already know. Example: "Homeowner, evening, on the phone, water stain on the ceiling, does not know the company." Use what the owner tells you, search terms and visitor numbers. If there is nothing, make assumptions and label them.
 
 ## 2. Tasks: what do they want to get done?
-List the three to five most common tasks from the visitor's point of view, not as features of the site. "Find out whether they take small jobs", not "view services page". **Getting in touch is always one of them.** Price, opening hours, directions and who is behind the site often are too.
+List the three to five most common tasks from the visitor's point of view, not as features of the site. "Find out whether they take small jobs", not "view services page". On the website of a company people want to hire or visit, **getting in touch is almost always one of them**, and price, opening hours, directions and who is behind the site often are too. In a web app or an internal tool it often is not: there people want to get their work done and, when stuck, look for help. A missing "Contact" is only a finding if these visitors need it.
 
 ## 3. Missing words: is the word they look for there?
 A site feels intuitive when people find the word they already have in mind. This step checks that.
@@ -80,7 +80,11 @@ Each finding names:
 - **Principle**: its number, plus the add-on if that produced the finding
 - **Severity**, estimated: 1 cosmetic, 2 minor, 3 major, 4 prevents the task
 
-The same flaw on every page is one finding, not ten. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason. A short list is a valid result.
+The same flaw on every page is one finding, not ten. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
+
+**Deliberate decisions are not flaws.** If the owner has told you or written down that something is meant to be this way, such as leading to help pages before contact, list it as a decision together with what it costs visitors, and leave out severity and suggestion. Do not guess the intent: if it only might be deliberate, keep the finding and ask in "Still open".
+
+A short list is a valid result.
 
 ### Marked screenshots, if you can
 If you have a screenshot of the place and can run Python 3, mark the findings of severity 3 and 4 on it. [scripts/mark.py](scripts/mark.py) needs no installation, and its header explains the format. The numbers are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.

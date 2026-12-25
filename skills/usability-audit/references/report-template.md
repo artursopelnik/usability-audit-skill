@@ -72,6 +72,10 @@ Add-on: [which one and why, or "none" and why]
 
 - [what, and why it can stay]
 
+## Deliberate decisions
+
+- [what the owner decided, how you know, and what it costs visitors. Leave this section out if there are none]
+
 ## Still open
 
 - [what you could not check, and what only a test with real users can answer]

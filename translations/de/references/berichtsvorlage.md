@@ -72,6 +72,10 @@ Aufsatz: [welcher und warum, oder „keiner“ und warum]
 
 - [was, und warum es bleiben kann]
 
+## Bewusste Entscheidungen
+
+- [was der Betreiber entschieden hat, woher du das weißt, und was es Besucher kostet. Gibt es keine, fällt der Abschnitt weg]
+
 ## Offen
 
 - [was nicht zu prüfen war, und was nur ein Test mit echten Nutzern klären kann]
