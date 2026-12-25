@@ -79,7 +79,7 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 | | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) | [EliaAlberti](https://github.com/EliaAlberti/ux-audit-skill) |
 |---|---|---|---|---|---|
 | Built on | ISO 9241-110, add-ons | Nielsen | Nielsen | Nielsen | 16 frameworks |
-| Visitor tasks | first step | no | yes, 5 to 7 | at least one full path | asks for the goal |
+| Checks what visitors want to get done | yes | no | yes | yes | yes |
 | **Looks for missing words** | **yes, own step** | no | no | no | no |
 | Evidence per finding | required | no | screenshot or reference | required | required |
 | Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
