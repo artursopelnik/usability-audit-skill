@@ -46,6 +46,8 @@ As a plugin in Claude Code:
 
 Or copy `skills/usability-audit` into `~/.claude/skills/`.
 
+**Update.** With the skills CLI, run `npx skills update`. In Claude Code, run `/plugin marketplace update usability-audit-skill`. A copied folder does not update itself.
+
 ## Use it
 
 Ask in your own words:
@@ -61,7 +63,7 @@ Your agent needs a way to open the page, such as a browser tool. With only code 
 ## What you get
 
 <p align="center">
-  <img src="docs/images/finding.png" alt="A finding: Contact is missing from the menu, with place, observation, consequence, evidence, cause, principle and an estimated severity." width="900">
+  <img src="docs/images/finding.png" alt="A finding: Contact is missing from the menu, with place, observation, consequence, evidence, cause, suggestion, principle and an estimated severity." width="900">
 </p>
 
 This is the gap from the top of the page, written up in the format of the skill. A full report has six parts:
@@ -90,7 +92,7 @@ This is the gap from the top of the page, written up in the format of the skill.
 | **Data** | dashboards, reports, calculators | inspired by Gerhardt-Powals |
 | **Shop** | cart and checkout | our own questions |
 
-**5. Findings.** Each one with place, consequence, evidence and cause. "User error" is never the cause.
+**5. Findings.** Each one with place, consequence, evidence, cause and a suggestion. "User error" is never the cause.
 
 ## Where the questions come from
 
@@ -130,7 +132,7 @@ Others do much more. We read them on 25 December 2026:
 
 | | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis/humane](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) |
 |---|---|---|---|---|
-| Built on | ISO 9241-110, with all ten Nielsen heuristics mapped to it. Shneiderman and Gerhardt-Powals [where they fit](#where-the-questions-come-from) | Nielsen | Nielsen | Nielsen |
+| Built on | ISO 9241-110 with add-ons for forms, data and shops, [where they fit](#where-the-questions-come-from) | Nielsen | Nielsen | Nielsen |
 | Visitor tasks | first step | no | yes, 5 to 7 | at least one full path |
 | Own step for words missing from the menu | yes | no | no | no |
 | Evidence for each finding | required | no | screenshot or reference | required |
