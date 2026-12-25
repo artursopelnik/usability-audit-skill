@@ -64,6 +64,8 @@ Each finding names:
 The same flaw on every page is one finding, not ten. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason. A short list is a valid result.
 
 ## Report
+Use the layout in [references/report-template.md](references/report-template.md): summary and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.
+
 1. Assumptions about visitors and tasks
 2. Result per task: done, done with guessing, not done
 3. Findings by severity

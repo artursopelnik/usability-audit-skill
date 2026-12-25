@@ -60,6 +60,8 @@ Jeder Befund nennt:
 Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
 
 ## Bericht
+Nimm den Aufbau aus [references/berichtsvorlage.md](references/berichtsvorlage.md): Fazit und Tabellen zuerst, Einzelheiten darunter. Ist ein anderes Format verlangt, gilt das, der Inhalt bleibt.
+
 1. Annahmen zu Besuchern und Anliegen
 2. Ergebnis je Anliegen: geschafft, mit Raten, nicht geschafft
 3. Befunde nach Schwere

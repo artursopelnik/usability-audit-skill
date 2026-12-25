@@ -66,7 +66,9 @@ Your agent needs a way to open the page, such as a browser tool. With only code 
   <img src="docs/images/finding.png" alt="A finding: Contact is missing from the menu, with place, observation, consequence, evidence, cause, suggestion, principle and an estimated severity." width="900">
 </p>
 
-This is the gap from the top of the page, written up in the format of the skill. A full report has six parts:
+This is the gap from the top of the page, written up in the format of the skill. Every report has the same layout: a short summary, a table of tasks and a table of findings at the top, the details below. **[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company).
+
+It covers six parts:
 
 1. Who comes and what they want, with assumptions marked as assumptions
 2. The result per task: done, done with guessing, or not done

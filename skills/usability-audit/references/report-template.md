@@ -1,0 +1,77 @@
+# Report template
+
+Use this layout for every report, in the language the user writes in. Translate the headings. Replace everything in square brackets and leave out rows that do not apply. A filled-in example is in [../examples/sample-report.md](../examples/sample-report.md).
+
+## Rules for the layout
+- **Summary first.** Someone who reads only the top part knows what works, what does not and the biggest obstacle.
+- **No "passed", no overall score, no confidence in percent.** An inspection cannot prove that people succeed. Count tasks instead: "3 of 5 tasks work without guessing".
+- **Titles are requests**, under 80 characters: "Add contact to the menu", not "Contact problem".
+- **Symbols never stand alone.** Always write the number or the word next to them.
+- **Evidence** is "seen" or "measured". A suspicion without evidence belongs under "Still open".
+- **Sort by severity**, the worst first. With more than ten findings, put severity 1 in a short list after the details.
+- No findings is a valid result. Do not fill the table for its own sake.
+
+| Severity | Meaning |
+|---|---|
+| 🔴 4 | prevents the task |
+| 🟠 3 | major |
+| 🟡 2 | minor |
+| ⚪ 1 | cosmetic |
+
+## Layout
+
+```markdown
+# Usability audit: [website]
+
+[Date] · [pages checked] · [devices and widths] · Inspection without real users
+
+**Summary:** [How many tasks work without guessing. The biggest obstacle. What works well. Two or three sentences.]
+
+## Visitors and tasks
+
+[One sentence per visitor group. Mark assumptions as assumptions.]
+
+| Task | Result | Where it gets stuck |
+|---|---|---|
+| [in the visitor's words] | ✅ done / ⚠️ done with guessing / ❌ not done / ❔ open | [page and element, or "nowhere"] |
+
+## Findings at a glance
+
+| No. | Severity | Finding | Place | Evidence |
+|---|---|---|---|---|
+| 1 | 🟠 3 | [request, under 80 characters] | [page, element] | seen / measured |
+
+## Findings in detail
+
+### 1. [same title as in the table]
+
+- **Place:** [page, screen, element]
+- **Observation:** [what is there or missing]
+- **Consequence:** [which task it slows down, and for whom]
+- **Evidence:** [exact label, measured value or screenshot]
+- **Cause:** [why people get stuck, if you can tell]
+- **Suggestion:** [smallest change, and how to check that it worked]
+- **Principle:** [number and name, plus the add-on if it produced the finding]
+
+## The seven principles
+
+| Principle | State | Evidence |
+|---|---|---|
+| 1. Suitability for the user's tasks | good / partly / missing / open | [short] |
+
+Add-on: [which one and why, or "none" and why]
+
+## What works well
+
+- [keep this in the next redesign]
+
+## Odd, but can stay
+
+- [what, and why it can stay]
+
+## Still open
+
+- [what you could not check, and what only a test with real users can answer]
+
+Severity is an estimate. What to fix first is decided by whoever knows the business and its goals.
+```

@@ -1,0 +1,77 @@
+# Berichtsvorlage
+
+Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unpassende Zeilen weglassen.
+
+## Regeln für den Aufbau
+- **Fazit zuerst.** Wer nur den oberen Teil liest, weiß, was klappt, was nicht und was die größte Hürde ist.
+- **Kein „bestanden“, keine Gesamtnote, keine Sicherheit in Prozent.** Eine Inspektion kann nicht beweisen, dass Menschen zum Ziel kommen. Zähl stattdessen Anliegen: „3 von 5 Anliegen klappen ohne Raten“.
+- **Titel sind Aufforderungen**, unter 80 Zeichen: „Kontakt ins Menü aufnehmen“, nicht „Problem mit Kontakt“.
+- **Symbole stehen nie allein.** Immer die Zahl oder das Wort dazuschreiben.
+- **Beleg** ist „gesehen“ oder „gemessen“. Ein Verdacht ohne Beleg gehört unter „Offen“.
+- **Nach Schwere sortieren**, das Schlimmste zuerst. Bei mehr als zehn Befunden kommt Schwere 1 als kurze Liste hinter die Einzelheiten.
+- Kein Befund ist ein gültiges Ergebnis. Die Tabelle nicht um ihrer selbst willen füllen.
+
+| Schwere | Bedeutung |
+|---|---|
+| 🔴 4 | verhindert die Aufgabe |
+| 🟠 3 | groß |
+| 🟡 2 | klein |
+| ⚪ 1 | kosmetisch |
+
+## Aufbau
+
+```markdown
+# Usability-Audit: [Website]
+
+[Datum] · [geprüfte Seiten] · [Geräte und Breiten] · Inspektion ohne echte Nutzer
+
+**Fazit:** [Wie viele Anliegen ohne Raten klappen. Die größte Hürde. Was gut ist. Zwei oder drei Sätze.]
+
+## Besucher und Anliegen
+
+[Ein Satz je Besuchergruppe. Annahmen als Annahmen kennzeichnen.]
+
+| Anliegen | Ergebnis | Wo es hakt |
+|---|---|---|
+| [in den Worten der Besucher] | ✅ geschafft / ⚠️ mit Raten / ❌ nicht geschafft / ❔ offen | [Seite und Element, oder „nirgends“] |
+
+## Befunde im Überblick
+
+| Nr. | Schwere | Befund | Ort | Beleg |
+|---|---|---|---|---|
+| 1 | 🟠 3 | [Aufforderung, unter 80 Zeichen] | [Seite, Element] | gesehen / gemessen |
+
+## Befunde im Einzelnen
+
+### 1. [derselbe Titel wie in der Tabelle]
+
+- **Ort:** [Seite, Bildschirm, Element]
+- **Beobachtung:** [was da ist oder fehlt]
+- **Folge:** [welche Aufgabe wen bremst]
+- **Beleg:** [genaue Beschriftung, Messwert oder Screenshot]
+- **Ursache:** [warum es hakt, wenn erkennbar]
+- **Vorschlag:** [kleinste Änderung, und woran man merkt, dass sie geholfen hat]
+- **Prinzip:** [Nummer und Name, dazu der Aufsatz, falls er den Befund geliefert hat]
+
+## Die sieben Prinzipien
+
+| Prinzip | Stand | Beleg |
+|---|---|---|
+| 1. [Name] | gut / teilweise / fehlt / offen | [kurz] |
+
+Aufsatz: [welcher und warum, oder „keiner“ und warum]
+
+## Was gut ist
+
+- [das soll beim Umbau bleiben]
+
+## Fällt auf, kann aber bleiben
+
+- [was, und warum es bleiben kann]
+
+## Offen
+
+- [was nicht zu prüfen war, und was nur ein Test mit echten Nutzern klären kann]
+
+Die Schwere ist geschätzt. Was zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
+```
