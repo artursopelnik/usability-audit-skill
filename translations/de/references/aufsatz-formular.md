@@ -3,7 +3,7 @@
 Nimm ihn dazu, wenn Besucher mehr tun als lesen: Buchung, längeres Formular, Kundenkonto, Programm im Browser. Eigene Fragen, angeregt von den acht goldenen Regeln von Ben Shneiderman.
 
 1. Funktioniert Gleiches überall gleich, auch in Farbe, Lage und Beschriftung der Knöpfe?
-2. Kommen Neulinge und geübte Nutzer gut durch, auch mit Tastatur, kleinem Bildschirm oder Vorlesefunktion?
+2. Kommen Neulinge und geübte Nutzer gut durch, auch mit Tastatur oder auf kleinem Bildschirm?
 3. Gibt jede Handlung sofort eine sichtbare Rückmeldung?
 4. Hat ein Ablauf einen erkennbaren Anfang, einen Fortschritt und einen klaren Schluss? Weiß man am Ende, was jetzt passiert?
 5. Verhindert das Formular Fehler, und steht die Korrektur direkt am Feld? Bleiben die übrigen Eingaben stehen?

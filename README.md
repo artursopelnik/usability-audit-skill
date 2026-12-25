@@ -63,7 +63,7 @@ Then ask in your own words:
 |---|---|
 | **1. Context** | Who comes, on which device, in which situation? |
 | **2. Tasks** | What do they want to get done? |
-| **3. Missing words** | Is the word they look for in the menu or footer? |
+| **3. Missing words** | Is the word they look for in the navigation: menu, sidebar, tabs or footer? |
 | **4. Walkthrough** | Can they finish every task, on phone and desktop? |
 | **5. Principles** | How does the site do on all seven principles of ISO 9241-110? |
 | **6. Findings** | What gets in the way, why, and what is the smallest fix? |
@@ -129,7 +129,7 @@ Every finding needs evidence you can check. Severity and effort are estimates, a
 <details>
 <summary><b>Does it check accessibility?</b></summary>
 
-Only where it touches usability. It does not replace a WCAG audit.
+No. Please use a separate accessibility skill or a WCAG audit for that.
 
 </details>
 

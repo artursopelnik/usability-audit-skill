@@ -26,7 +26,7 @@ The mapping is ours and a reading aid. Many findings touch more than one princip
 - **Data** takes its idea from Jill Gerhardt-Powals: the page should do the thinking work, such as calculating and comparing, so that people do not have to.
 - **Shop** has our own questions from practice. For research, we point to the [Baymard Institute](https://baymard.com/blog). Its content is protected, so none of it is in here.
 
-**The missing words: our own step, inspired by the cognitive walkthrough.** That method asks, step by step, whether people will notice the right action and connect it with what they want. We ask it first about the menu and footer, because there you can see what is not on offer.
+**The missing words: our own step, inspired by the cognitive walkthrough.** That method asks, step by step, whether people will notice the right action and connect it with what they want. We ask it first about the navigation, because there you can see what is not on offer.
 
 **One question from the sister standard.** ISO 9241-112 is about presenting information. From it we took the question whether something distracts from the task.
 

@@ -41,7 +41,6 @@
 - **Suggestion:** Put a button "Call now" with the number as text below the headline. Check: open the page on a phone and start the call with one tap.
 - **Effort:** small, one button on one page. The code was not checked.
 - **Principle:** 1, suitability for the user's tasks
-- **Also affects accessibility:** Text inside a picture cannot be read by a screen reader unless there is an alternative text. This was not a WCAG audit, so please have it checked separately.
 
 ### 2. Name the contact page "Contact"
 
