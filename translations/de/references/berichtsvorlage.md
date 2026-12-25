@@ -48,7 +48,7 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 - **Ort:** [Seite, Bildschirm, Element]
 - **Beobachtung:** [was da ist oder fehlt]
 - **Folge:** [welche Aufgabe wen bremst]
-- **Beleg:** [genaue Beschriftung, Messwert oder Screenshot]
+- **Beleg:** [genaue Beschriftung, Messwert oder Screenshot. Bei einem fehlenden Wort: das erwartete Wort und seine Quelle, Annahmen als Annahmen]
 - **Ursache:** [warum es hakt, wenn erkennbar]
 - **Vorschlag:** [kleinste Änderung, und woran man merkt, dass sie geholfen hat]
 - **Prinzip:** [Nummer und Name, dazu der Aufsatz, falls er den Befund geliefert hat]

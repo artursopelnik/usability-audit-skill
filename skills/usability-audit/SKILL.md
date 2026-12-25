@@ -29,12 +29,22 @@ List the three to five most common tasks from the visitor's point of view, not a
 
 ## 3. Missing words: is the word they look for there?
 **Before you open the menu**, write down for each task the one or two words this person would look for. If you have already seen the page, take the words from the task, not from the menu. Then read only the labels in the menu and the footer:
-1. Is the word there, or a synonym this person would clearly understand? "Get in touch" counts for "Contact".
+1. Is the word there, or a synonym this person would clearly understand? "Get in touch" counts for "Contact", and "Sign in" or "My account" for "Log in".
 2. If not, which label would they try instead, and does it lead to the goal?
 
 A button with another purpose does not replace the missing word. "Request a draft" does not help someone who looks for "Contact" and only has a question. Also check addresses people type in, such as `/contact`.
 
 Menu and footer come first because they show what the site offers, and a missing word is easy to overlook on a full page. Links and buttons in the content count in step 4. If a visitor finds the way there without guessing, lower the severity or drop the finding, and say why.
+
+Where the expected word comes from, best source first:
+1. Words of real visitors: site search, emails, calls. Search terms from Google show the topic, not necessarily the menu word
+2. What the owner tells you
+3. Two or three comparable sites in the same language and country, only if you really looked at them
+4. Your own estimate
+
+Name the source in the finding. With 3 or 4 the expectation is an assumption, so say so. If it rests on 4 alone, the severity is 2 at most, unless step 4 of this audit shows that the task fails because of it.
+
+Use the language of the page, not the language of the report. Check each language version on its own, and do not translate labels word for word.
 
 This is an expert check, inspired by the cognitive walkthrough. It is not a first-click test, which needs real users.
 
@@ -59,7 +69,7 @@ Each finding names:
 - **Place**: page, screen, element
 - **Observation**: what is there or missing, in one sentence
 - **Consequence**: which task it slows down, and for whom
-- **Evidence**: seen or measured
+- **Evidence**: seen or measured. For a missing word, also where the expected word comes from (step 3)
 - **Cause**, if you can tell: why the person gets stuck here, such as a missing word or missing feedback. "User error" is never the cause. If several findings share one, merge them
 - **Suggestion**: the smallest change that removes the cause, and how to check that it worked. For labels, give the exact words. It is a proposal, not tested
 - **Principle**: its number, plus the add-on if that produced the finding

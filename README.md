@@ -63,7 +63,7 @@ Your agent needs a way to open the page, such as a browser tool. With only code 
 ## What you get
 
 <p align="center">
-  <img src="docs/images/finding.png" alt="A finding: Contact is missing from the menu, with place, observation, consequence, evidence, cause, suggestion, principle and an estimated severity." width="900">
+  <img src="docs/images/finding.png" alt="A finding: Contact is missing from the menu, with place, observation, consequence, evidence, the source of the expected word, cause, suggestion, principle and an estimated severity." width="900">
 </p>
 
 This is the gap from the top of the page, written up in the format of the skill. Every report has the same layout: a short summary, a table of tasks and a table of findings at the top, the details below. **[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company).
@@ -83,7 +83,7 @@ It covers six parts:
 
 **2. Tasks.** What they want to get done, in their words. Getting in touch is always on the list.
 
-**3. Missing words.** The agent writes down the word a visitor would look for before it opens the menu. Then it reads only the labels in the menu and footer: is the word there, or a clear synonym? This is an expert check, not a first-click test. Nobody clicks here.
+**3. Missing words.** The agent writes down the word a visitor would look for before it opens the menu. Then it reads only the labels in the menu and footer: is the word there, or a clear synonym? The finding says where the expected word comes from: real visitors, the owner, comparable sites, or only an estimate. It goes by the language of the page. This is an expert check, not a first-click test. Nobody clicks here.
 
 **4. Every task to the end.** On phone and desktop, starting from the whole page. Every place where you have to guess is a finding.
 
@@ -155,6 +155,7 @@ We wrote one of the four, so check for yourself. If we got something wrong, plea
 
 - It is an inspection, not a test with users. It finds likely problems, and only real people can confirm them.
 - Severity is an estimate.
+- The words visitors look for are often an estimate too. Words from site search and emails, or a short test with real users, make them solid.
 - Two runs can find different things, because an AI model does the looking.
 - It is new and has been used on very few websites. There is no study behind it, and we do not promise more inquiries or sales.
 

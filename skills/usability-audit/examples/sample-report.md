@@ -44,7 +44,7 @@
 - **Place:** Main menu and footer, all pages
 - **Observation:** The menu says "Project start". The word "Contact" does not appear anywhere.
 - **Consequence:** Someone with a quick question does not feel addressed, because they have no project.
-- **Evidence:** Labels in the menu: Services, Prices, Emergency, About us, Project start.
+- **Evidence:** Labels in the menu: Services, Prices, Emergency, About us, Project start. Expected word: "Contact". Source: the owner, callers often ask where to find the contact page.
 - **Cause:** The label describes what the company hopes for, not what the visitor is looking for.
 - **Suggestion:** Rename the menu item to "Contact" and leave the page as it is. Check: ask someone who does not know the site where they would click with a question.
 - **Principle:** 3, conformity with user expectations

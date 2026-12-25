@@ -48,7 +48,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 - **Place:** [page, screen, element]
 - **Observation:** [what is there or missing]
 - **Consequence:** [which task it slows down, and for whom]
-- **Evidence:** [exact label, measured value or screenshot]
+- **Evidence:** [exact label, measured value or screenshot. For a missing word: the expected word and its source, marked as an assumption if it is one]
 - **Cause:** [why people get stuck, if you can tell]
 - **Suggestion:** [smallest change, and how to check that it worked]
 - **Principle:** [number and name, plus the add-on if it produced the finding]
