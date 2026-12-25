@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/first-click.png" alt="Two phone menus of the same website. Before: seven topics, a phone number and a button, but no contact item. After: Kontakt is the last menu item." width="900">
+  <img src="docs/images/first-click.png" alt="Two phone menus of the same website. Before: a red box marks that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item." width="900">
 </p>
 
 ## Why this exists
