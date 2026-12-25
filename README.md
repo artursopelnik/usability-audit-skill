@@ -92,7 +92,33 @@ This is the gap from the top of the page, written up in the format of the skill.
 
 **5. Findings.** Each one with place, consequence, evidence and cause. "User error" is never the cause.
 
-Used to Nielsen? Each principle lists the matching heuristics, where there are any.
+## Where the questions come from
+
+No magic here. The skill brings together work that others have done over decades, and you can look up every part of it.
+
+**The core: ISO 9241-110, with Nielsen mapped to it.** The ISO standard and Nielsen's heuristics largely ask about the same things. We use the seven ISO principles as the frame, so that one problem is not counted twice. All ten heuristics have their place in it:
+
+| ISO 9241-110 principle | The question, in short | Nielsen heuristics |
+|---|---|---|
+| 1. Suitability for the user's tasks | Can people do what they came for without detours? | 7, 8 |
+| 2. Self-descriptiveness | Is it clear where I am and what happens next? | 1 |
+| 3. Conformity with user expectations | Are these the words and patterns people know? | 2, 4 |
+| 4. Learnability | Does it work on the first visit? | 6, 10 |
+| 5. Controllability | Can I go back and get out? | 3 |
+| 6. Use error robustness | Does it prevent mistakes and help to fix them? | 5, 9 |
+| 7. User engagement | Does it invite people and earn their trust? | none |
+
+The mapping is ours and a reading aid. Many findings touch more than one principle.
+
+**The add-ons: more questions for some pages.**
+
+- **Forms and apps** follow Ben Shneiderman's eight golden rules: consistency, usability for everyone, feedback, a clear end, error prevention, undo, control, and little to remember. They fit where people do something step by step.
+- **Data** takes its idea from Jill Gerhardt-Powals: the page should do the thinking work, such as calculating and comparing, so that people do not have to.
+- **Shop** has our own questions from practice. For research, we point to the [Baymard Institute](https://baymard.com/blog). Its content is protected, so none of it is in here.
+
+**Before all that: human-centred design.** Context of use and tasks come first because ISO 9241-210 and the UXQB curriculum start there. You cannot judge a page without knowing who uses it, and for what.
+
+You can read every question in [principles.md](skills/usability-audit/references/principles.md) and the [add-on files](skills/usability-audit/references).
 
 ## Why not just a list of heuristics?
 
@@ -104,7 +130,7 @@ Others do much more. We read them on 25 December 2026:
 
 | | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis/humane](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) |
 |---|---|---|---|---|
-| Framework | ISO 9241-110, add-ons | Nielsen | Nielsen | Nielsen |
+| Built on | ISO 9241-110, with all ten Nielsen heuristics mapped to it. Shneiderman and Gerhardt-Powals [where they fit](#where-the-questions-come-from) | Nielsen | Nielsen | Nielsen |
 | Visitor tasks | first step | no | yes, 5 to 7 | at least one full path |
 | Own step for words missing from the menu | yes | no | no | no |
 | Evidence for each finding | required | no | screenshot or reference | required |
