@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
+description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "is my website intuitive", "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
 license: MIT
 ---
 
@@ -30,6 +30,8 @@ Describe two or three visitor groups in one sentence each: who, which device, wh
 List the three to five most common tasks from the visitor's point of view, not as features of the site. "Find out whether they take small jobs", not "view services page". **Getting in touch is always one of them.** Price, opening hours, directions and who is behind the site often are too.
 
 ## 3. Missing words: is the word they look for there?
+A site feels intuitive when people find the word they already have in mind. This step checks that.
+
 **Before you open the menu**, write down for each task the one or two words this person would look for. If you have already seen the page, take the words from the task, not from the menu. Then read only the labels in the navigation. That is everything that is there to get around: menu, header, sidebar, tabs, footer, and a menu behind an icon:
 1. Is the word there, or a synonym this person would clearly understand? "Get in touch" counts for "Contact", and "Sign in" or "My account" for "Log in".
 2. If not, which label would they try instead, and does it lead to the goal?

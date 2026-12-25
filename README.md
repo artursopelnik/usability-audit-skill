@@ -8,7 +8,7 @@
 <h1 align="center">Usability Audit Skill</h1>
 
 <p align="center">
-  <b>Can people find their way around your website?</b><br>
+  <b>Is your website intuitive? Can people find their way without guessing?</b><br>
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
@@ -44,7 +44,7 @@ Then ask in your own words:
 
 ## What you get
 
-- **Missing words:** what visitors look for and your menu does not have
+- **Is it intuitive?** Which words visitors look for and your navigation does not have
 - **Findings with evidence:** each with cause, suggested fix, severity and effort
 - **Marked screenshots,** if your agent can take them
 - **What works** and should stay
@@ -63,8 +63,8 @@ Then ask in your own words:
 |---|---|
 | **1. Context** | Who comes, on which device, in which situation? |
 | **2. Tasks** | What do they want to get done? |
-| **3. Missing words** | Is the word they look for in the navigation: menu, sidebar, tabs or footer? |
-| **4. Walkthrough** | Can they finish every task, on phone and desktop? |
+| **3. Intuitive navigation** | Do they find the word they look for in the menu, sidebar, tabs or footer? |
+| **4. Walkthrough** | Can they finish every task from the whole page, including links in the content? |
 | **5. Principles** | How does the site do on all seven principles of ISO 9241-110? |
 | **6. Findings** | What gets in the way, why, and what is the smallest fix? |
 

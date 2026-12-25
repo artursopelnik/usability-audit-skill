@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Prüft eine bestehende Website darauf, ob sich Besucher ohne Nachdenken zurechtfinden. Menschzentriert, vom Besucher und seinem Anliegen über fehlende Wörter im Menü bis zu belegten Befunden. Fester Kern sind die sieben Interaktionsprinzipien aus ISO 9241-110, dazu je nach Seite ein Aufsatz für Formulare und Programme, für Zahlen und Übersichten oder für Shops. Verwenden bei UX-Audit, heuristischer Evaluierung, Usability-Inspektion, "findet man sich zurecht", "warum meldet sich niemand" oder einem Menü, das niemand versteht. Ersetzt keinen Test mit echten Nutzern.
+description: Prüft eine bestehende Website darauf, ob sich Besucher ohne Nachdenken zurechtfinden. Menschzentriert, vom Besucher und seinem Anliegen über fehlende Wörter im Menü bis zu belegten Befunden. Fester Kern sind die sieben Interaktionsprinzipien aus ISO 9241-110, dazu je nach Seite ein Aufsatz für Formulare und Programme, für Zahlen und Übersichten oder für Shops. Verwenden bei UX-Audit, heuristischer Evaluierung, Usability-Inspektion, "ist meine Website intuitiv", "findet man sich zurecht", "warum meldet sich niemand" oder einem Menü, das niemand versteht. Ersetzt keinen Test mit echten Nutzern.
 license: MIT
 ---
 
@@ -28,6 +28,8 @@ Zwei bis drei Besuchergruppen in je einem Satz: wer, auf welchem Gerät, in welc
 Die drei bis fünf häufigsten Aufgaben, als Aufgabe des Besuchers und nicht als Funktion der Website. „Herausfinden, ob die auch kleine Aufträge machen“, nicht „Leistungsseite ansehen“. **Kontakt aufnehmen gehört immer dazu**, oft auch Preis, Öffnungszeiten, Anfahrt und die Frage, wer dahintersteckt.
 
 ## 3. Fehlende Wörter: Steht das gesuchte Wort da?
+Intuitiv wirkt eine Website, wenn man das Wort findet, das man schon im Kopf hat. Genau das prüft dieser Schritt.
+
 **Bevor du das Menü ansiehst**, notier für jede Aufgabe das eine oder die zwei Wörter, die diese Person suchen würde. Hast du die Seite schon gesehen, nimm die Wörter aus der Aufgabe, nicht aus dem Menü. Lies dann nur die Beschriftungen in der Navigation. Dazu gehört alles, womit man sich auf der Seite bewegt: Menü, Kopfzeile, Seitenleiste, Reiter, Fuß und ein Menü hinter einem Symbol:
 1. Steht das Wort da, oder ein Synonym, das diese Person klar versteht? „Kontakt aufnehmen“ zählt für „Kontakt“, „Anmelden“ oder „Mein Konto“ für „Login“.
 2. Wenn nicht: Welche Beschriftung würde sie stattdessen versuchen, und führt die zum Ziel?
