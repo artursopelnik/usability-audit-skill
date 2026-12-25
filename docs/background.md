@@ -1,6 +1,6 @@
 # Background
 
-Where the questions come from, how the skill compares to others, and its sources. Back to the [README](../README.md).
+Where the questions come from, and all sources. Back to the [README](../README.md).
 
 ## Where the questions come from
 
@@ -33,27 +33,6 @@ The mapping is ours and a reading aid. Many findings touch more than one princip
 **Before all that: human-centred design.** Context of use and tasks come first because ISO 9241-210 and the UXQB curriculum start there. You cannot judge a page without knowing who uses it, and for what.
 
 You can read every question in [principles.md](../skills/usability-audit/references/principles.md) and the [add-on files](../skills/usability-audit/references).
-
-## How it compares
-
-Nielsen's ten heuristics are good. But a list alone tells the agent what to think about, not how to work. If nothing asks for evidence, you easily get findings that sound right and that nobody can check.
-
-One example is the [Nielsen Usability Heuristics](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) listing on MCP Market. It explains the ten heuristics with examples. It has no severity scale, no report format and no rule that a finding needs evidence. Its sample case claims 40% fewer support calls and names no source.
-
-Others do much more. We read the first three on 25 December 2026 and ux-audit-skill on 26 December 2026:
-
-| | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis/humane](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) | [EliaAlberti/ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) |
-|---|---|---|---|---|---|
-| Built on | ISO 9241-110 with add-ons for forms, data and shops, [where they fit](#where-the-questions-come-from) | Nielsen | Nielsen | Nielsen | 16 frameworks, including Nielsen |
-| Visitor tasks | first step | no | yes, 5 to 7 | at least one full path | asks for the goal first |
-| Own step for words missing from the menu | yes | no | no | no | no |
-| Evidence for each finding | required | no | screenshot or reference | required | required, from the screenshot |
-| Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
-| Has a label for what it could not check | yes | no | no | yes | yes |
-
-**When to take another one:** if you want a strict Nielsen evaluation, take the one by glebis. It is careful about evidence, and it can also review a spec before anything is built. If you only have screenshots, look at ux-audit-skill. For accessibility, run a WCAG audit. This skill does not replace one.
-
-We wrote one of the five, so check for yourself. If we got something wrong, please open an issue.
 
 ## Sources
 

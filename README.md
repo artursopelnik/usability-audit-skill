@@ -68,7 +68,20 @@ Your agent needs a way to open the page, such as a browser tool. With only code 
 5. **Principles:** all seven of ISO 9241-110, plus questions for forms, data or shops where they fit.
 6. **Findings:** "user error" is never the cause.
 
-More in the [background](docs/background.md): where the questions come from, how Nielsen's heuristics map to ISO, how the skill compares to others, and all sources.
+More in the [background](docs/background.md): where the questions come from, how Nielsen's heuristics map to ISO, and all sources.
+
+## How it compares
+
+| | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) | [EliaAlberti](https://github.com/EliaAlberti/ux-audit-skill) |
+|---|---|---|---|---|---|
+| Built on | ISO 9241-110, add-ons | Nielsen | Nielsen | Nielsen | 16 frameworks |
+| Visitor tasks | first step | no | yes, 5 to 7 | at least one full path | asks for the goal |
+| **Looks for missing words** | **yes, own step** | no | no | no | no |
+| Evidence per finding | required | no | screenshot or reference | required | required |
+| Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
+| Says what it could not check | yes | no | no | yes | yes |
+
+For a strict Nielsen evaluation or a review before anything is built, take glebis. If you only have screenshots, look at EliaAlberti. We read all of them on 25 and 26 December 2026 and wrote one of the five, so check for yourself.
 
 ## Limits
 
