@@ -52,25 +52,22 @@ Your agent needs a way to open the page, such as a browser tool. With only code 
   <img src="docs/images/marked.png" alt="Two marked screenshots of a made-up plumber website. Mark 1 is on an emergency number that cannot be tapped. Mark 2 is a dashed box with the missing word Contact in the menu." width="720">
 </p>
 
-- **Summary first:** which tasks work, which do not, and the biggest obstacle
-- **Findings with evidence:** each with cause, suggested fix, severity and effort
-- **Marked screenshots**, if your agent can take them
-- **What works** and should stay, and what only real users can answer
-
-**[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company).
+A short summary, then findings with evidence, cause, suggested fix, severity and effort. **[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company).
 
 ## How it works
 
 1. **Context:** who comes, on which device, in which situation?
-2. **Tasks:** what do they want to get done? Getting in touch is always on the list.
-3. **Missing words:** is the word they look for in the menu or footer? The finding says where that expectation comes from.
+2. **Tasks:** what do they want to get done?
+3. **Missing words:** is the word they look for in the menu or footer?
 4. **Walkthrough:** every task to the end, on phone and desktop.
-5. **Principles:** all seven of ISO 9241-110, plus questions for forms, data or shops where they fit.
+5. **Principles:** all seven of ISO 9241-110, plus questions for forms, data or shops.
 6. **Findings:** "user error" is never the cause.
 
-More in the [background](docs/background.md): where the questions come from, how Nielsen's heuristics map to ISO, and all sources.
+[Where the questions come from, and all sources](docs/background.md)
 
-## How it compares
+## Why not just a list of heuristics?
+
+A list tells the agent what to think about, not how to work. Without a rule for evidence, you get findings that sound right and that nobody can check.
 
 | | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) | [EliaAlberti](https://github.com/EliaAlberti/ux-audit-skill) |
 |---|---|---|---|---|---|
@@ -81,22 +78,19 @@ More in the [background](docs/background.md): where the questions come from, how
 | Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
 | Says what it could not check | yes | no | no | yes | yes |
 
-For a strict Nielsen evaluation or a review before anything is built, take glebis. If you only have screenshots, look at EliaAlberti. We read all of them on 25 and 26 December 2026 and wrote one of the five, so check for yourself.
+Read on 25 and 26 December 2026. We wrote one of the five, so check for yourself.
 
 ## Limits
 
-- It is an inspection, not a test with real users, and not a WCAG audit.
-- Severity, effort and often the expected words are estimates.
-- Two runs can find different things, because an AI model does the looking.
-- It is new and has been used on very few websites. There is no study behind it, and we do not promise more inquiries or sales.
+It is an inspection, not a test with real users, and not a WCAG audit. Severity, effort and often the expected words are estimates, and two runs can find different things. The skill is new and has been used on very few websites.
 
 ## German
 
-Die deutsche Fassung liegt unter [translations/de](translations/de/SKILL.md). Der englische Skill schreibt seinen Bericht auch auf Deutsch, wenn du ihn auf Deutsch fragst.
+Die deutsche Fassung liegt unter [translations/de](translations/de/SKILL.md).
 
 ## Contributing
 
-Issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data and only show websites you are allowed to show.
+Issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data.
 
 ## License and thanks
 
