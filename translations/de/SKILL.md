@@ -53,6 +53,7 @@ Jeder Befund nennt:
 - **Folge**: welche Aufgabe wen bremst
 - **Beleg**: gesehen oder gemessen
 - **Ursache**, wenn erkennbar: warum die Person hier stockt, etwa ein fehlendes Wort oder eine fehlende Rückmeldung. „Falsch bedient“ ist nie die Ursache. Haben mehrere Befunde dieselbe, fass sie zusammen
+- **Vorschlag**: die kleinste Änderung, die die Ursache behebt, und woran man merkt, dass es geholfen hat. Bei Beschriftungen die genauen Wörter. Es ist ein Vorschlag, nicht getestet
 - **Prinzip**: Nummer, dazu der Aufsatz, falls er den Befund geliefert hat
 - **Schwere**, geschätzt: 1 kosmetisch, 2 klein, 3 groß, 4 verhindert die Aufgabe
 

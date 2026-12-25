@@ -57,6 +57,7 @@ Each finding names:
 - **Consequence**: which task it slows down, and for whom
 - **Evidence**: seen or measured
 - **Cause**, if you can tell: why the person gets stuck here, such as a missing word or missing feedback. "User error" is never the cause. If several findings share one, merge them
+- **Suggestion**: the smallest change that removes the cause, and how to check that it worked. For labels, give the exact words. It is a proposal, not tested
 - **Principle**: its number, plus the add-on if that produced the finding
 - **Severity**, estimated: 1 cosmetic, 2 minor, 3 major, 4 prevents the task
 
