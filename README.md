@@ -1,5 +1,3 @@
-# Usability Audit Skill
-
 <p align="center">
   <img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110">
   <img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop">
@@ -7,21 +5,30 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
 
-<p align="center">
-  <b>Can people find their way around your website?</b><br>
-  A skill for AI agents that starts with your visitors, not with a checklist.<br>
-  Missing words, seven ISO principles, evidence for every finding.
-</p>
+<h1 align="center">Usability Audit Skill</h1>
 
 <p align="center">
-  Built by <a href="https://artursopelnik.de">Artur Sopelnik</a>, <a href="https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623">UXQB certified in usability and UX (CPUX-F)</a> since 2021.
+  <b>Can people find their way around your website?</b><br>
+  A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
 <p align="center">
   <img src="docs/images/missing-words.png" alt="Two phone menus of the same website. Before: a red box marks that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item." width="900">
 </p>
 
-The menu on the left is from [our own website](https://sotec-solutions.com). Our automated UX check said nothing. Then a person asked: "Where is the contact page?" We had checked what was there, not what was missing. So this skill first asks what visitors want and which word they would look for.
+<p align="center">
+  <sub>Our own website. The automated UX check said nothing. Then a person asked: "Where is the contact page?"</sub>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> &bull;
+  <a href="#what-you-get">What you get</a> &bull;
+  <a href="#how-it-works">How it works</a> &bull;
+  <a href="#why-not-just-a-list-of-heuristics">Comparison</a> &bull;
+  <a href="#faq">FAQ</a>
+</p>
+
+---
 
 ## Install
 
@@ -29,41 +36,41 @@ The menu on the left is from [our own website](https://sotec-solutions.com). Our
 npx skills add artursopelnik/usability-audit-skill
 ```
 
-Or as a plugin in Claude Code:
-
-```
-/plugin marketplace add artursopelnik/usability-audit-skill
-/plugin install usability-audit@usability-audit-skill
-```
-
-To update, run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
-
-## Use it
+Then ask in your own words:
 
 > Do a usability audit of example.com. Visitors are mostly homeowners on their phones.
 
-> Why does nobody use our contact form?
-
-Your agent needs a way to open the page, such as a browser tool. With only code or a screenshot, more points stay open. The report comes in the language you write in.
+---
 
 ## What you get
 
+- **Missing words:** what visitors look for and your menu does not have
+- **Findings with evidence:** each with cause, suggested fix, severity and effort
+- **Marked screenshots,** if your agent can take them
+- **What works** and should stay
+
 <p align="center">
-  <img src="docs/images/marked.png" alt="Two marked screenshots of a made-up plumber website. Mark 1 is on an emergency number that cannot be tapped. Mark 2 is a dashed box with the missing word Contact in the menu." width="720">
+  <img src="docs/images/marked.png" alt="Two marked screenshots of a made-up plumber website. Mark 1 is on an emergency number that cannot be tapped. Mark 2 is a dashed box with the missing word Contact in the menu." width="640">
 </p>
 
-A short summary, then findings with evidence, cause, suggested fix, severity and effort. **[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company).
+**[See a full sample report](skills/usability-audit/examples/sample-report.md)** (made-up company)
+
+---
 
 ## How it works
 
-1. **Context:** who comes, on which device, in which situation?
-2. **Tasks:** what do they want to get done?
-3. **Missing words:** is the word they look for in the menu or footer?
-4. **Walkthrough:** every task to the end, on phone and desktop.
-5. **Principles:** all seven of ISO 9241-110, plus questions for forms, data or shops.
-6. **Findings:** "user error" is never the cause.
+| Step | Question |
+|---|---|
+| **1. Context** | Who comes, on which device, in which situation? |
+| **2. Tasks** | What do they want to get done? |
+| **3. Missing words** | Is the word they look for in the menu or footer? |
+| **4. Walkthrough** | Can they finish every task, on phone and desktop? |
+| **5. Principles** | How does the site do on all seven principles of ISO 9241-110? |
+| **6. Findings** | What gets in the way, why, and what is the smallest fix? |
 
-[Where the questions come from, and all sources](docs/background.md)
+It is an inspection, not a test with real users. Every report says so.
+
+---
 
 ## Why not just a list of heuristics?
 
@@ -78,22 +85,79 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 | Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
 | Says what it could not check | yes | no | no | yes | yes |
 
-Read on 25 and 26 December 2026. We wrote one of the five, so check for yourself.
+<sub>Read on 25 and 26 December 2026. We wrote one of the five, so check for yourself.</sub>
 
-## Limits
+---
 
-It is an inspection, not a test with real users, and not a WCAG audit. Severity, effort and often the expected words are estimates, and two runs can find different things. The skill is new and has been used on very few websites.
+## FAQ
 
-## German
+<details>
+<summary><b>How do I install it as a plugin, and how do I update it?</b></summary>
 
-Die deutsche Fassung liegt unter [translations/de](translations/de/SKILL.md).
+As a plugin in Claude Code:
 
-## Contributing
+```
+/plugin marketplace add artursopelnik/usability-audit-skill
+/plugin install usability-audit@usability-audit-skill
+```
 
-Issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data.
+To update, run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
 
-## License and thanks
+</details>
 
-[MIT](LICENSE). Made by [Artur Sopelnik](https://artursopelnik.de), who builds and maintains websites for small companies at [SoTec Solutions](https://sotec-solutions.com).
+<details>
+<summary><b>What does my agent need?</b></summary>
 
-Thanks to Elia Alberti: marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill). The text and code here are our own.
+A way to open the page, such as a browser tool. With only code or a screenshot it still works, but more points stay open. Marked screenshots also need Python 3, with nothing to install on top.
+
+</details>
+
+<details>
+<summary><b>How does it know which word visitors look for?</b></summary>
+
+Often it does not know, it estimates. Words from site search, emails or calls come first, then what the owner says, then comparable sites, then the agent's own estimate. The finding names the source. An estimate alone gets severity 2 at most, unless the task really fails.
+
+</details>
+
+<details>
+<summary><b>How reliable are the findings?</b></summary>
+
+Every finding needs evidence you can check. Severity and effort are estimates, and two runs can find different things. The skill is new and has been used on very few websites. There is no study behind it.
+
+</details>
+
+<details>
+<summary><b>Does it check accessibility?</b></summary>
+
+Only where it touches usability. It does not replace a WCAG audit.
+
+</details>
+
+<details>
+<summary><b>Where do the questions come from?</b></summary>
+
+From ISO 9241-110, with add-ons inspired by Shneiderman and Gerhardt-Powals. The [background](docs/background.md) maps Nielsen's heuristics to the ISO principles and lists all sources.
+
+</details>
+
+<details>
+<summary><b>Gibt es das auch auf Deutsch?</b></summary>
+
+Ja, unter [translations/de](translations/de/SKILL.md). Der englische Skill schreibt seinen Bericht auch auf Deutsch, wenn du ihn auf Deutsch fragst.
+
+</details>
+
+<details>
+<summary><b>Can I contribute?</b></summary>
+
+Yes, issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data and only show websites you are allowed to show.
+
+</details>
+
+---
+
+## Credits
+
+Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti.
+
+[MIT License](LICENSE)
