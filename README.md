@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  Built by <a href="https://artursopelnik.de">Artur Sopelnik</a>, <a href="https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623">UXQB certified in usability and UX (CPUX-F)</a> since 2021.
+</p>
+
+<p align="center">
   <img src="docs/images/first-click.png" alt="Two phone menus of the same website. Before: seven topics, a phone number and a button, but no contact item. After: Kontakt is the last menu item." width="900">
 </p>
 
@@ -136,7 +140,7 @@ The questions and examples are our own wording. They are based on:
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
 - Jakob Nielsen, [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), as a cross reference
 
-Not offered, reviewed or endorsed by any of these organisations or people.
+The CPUX-F certificate is personal to the author. This skill is not offered, reviewed or endorsed by any of these organisations or people.
 
 ## License
 
