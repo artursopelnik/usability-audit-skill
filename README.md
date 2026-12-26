@@ -24,6 +24,7 @@
 <p align="center">
   <a href="#install">Install</a> &bull;
   <a href="#what-you-get">What you get</a> &bull;
+  <a href="#what-it-checks">What it checks</a> &bull;
   <a href="#how-it-works">How it works</a> &bull;
   <a href="#why-not-just-a-list-of-heuristics">Comparison</a> &bull;
   <a href="#faq">FAQ</a>
@@ -58,16 +59,31 @@ Then ask in your own words:
 
 ---
 
+## What it checks
+
+The **seven interaction principles of ISO 9241-110**, asked as plain questions. If you know Nielsen's ten heuristics, the last column shows where each one fits:
+
+| ISO 9241-110 | Question | Nielsen no. |
+|---|---|---|
+| Suitability for the task | Can people do what they came for without detours? | 7, 8 |
+| Self-descriptiveness | Is it clear where I am and what happens next? | 1 |
+| User expectations | Are these the words and patterns people know? | 2, 4 |
+| Learnability | Does it work on the first visit? | 6, 10 |
+| Controllability | Can I go back and get out? | 3 |
+| Error robustness | Does it prevent mistakes and help to fix them? | 5, 9 |
+| User engagement | Does it invite people and earn their trust? | none |
+
+Some pages get extra questions: **forms and apps** (after Ben Shneiderman's eight golden rules), **dashboards and data** (inspired by Jill Gerhardt-Powals) and **shops** (from our own practice).
+
+[Background and all sources](docs/background.md)
+
+---
+
 ## How it works
 
-| Step | Question |
-|---|---|
-| **1. Context** | Who comes, on which device, in which situation? |
-| **2. Tasks** | What do they want to get done? |
-| **3. Intuitive navigation** | Do they find the word they look for in the menu, sidebar, tabs or footer? |
-| **4. Walkthrough** | Can they finish every task from the whole page, including links in the content? |
-| **5. Principles** | How does the site do on all seven principles of ISO 9241-110? |
-| **6. Findings** | What gets in the way, why, and what is the smallest fix? |
+1. **Understand the visitors.** Who comes, and what do they want to get done?
+2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task?
+3. **Report what gets in the way.** With evidence and the smallest fix, checked against the seven principles.
 
 It is an inspection, not a test with real users. Every report says so.
 
@@ -131,13 +147,6 @@ Every finding needs evidence you can check. Severity and effort are estimates, a
 <summary><b>Does it check accessibility?</b></summary>
 
 No. Please use a separate accessibility skill or a WCAG audit for that.
-
-</details>
-
-<details>
-<summary><b>Where do the questions come from?</b></summary>
-
-From ISO 9241-110, with add-ons inspired by Shneiderman and Gerhardt-Powals. The [background](docs/background.md) maps Nielsen's heuristics to the ISO principles and lists all sources.
 
 </details>
 
