@@ -46,3 +46,47 @@ The questions and examples are our own wording. They are based on:
 - Jakob Nielsen, [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), as a cross reference
 
 The CPUX-F certificate is personal to the author. This skill is not offered, reviewed or endorsed by any of these organisations or people.
+
+## Why not just a list of heuristics?
+
+A list tells the agent what to think about, not how to work. Without a rule for evidence, you get findings that sound right and that nobody can check.
+
+| | This skill | [MCP Market listing](https://mcpmarket.com/tools/skills/nielsen-usability-heuristics) | [mastepanoski](https://github.com/mastepanoski/claude-skills/tree/main/skills/nielsen-heuristics-audit) | [glebis](https://github.com/glebis/humane-agentic-design/tree/main/humane/skills/nielsen-heuristics) | [EliaAlberti](https://github.com/EliaAlberti/ux-audit-skill) |
+|---|---|---|---|---|---|
+| Built on | ISO 9241-110, add-ons | Nielsen | Nielsen | Nielsen | 16 frameworks |
+| Checks what visitors want to get done | yes | no | yes | yes | yes |
+| **Looks for missing words** | **yes, own step** | no | no | no | no |
+| Evidence per finding | required | no | screenshot or reference | required | required |
+| Severity | 1 to 4 | no | 0 to 4 | 0 to 4 | 1 to 4 |
+| Says what it could not check | yes | no | no | yes | yes |
+
+<sub>Read on 25 and 26 December 2026. We wrote one of the five, so check for yourself.</sub>
+
+## Questions
+
+### How do I install it as a plugin, and how do I update it?
+
+As a plugin in Claude Code:
+
+```
+/plugin marketplace add artursopelnik/usability-audit-skill
+/plugin install usability-audit@usability-audit-skill
+```
+
+To update, run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
+
+### What does my agent need?
+
+A way to open the page, such as a browser tool. With only code or a screenshot it still works, but more points stay open. Marked screenshots also need Python 3, with nothing to install on top.
+
+### How does it know which word visitors look for?
+
+Often it does not know, it estimates. Words from site search, emails or calls that you give it come first (it does not open your inbox), then what the owner says, then comparable sites, then the agent's own estimate. The finding names the source. An estimate alone gets severity 2 at most, unless the task really fails.
+
+### How reliable are the findings?
+
+Every finding needs evidence you can check. Severity and effort are estimates, and two runs can find different things. The skill is new and has been used on very few websites. There is no study behind it.
+
+### Can I contribute?
+
+Yes, issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data and only show websites you are allowed to show.
