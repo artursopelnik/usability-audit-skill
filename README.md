@@ -115,7 +115,7 @@ A way to open the page, such as a browser tool. With only code or a screenshot i
 <details>
 <summary><b>How does it know which word visitors look for?</b></summary>
 
-Often it does not know, it estimates. Words from site search, emails or calls come first, then what the owner says, then comparable sites, then the agent's own estimate. The finding names the source. An estimate alone gets severity 2 at most, unless the task really fails.
+Often it does not know, it estimates. Words from site search, emails or calls that you give it come first (it does not open your inbox), then what the owner says, then comparable sites, then the agent's own estimate. The finding names the source. An estimate alone gets severity 2 at most, unless the task really fails.
 
 </details>
 
