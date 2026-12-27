@@ -76,7 +76,7 @@ Each finding names:
 - **Evidence**: seen or measured. For a missing word, also where the expected word comes from (step 3)
 - **Cause**, if you can tell: why the person gets stuck here, such as a missing word or missing feedback. "User error" is never the cause. If several findings share one, merge them
 - **Suggestion**: the smallest change that removes the cause, and how to check that it worked. For labels, give the exact words. It is a proposal, not tested
-- **Effort**, estimated: small (a text or a setting), medium (one page or component), large (several pages or a new flow). If you have not seen the code, it is a guess, so say so
+- **Effort**, estimated: small (a text or a setting), medium (one page or component), large (several pages or a new flow). If you have the code, look before you estimate: where the place is, how many files it touches, and whether something similar already exists. One level higher if it touches login, payment or stored data. If you have not seen the code, it is a guess, so say so
 - **Principle**: its number, plus the add-on if that produced the finding
 - **Severity**, estimated: 1 cosmetic, 2 minor, 3 major, 4 prevents the task
 

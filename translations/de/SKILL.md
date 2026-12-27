@@ -74,7 +74,7 @@ Jeder Befund nennt:
 - **Beleg**: gesehen oder gemessen. Bei einem fehlenden Wort auch, woher das erwartete Wort kommt (Schritt 3)
 - **Ursache**, wenn erkennbar: warum die Person hier stockt, etwa ein fehlendes Wort oder eine fehlende Rückmeldung. „Falsch bedient“ ist nie die Ursache. Haben mehrere Befunde dieselbe, fass sie zusammen
 - **Vorschlag**: die kleinste Änderung, die die Ursache behebt, und woran man merkt, dass es geholfen hat. Bei Beschriftungen die genauen Wörter. Es ist ein Vorschlag, nicht getestet
-- **Aufwand**, geschätzt: klein (ein Text oder eine Einstellung), mittel (eine Seite oder ein Baustein), groß (mehrere Seiten oder ein neuer Ablauf). Kennst du den Code nicht, ist es geraten, schreib das dazu
+- **Aufwand**, geschätzt: klein (ein Text oder eine Einstellung), mittel (eine Seite oder ein Baustein), groß (mehrere Seiten oder ein neuer Ablauf). Liegt der Code vor, sieh vor dem Schätzen hinein: wo die Stelle ist, wie viele Dateien sie berührt und ob es Ähnliches schon gibt. Eine Stufe höher, wenn Anmeldung, Zahlung oder gespeicherte Daten betroffen sind. Kennst du den Code nicht, ist es geraten, schreib das dazu
 - **Prinzip**: Nummer, dazu der Aufsatz, falls er den Befund geliefert hat
 - **Schwere**, geschätzt: 1 kosmetisch, 2 klein, 3 groß, 4 verhindert die Aufgabe
 
