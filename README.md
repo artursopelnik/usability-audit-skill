@@ -66,7 +66,7 @@ The seven principles of **ISO 9241-110**, as plain questions:
 - It is an inspection by an AI agent, not a test with real users.
 - It does not check accessibility. Use a WCAG audit for that.
 - Your agent needs a way to open the page, such as a browser tool.
-- It changes nothing and submits nothing on the site. One small Python script marks screenshots on your computer. It sends nothing anywhere.
+- It changes nothing and submits nothing on the site. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
 - Auf Deutsch: [translations/de](translations/de/SKILL.md)
 
 More answers, such as plugin install and updates, are in the [background](docs/background.md#questions).

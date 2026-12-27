@@ -87,7 +87,7 @@ The same flaw on every page is one finding, not ten. Also name what works well, 
 A short list is a valid result.
 
 ### Marked screenshots, if you can
-If you have a screenshot of the place and can run Python 3, mark the findings of severity 3 and 4 on it. [scripts/mark.py](scripts/mark.py) needs no installation, and its header explains the format. The numbers are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.
+If you have a screenshot of the place and can open an HTML file in a browser, mark the findings of severity 3 and 4 on it. The template is in [references/marked-screenshots.md](references/marked-screenshots.md). The numbers are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.
 
 ## Report
 Use the layout in [references/report-template.md](references/report-template.md): summary and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.

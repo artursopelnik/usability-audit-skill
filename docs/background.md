@@ -76,7 +76,7 @@ To update, run `npx skills update` or `/plugin marketplace update usability-audi
 
 ### What does my agent need?
 
-A way to open the page, such as a browser tool. With only code or a screenshot it still works, but more points stay open. Marked screenshots also need Python 3, with nothing to install on top.
+A way to open the page, such as a browser tool. With only code or a screenshot it still works, but more points stay open. Marked screenshots are made with a small HTML template, with nothing to install.
 
 ### How does it know which word visitors look for?
 
