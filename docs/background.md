@@ -69,8 +69,7 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 As a plugin in Claude Code:
 
 ```
-/plugin marketplace add artursopelnik/usability-audit-skill
-/plugin install usability-audit@usability-audit-skill
+/plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
 To update, run `npx skills update` or `/plugin marketplace update usability-audit-skill`.

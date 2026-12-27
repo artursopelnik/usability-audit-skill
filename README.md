@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110">
   <img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop">
-  <img src="https://img.shields.io/badge/works_in-Claude_Code-D97757?logo=claude&logoColor=white" alt="Works in Claude Code">
+  <img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills">
   <a href="https://skills.sh/artursopelnik/usability-audit-skill"><img src="https://img.shields.io/badge/skills.sh-usability--audit-black" alt="Listed on skills.sh"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
@@ -13,9 +13,7 @@
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
-<p align="center">
-  <img src="docs/images/missing-words.png" alt="Two phone menus of the same website. Before: a red box marks that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item." width="900">
-</p>
+![Two phone menus of the same website. Before: a dashed box says that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item.](docs/images/missing-words.png)
 
 <p align="center">
   <sub>Our own website: the contact page was missing from the menu, and the automated check said nothing.</sub>
@@ -25,6 +23,12 @@
 
 ```bash
 npx skills add artursopelnik/usability-audit-skill
+```
+
+Or as a plugin in Claude Code:
+
+```
+/plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
 Then ask in your own words:
@@ -37,11 +41,9 @@ Then ask in your own words:
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task?
 3. **Report what gets in the way.** Each finding comes with evidence and the smallest fix.
 
-<p align="center">
-  <img src="docs/images/marked.png" alt="Two marked screenshots of a made-up plumber website. Mark 1 is on an emergency number that cannot be tapped. Mark 2 is a dashed box with the missing word Contact in the menu." width="640">
-</p>
+![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
 
-<p align="center"><a href="skills/usability-audit/examples/sample-report.md"><b>See a full sample report</b></a></p>
+**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
 
 ## What it checks
 
@@ -64,9 +66,14 @@ The seven principles of **ISO 9241-110**, as plain questions:
 - It is an inspection by an AI agent, not a test with real users.
 - It does not check accessibility. Use a WCAG audit for that.
 - Your agent needs a way to open the page, such as a browser tool.
+- It changes nothing and submits nothing on the site. One small Python script marks screenshots on your computer. It sends nothing anywhere.
 - Auf Deutsch: [translations/de](translations/de/SKILL.md)
 
 More answers, such as plugin install and updates, are in the [background](docs/background.md#questions).
+
+## Tell us what it missed
+
+Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues) and say which problem it overlooked or got wrong. That helps more than a star.
 
 ## Credits
 
