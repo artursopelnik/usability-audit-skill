@@ -43,7 +43,7 @@ Then ask in your own words:
 
 ![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
 
-**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
+**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings, all fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
 
 ## What it checks
 

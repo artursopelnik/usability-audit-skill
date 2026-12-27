@@ -1,10 +1,25 @@
 # Usability audit: sotec-solutions.com
 
-> This is a real audit of our own website, run by an AI agent (Claude) with this skill. It shows the site as it was on the day of the audit. Labels are quoted in German, with a translation.
+> This is a real audit of our own website, run by an AI agent (Claude) with this skill. The findings show the site as it was at the time of the audit. All four were fixed the same day, see [After the audit](#after-the-audit). Labels are quoted in German, with a translation.
 
 27 December 2026 · home page, contact, book a call, how it works, legal notice, error page · phone 390 px, home page, contact and legal notice also on desktop 1280 px · Inspection without real users
 
 **Summary:** 4 of 5 tasks work without guessing. The biggest obstacle is the error page: on a phone it shows one tiny line of text and no menu. The price, the contract term and the ways to get in touch are easy to find.
+
+## After the audit
+
+All four findings are fixed on the live website (27 December 2026).
+
+![Three phone screens after the fixes: the error page with menu and links to Preis, Referenzen and Kontakt, the menu with Über uns, and the section about the founder.](images/real-after.png)
+
+| No. | What changed | How it was checked |
+|---|---|---|
+| 1 | The error page has the normal menu and footer, and links to the home page, "Preis", "Referenzen" and "Kontakt" | Opened `/preise` at 320, 390 and 820 px: normal text size, no sideways scrolling |
+| 2 | "Über uns" is in the menu and the footer, and leads to the section about the founder | Tapped at 320, 390 and 820 px: the section comes into view |
+| 3 | The Back button closes the legal notice | Opened at the end of the home page at 390 and 1280 px: Back closes it, same spot as before |
+| 4 | The chat button disappears while a form is on screen | Scrolled the contact form at 390 and 1280 px and the booking page at 390 px: no field covered |
+
+The checks ran in an automated browser (Chromium), not on real phones and not with real users. The check at 1280 px also showed that the chat button covered the contact form on a laptop, which the audit had missed. The fix covers that too.
 
 ## Visitors and tasks
 
