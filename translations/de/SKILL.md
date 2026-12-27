@@ -95,7 +95,7 @@ Nimm den Aufbau aus [references/berichtsvorlage.md](references/berichtsvorlage.m
 5. Was gut ist
 6. Was offen blieb und nur ein Test mit echten Nutzern klären kann
 
-Was zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
+Schlag oben vor, womit man anfängt: höchstens drei Befunde, zuerst Schwere 4, dann die schwersten mit dem kleinsten Aufwand. Was wirklich zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
 
 ## Quellen
 Eigene Zusammenfassung und eigene Prüffragen auf Grundlage von:

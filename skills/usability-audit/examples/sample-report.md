@@ -6,6 +6,8 @@
 
 **Summary:** 3 of 5 tasks work without guessing. The biggest obstacle is the emergency number: on a phone it is part of a picture and cannot be tapped. Services and prices are easy to find and clearly worded.
 
+**Start with:** No. 1 and No. 2. Both stand in the way of getting in touch, and both are small changes.
+
 ## Visitors and tasks
 
 - Homeowner, in the evening, on the phone, water on the floor, does not know the company. (assumption)

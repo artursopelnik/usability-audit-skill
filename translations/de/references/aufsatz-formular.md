@@ -1,6 +1,6 @@
 # Aufsatz: Formulare und Programme
 
-Nimm ihn dazu, wenn Besucher mehr tun als lesen: Buchung, längeres Formular, Kundenkonto, Programm im Browser. Eigene Fragen, angeregt von den acht goldenen Regeln von Ben Shneiderman.
+Nimm ihn dazu, wenn Besucher mehr tun als lesen: Buchung, längeres Formular, Kundenkonto, Programm im Browser. Eigene Fragen, die ersten acht angeregt von den acht goldenen Regeln von Ben Shneiderman.
 
 1. Funktioniert Gleiches überall gleich, auch in Farbe, Lage und Beschriftung der Knöpfe?
 2. Kommen Neulinge und geübte Nutzer gut durch, auch mit Tastatur oder auf kleinem Bildschirm?
@@ -10,5 +10,6 @@ Nimm ihn dazu, wenn Besucher mehr tun als lesen: Buchung, längeres Formular, Ku
 6. Lässt sich jeder Schritt zurücknehmen, ohne von vorn zu beginnen?
 7. Bestimmt der Nutzer das Tempo, oder drängen Zeitlimit, Fenster und Automatik?
 8. Muss man sich etwas von einem Schritt zum nächsten merken, das die Seite selbst zeigen könnte?
+9. Müssen Besucher etwas tun, das die Seite übernehmen könnte: eintippen, was sie schon weiß, eine Summe ausrechnen oder ohne Hilfe zwischen Angeboten wählen? Eine Empfehlung muss zum Besucher passen. Bezahlte Extras und Einwilligungen sind nie vorausgewählt.
 
 Quelle: Ben Shneiderman, The Eight Golden Rules of Interface Design, https://www.cs.umd.edu/~ben/goldenrules.html

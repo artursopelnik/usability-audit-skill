@@ -99,7 +99,7 @@ Use the layout in [references/report-template.md](references/report-template.md)
 5. What works well
 6. What stayed open and only a test with real users can answer
 
-What to fix first is decided by whoever knows the business and its goals.
+At the top, suggest where to start: three findings at most, severity 4 first, then the most severe ones that take the least effort. What is really fixed first is decided by whoever knows the business and its goals.
 
 ## Sources
 Own summary and own questions, based on:

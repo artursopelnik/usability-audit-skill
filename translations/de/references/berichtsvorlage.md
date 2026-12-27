@@ -4,6 +4,7 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 
 ## Regeln für den Aufbau
 - **Fazit zuerst.** Wer nur den oberen Teil liest, weiß, was klappt, was nicht und was die größte Hürde ist.
+- **„Damit anfangen“ nennt höchstens drei Befunde**, mit Nummer und Grund. Schwere 4 steht immer vorn, danach kommen die schwersten Befunde mit dem kleinsten Aufwand. Es ist ein Vorschlag. Bei nur einem Befund fällt die Zeile weg.
 - **Kein „bestanden“, keine Gesamtnote, keine Sicherheit in Prozent.** Eine Inspektion kann nicht beweisen, dass Menschen zum Ziel kommen. Zähl stattdessen Anliegen: „3 von 5 Anliegen klappen ohne Raten“.
 - **Titel sind Aufforderungen**, unter 80 Zeichen: „Kontakt ins Menü aufnehmen“, nicht „Problem mit Kontakt“.
 - **Symbole stehen nie allein.** Immer die Zahl oder das Wort dazuschreiben.
@@ -26,6 +27,8 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 [Datum] · [geprüfte Seiten] · [Geräte und Breiten] · Inspektion ohne echte Nutzer
 
 **Fazit:** [Wie viele Anliegen ohne Raten klappen. Die größte Hürde. Was gut ist. Zwei oder drei Sätze.]
+
+**Damit anfangen:** [Nr. 1 und Nr. 3, und warum in einem Satz]
 
 ## Besucher und Anliegen
 

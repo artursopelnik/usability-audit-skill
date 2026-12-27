@@ -4,6 +4,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 ## Rules for the layout
 - **Summary first.** Someone who reads only the top part knows what works, what does not and the biggest obstacle.
+- **"Start with" names three findings at most**, by number, with the reason. Severity 4 always comes first, then the most severe findings that take the least effort. It is a suggestion. Leave the line out if there is only one finding.
 - **No "passed", no overall score, no confidence in percent.** An inspection cannot prove that people succeed. Count tasks instead: "3 of 5 tasks work without guessing".
 - **Titles are requests**, under 80 characters: "Add contact to the menu", not "Contact problem".
 - **Symbols never stand alone.** Always write the number or the word next to them.
@@ -26,6 +27,8 @@ Use this layout for every report, in the language the user writes in. Translate 
 [Date] · [pages checked] · [devices and widths] · Inspection without real users
 
 **Summary:** [How many tasks work without guessing. The biggest obstacle. What works well. Two or three sentences.]
+
+**Start with:** [No. 1 and No. 3, and why in one sentence]
 
 ## Visitors and tasks
 
