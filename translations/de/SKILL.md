@@ -81,6 +81,8 @@ Jeder Befund nennt:
 
 Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
 
+**Gibt es ein Design-System oder gemeinsame Bausteine**, sieh zuerst dort nach. Steckt der Fehler in einem gemeinsamen Baustein, nenn ihn und schlag die Änderung dort vor, nicht Seite für Seite. Eine Abweichung vom Design-System allein ist kein Befund, erst wenn sie jemanden aufhält. Und dass etwas dem Design-System entspricht, entschuldigt nichts: Ein Baustein kann richtig eingesetzt sein und trotzdem verwirren.
+
 **Bewusste Entscheidungen sind keine Fehler.** Hat der Betreiber gesagt oder festgehalten, dass etwas so sein soll, etwa erst die Hilfeseiten und dann der Kontakt, führ es als Entscheidung auf und schreib dazu, was sie Besucher kostet, ohne Schwere und Vorschlag. Rate die Absicht nicht: Ist es nur vielleicht gewollt, bleibt es ein Befund, und die Frage danach kommt unter „Offen“.
 
 ### Markierte Screenshots, wenn es geht
