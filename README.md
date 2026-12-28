@@ -73,7 +73,7 @@ More answers, such as plugin install and updates, are in the [background](docs/b
 
 ## Tell us what it missed
 
-Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues) and say which problem it overlooked or got wrong. That helps more than a star.
+Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues) and say which problem it overlooked or got wrong.
 
 ## Credits
 
