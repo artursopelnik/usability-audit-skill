@@ -15,6 +15,7 @@ Write the report in the language the user writes in. Quote labels in their origi
 ## Rules
 - Every finding needs evidence others can check: page and screen, the exact label, or a measured value.
 - Look at the real pages in a browser, on a phone width and a desktop width. If you only have code or a screenshot, say so and mark the rest as open.
+- Audit pages and tasks, not single components. A component on its own does not show whether people reach their goal. If that is all you get, say so and ask for a page where it is used.
 - Change nothing, submit nothing, enter no real data.
 - What you have not seen is "open", not "good".
 - Invent nothing about users. Call assumptions assumptions.

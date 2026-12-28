@@ -13,6 +13,7 @@ Der häufigste Fehler dabei: Man prüft, ob das Vorhandene funktioniert, und üb
 ## Regeln
 - Jeder Befund braucht einen Beleg, den andere nachsehen können: Seite und Bildschirm, Beschriftung im Wortlaut oder Messwert.
 - Sieh dir die echten Seiten im Browser an, in Handy- und in Desktopbreite, oder die gelieferten Bilder davon. Hast du nur Code oder einen einzelnen Screenshot, sag das und lass den Rest offen.
+- Prüf Seiten und Aufgaben, keine einzelnen Bausteine. Ein Baustein allein zeigt nicht, ob jemand ans Ziel kommt. Bekommst du nur den, sag das und frag nach einer Seite, auf der er vorkommt.
 - Nichts verändern, nichts abschicken, keine echten Daten eingeben.
 - Was du nicht gesehen hast, ist „offen“, nicht „gut“.
 - Nichts über Nutzer erfinden. Annahmen heißen Annahmen.
