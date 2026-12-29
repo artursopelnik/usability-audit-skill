@@ -6,6 +6,7 @@ One HTML file next to the screenshot, nothing to install. Copy the template, put
 - **Position:** `left`, `top`, `width` and `height` in percent of the picture. A mark must not reach beyond the edge.
 - **Number:** the number of the finding, on the mark and in the list below.
 - **Missing word:** add the class `x` and write the word into the box. It gets a dashed frame where the word belongs.
+- **Text from the page:** write `&` as `&amp;`, `<` as `&lt;` and `>` as `&gt;`, so a label is shown as text and never runs as code. Add no scripts and nothing that loads from the internet.
 - **Colour `--c` by severity:** 4 `#b3261e`, 3 `#b45309`, 2 `#7a6200`, 1 `#5f6368`
 
 ```html

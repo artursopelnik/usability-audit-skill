@@ -6,6 +6,7 @@ Eine HTML-Datei neben dem Screenshot, ohne Installation. Vorlage kopieren, eigen
 - **Position:** `left`, `top`, `width` und `height` in Prozent des Bildes. Eine Markierung darf nicht über den Rand ragen.
 - **Nummer:** die Nummer des Befunds, an der Markierung und in der Liste darunter.
 - **Fehlendes Wort:** Klasse `x` dazu und das Wort in den Kasten schreiben. Er bekommt einen gestrichelten Rand an der Stelle, wo das Wort hingehört.
+- **Text von der Seite:** `&` als `&amp;`, `<` als `&lt;` und `>` als `&gt;` schreiben, damit eine Beschriftung als Text erscheint und nie als Code läuft. Keine Skripte einbauen und nichts, was aus dem Internet lädt.
 - **Farbe `--c` nach Schwere:** 4 `#b3261e`, 3 `#b45309`, 2 `#7a6200`, 1 `#5f6368`
 
 ```html
