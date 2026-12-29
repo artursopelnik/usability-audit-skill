@@ -10,7 +10,7 @@ Good: the phone number can be tapped on a phone. Every screen has one main thing
 Nielsen: 7 shortcuts, 8 only the essentials
 
 ## 2. Self-descriptiveness
-Is it clear on every screen where you are, what you can do here and what happens after the click?
+Is it clear on every screen where you are, what you can do here and what happens after the click? Can people tell beforehand that a link leaves the site, opens a new tab, downloads a file or starts another program? A screenshot does not reveal this: check the address and `target` of every link in menu, content and footer. A hint for screen readers alone does not count here, sighted people need an icon or a word. And it has to be marked the same way everywhere.
 
 Good: the current menu item is marked. After sending a form, the page says what happens next.
 
