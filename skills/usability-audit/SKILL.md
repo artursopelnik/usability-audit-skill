@@ -91,6 +91,7 @@ After the tasks and the controls, look once for these. Check or measure every po
 - **Same sign, same meaning**: does a number, colour, icon or abbreviation mean the same thing everywhere on the page? Read every picture, chart and legend as someone who sees it for the first time and has not read the rest.
 - **Legibility**: text on busy images, very small or pale text?
 - **Interruptions**: what covers the content on load or while scrolling, and how do people get rid of it?
+- **Moves by itself**: does something play or change on its own, such as an animation or a slideshow? Do people who reach it later still see it from the start, is there time to read it, and can they stop it and see it again?
 - **Phone**: does the page slide sideways? Are touch targets too close together or smaller than about 44 by 44 pixels?
 
 ## 5. Seven principles and add-on
