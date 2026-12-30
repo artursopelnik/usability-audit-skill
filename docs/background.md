@@ -82,13 +82,7 @@ Every finding needs evidence you can check. Severity and effort are estimates, a
 
 ### Can I use my own branding or format?
 
-Yes. The report is plain Markdown, so there is nothing to hook into. Pick what suits you:
-
-- **Ask for it:** "Give me the report as a PDF in our colours, the logo is in `logo.svg`." Your agent needs a tool that can create the file.
-- **Bring your own template:** copy the [report template](../skills/usability-audit/references/report-template.md), change it, and tell your agent to use your copy. An update would overwrite changes to the original.
-- **Convert it yourself:** save the Markdown and turn it into a PDF, a Word file or tickets with your own script.
-
-Whatever the format, please keep the evidence and the note that it was not a test with real users.
+Yes, just ask your agent, for example: "Make a PDF of the report in our colours, with our logo." The skill itself only writes text (Markdown), so your agent needs a way to create the file.
 
 ### Can I contribute?
 
