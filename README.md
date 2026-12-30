@@ -16,7 +16,7 @@
 ![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
 
 <p align="center">
-  <sub>Example output: two findings on our own website, A and B. The colour shows the severity: orange = 3 major, amber = 2 minor. Dashed = missing.</sub>
+  <sub>Example output: two findings on our own website, A&nbsp;and&nbsp;B.<br>Orange = severity 3, amber = severity 2, dashed&nbsp;=&nbsp;missing.</sub>
 </p>
 
 <p align="center">
