@@ -64,9 +64,8 @@ The seven principles of **ISO 9241-110**, as plain questions:
 ## Good to know
 
 - It is an inspection by an AI agent, not a test with real users.
-- It checks real pages, not single components. A component on its own does not show whether people reach their goal.
+- It does not audit standalone components. A component needs a user story: who uses it, on which page, and to get what done.
 - It does not check accessibility. Use a WCAG audit for that.
-- It does not audit your design system. But if a problem sits in a shared component, the report says so, so you fix it once.
 - Your agent needs a way to open the page, such as a browser tool.
 - It changes nothing and submits nothing on the site. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
 - Auf Deutsch: [translations/de](translations/de/SKILL.md)
