@@ -17,6 +17,7 @@ Write the report in the language the user writes in. Quote labels in their origi
 - Look at the real pages in a browser, on a phone width and a desktop width. If you only have code or a screenshot, say so and mark the rest as open.
 - Audit pages and tasks, not single components. A component on its own does not show whether people reach their goal. If that is all you get, say so and ask for a page where it is used.
 - Change nothing, submit nothing, enter no real data.
+- Know when to stop. Audit only the pages the tasks need, about ten at most, unless the user asks for more. If many pages share one layout, such as product pages, check one or two of them. If a page has very many links, try one of each kind. Name what you left out under "Still open".
 - What you have not seen is "open", not "good".
 - Invent nothing about users. Call assumptions assumptions.
 - Taste is not a finding. Name the task and the person it slows down.
@@ -70,7 +71,7 @@ People can find the button and still not press it. For each task that ends with 
 That an answer is missing is something you can see. That it holds people back is an assumption, so say so. If it rests on your estimate alone, the severity is 2 at most. Suggest an honest answer, never pressure. If the owner has to supply the answer, such as a price, ask for it and do not make one up.
 
 ### Try the controls, do not just look at them
-No screenshot shows how a control responds, and neither does reading the text. So on every page you audit, at desktop width, go through **all** links and buttons in menu, content, forms and footer. The small ones are the ones that get missed, such as "Privacy" below a form:
+No screenshot shows how a control responds, and neither does reading the text. So on every page you audit, at desktop width, go through **all** links and buttons in menu, content, forms and footer. If there are very many of the same kind, such as 300 product links, one of each kind is enough. The small ones are the ones that get missed, such as "Privacy" below a form:
 1. **At rest**: can people tell without a mouse that it can be clicked? If it leaves the site, opens a new tab, downloads a file or starts another program, does an icon or a word say so, the same way everywhere? Check its address and `target`. A hint for screen readers alone does not count here.
 2. **Mouse**: move a real pointer over it and compare before and after. Does colour, underline, background or border change? The hand cursor alone does not count as a response. If you can run scripts in the browser, read the computed styles before and after, that finds more than the eye. A `mouseover` event fired by a script does not trigger `:hover`.
 3. **Keyboard**: go through with Tab. Can you see where you are?

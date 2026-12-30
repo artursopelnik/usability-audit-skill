@@ -117,7 +117,7 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 **How long does it take, and what does it use up?** One example: a check of a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly the pages and screenshots your agent looks at, so a larger website takes more.
 
-**My website has thousands of pages. Will it ever finish?** Yes. It does not follow every link. It walks the three to five most common tasks and looks at the pages they need. The report lists which pages it checked. To keep it small, name the tasks or pages that matter most to you.
+**My website has thousands of pages. Will it ever finish?** Yes. It does not follow every link. It walks the three to five most common tasks and looks at the pages they need, about ten at most. If many pages share one layout, such as product pages, it checks one or two of them. The report says what it checked and what it left out. To keep it small, name the tasks or pages that matter most to you.
 
 **Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
 

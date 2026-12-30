@@ -15,6 +15,7 @@ Der häufigste Fehler dabei: Man prüft, ob das Vorhandene funktioniert, und üb
 - Sieh dir die echten Seiten im Browser an, in Handy- und in Desktopbreite, oder die gelieferten Bilder davon. Hast du nur Code oder einen einzelnen Screenshot, sag das und lass den Rest offen.
 - Prüf Seiten und Aufgaben, keine einzelnen Bausteine. Ein Baustein allein zeigt nicht, ob jemand ans Ziel kommt. Bekommst du nur den, sag das und frag nach einer Seite, auf der er vorkommt.
 - Nichts verändern, nichts abschicken, keine echten Daten eingeben.
+- Finde ein Ende. Prüf nur die Seiten, die für die Aufgaben nötig sind, höchstens etwa zehn, außer es werden ausdrücklich mehr gewünscht. Haben viele Seiten denselben Aufbau, etwa Produktseiten, reichen ein oder zwei davon. Hat eine Seite sehr viele Links, probier von jeder Art einen. Was du weggelassen hast, steht unter „Offen“.
 - Was du nicht gesehen hast, ist „offen“, nicht „gut“.
 - Nichts über Nutzer erfinden. Annahmen heißen Annahmen.
 - Geschmack ist kein Befund. Sag, bei welcher Aufgabe es wen bremst.
@@ -68,7 +69,7 @@ Man kann den Knopf finden und trotzdem nicht drücken. Sieh dir bei jeder Aufgab
 Dass eine Antwort fehlt, kannst du sehen. Dass es jemanden abhält, ist eine Annahme, schreib das dazu. Beruht sie nur auf deiner Einschätzung, ist die Schwere höchstens 2. Schlag eine ehrliche Antwort vor, nie Druck. Kann nur der Betreiber sie geben, etwa einen Preis, frag danach und erfinde keine.
 
 ### Bedienelemente anfassen, nicht nur ansehen
-Reaktionen sieht man auf keinem Screenshot und beim Lesen des Textes auch nicht. Geh deshalb auf jeder geprüften Seite in Desktopbreite **alle** Links und Knöpfe durch, in Menü, Inhalt, Formular und Fuß. Gerade die kleinen werden übersehen, etwa „Datenschutz“ unter einem Formular:
+Reaktionen sieht man auf keinem Screenshot und beim Lesen des Textes auch nicht. Geh deshalb auf jeder geprüften Seite in Desktopbreite **alle** Links und Knöpfe durch, in Menü, Inhalt, Formular und Fuß. Gibt es sehr viele von derselben Art, etwa 300 Produktlinks, reicht von jeder Art einer. Gerade die kleinen werden übersehen, etwa „Datenschutz“ unter einem Formular:
 1. **Ruhe**: Erkennt man ohne Maus, dass man klicken kann? Verlässt der Link die Website, öffnet er einen neuen Tab, lädt er eine Datei oder startet er ein anderes Programm: Sagt das ein Symbol oder ein Wort, überall auf dieselbe Weise? Sieh Adresse und `target` nach. Ein Hinweis nur für Screenreader zählt hier nicht.
 2. **Maus**: Fahr mit einem echten Mauszeiger darüber und vergleich vorher und nachher. Ändert sich Farbe, Strich, Fläche oder Rahmen? Der Handzeiger allein zählt nicht als Reaktion. Kannst du Skripte im Browser ausführen, lies die berechneten Stile davor und danach aus, das findet mehr als das Auge. Ein per Skript ausgelöstes Ereignis `mouseover` löst `:hover` nicht aus.
 3. **Tastatur**: Geh mit Tab durch. Sieht man, wo man ist?
