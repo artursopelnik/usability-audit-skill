@@ -85,6 +85,7 @@ After the tasks and the controls, look once for these. Check or measure every po
 - **Clickable or not**: does anything look clickable that is not, such as underlined text or a card that looks like a button? And do things that look the same lead to the same kind of destination on every page?
 - **Text**: does the page start with what people came for, in everyday words, or with an introduction? Can they skim the rest? Name long passages without subheadings.
 - **Belongs together**: can people see at a glance which label goes with which field, which price with which offer, which heading with which text? Things that belong together sit closer to each other than to the next thing, on the phone too.
+- **Same sign, same meaning**: does a number, colour, icon or abbreviation mean the same thing everywhere on the page? Read every picture, chart and legend as someone who sees it for the first time and has not read the rest.
 - **Legibility**: text on busy images, very small or pale text?
 - **Interruptions**: what covers the content on load or while scrolling, and how do people get rid of it?
 - **Phone**: does the page slide sideways? Are touch targets too close together or smaller than about 44 by 44 pixels?
@@ -103,7 +104,7 @@ Then take the add-on that fits the page:
 Two at most, and only for the pages they concern. A company website with a short contact form needs none. Say in the report which one you took and why. Add-ons produce findings, not a second list of grades. If a question hits the same thing as a principle, it counts once.
 
 ## 6. Findings
-Each finding names:
+Findings get letters: A, B, C. Numbers would be mistaken for the severity. Each finding names:
 - **Place**: page, screen, element
 - **Observation**: what is there or missing, in one sentence
 - **Consequence**: which task it slows down, and for whom
@@ -127,7 +128,7 @@ The same flaw on every page is one finding, not ten. List every place. Also name
 **Deliberate decisions are not flaws.** If the owner has told you or written down that something is meant to be this way, such as leading to help pages before contact, list it as a decision together with what it costs visitors, and leave out severity and suggestion. Do not guess the intent: if it only might be deliberate, keep the finding and ask in "Still open".
 
 ### Marked screenshots, if you can
-If you have a screenshot of the place and can open an HTML file in a browser, mark the findings of severity 3 and 4 on it. The template is in [references/marked-screenshots.md](references/marked-screenshots.md). The numbers are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.
+If you have a screenshot of the place and can open an HTML file in a browser, mark the findings of severity 3 and 4 on it. The template is in [references/marked-screenshots.md](references/marked-screenshots.md). The letters are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.
 
 ## Report
 Use the layout in [references/report-template.md](references/report-template.md): summary, where to start and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.

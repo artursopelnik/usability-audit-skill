@@ -6,7 +6,7 @@
 
 **Summary:** 3 of 5 tasks work without guessing. The biggest obstacle is the emergency number: on a phone it is part of a picture and cannot be tapped. Services and prices are easy to find and clearly worded.
 
-**Start with:** No. 1 and No. 2. Both stand in the way of getting in touch, and both are small changes.
+**Start with:** A and B. Both stand in the way of getting in touch, and both are small changes.
 
 ## Visitors and tasks
 
@@ -23,17 +23,17 @@
 
 ## Findings at a glance
 
-| No. | Severity | Effort | Finding | Place | Evidence |
+| Finding | Severity | Effort | What to do | Place | Evidence |
 |---|---|---|---|---|---|
-| 1 | 🔴 4 | small | Make the emergency number tappable | Emergency page, header picture | seen |
-| 2 | 🟠 3 | small | Name the contact page "Contact" | Menu, all pages | seen |
-| 3 | 🟡 2 | small | Say when an answer will come | Contact page, after the form | seen |
+| A | 🔴 4 | small | Make the emergency number tappable | Emergency page, header picture | seen |
+| B | 🟠 3 | small | Name the contact page "Contact" | Menu, all pages | seen |
+| C | 🟡 2 | small | Say when an answer will come | Contact page, after the form | seen |
 
 ## Findings in detail
 
-### 1. Make the emergency number tappable
+### A. Make the emergency number tappable
 
-<img src="images/emergency-marked.png" alt="Emergency page on a phone. Mark 1 is on the phone number in the header picture." width="360">
+<img src="images/emergency-marked.png" alt="Emergency page on a phone. Mark A is on the phone number in the header picture." width="360">
 
 - **Place:** Emergency page on the phone, header picture
 - **Observation:** The number is part of the picture. There is no text and no link.
@@ -44,9 +44,9 @@
 - **Effort:** small, one button on one page. The code was not checked.
 - **Principle:** 1, suitability for the user's tasks
 
-### 2. Name the contact page "Contact"
+### B. Name the contact page "Contact"
 
-<img src="images/menu-marked.png" alt="Open menu on a phone. Mark 2 is a dashed box with the word Contact next to Project start." width="360">
+<img src="images/menu-marked.png" alt="Open menu on a phone. Mark B is a dashed box with the word Contact next to Project start." width="360">
 
 - **Place:** Main menu and footer, all pages
 - **Observation:** The menu says "Project start". The word "Contact" does not appear anywhere.
@@ -57,7 +57,7 @@
 - **Effort:** small, one label in the menu and footer. The code was not checked.
 - **Principle:** 3, conformity with user expectations
 
-### 3. Say when an answer will come
+### C. Say when an answer will come
 
 - **Place:** Contact page, message after sending
 - **Observation:** According to the owner, the message says only "Thank you".

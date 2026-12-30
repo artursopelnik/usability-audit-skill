@@ -2,7 +2,7 @@
 
 > This is a real audit of our own website, run by an AI agent (Claude) with this skill. The findings show the site as it was at the time of the audit. All four were fixed the same day, see [After the audit](#after-the-audit). Labels are quoted in German, with a translation.
 >
-> It was written with an earlier version of the skill, which did not count steps and controls yet.
+> It was written with an earlier version of the skill, which did not count steps and controls yet. The findings had numbers then. They got letters later, so that nobody mixes them up with severity.
 
 27 December 2026 · home page, contact, book a call, how it works, legal notice, error page · phone 390 px, home page, contact and legal notice also on desktop 1280 px · Inspection without real users
 
@@ -14,12 +14,12 @@ All four findings are fixed on the live website (27 December 2026).
 
 ![Three phone screens after the fixes: the error page with menu and links to Preis, Referenzen and Kontakt, the menu with Über uns, and the section about the founder.](images/real-after.png)
 
-| No. | What changed | How it was checked |
+| Finding | What changed | How it was checked |
 |---|---|---|
-| 1 | The error page has the normal menu and footer, and links to the home page, "Preis", "Referenzen" and "Kontakt" | Opened `/preise` at 320, 390 and 820 px: normal text size, no sideways scrolling |
-| 2 | "Über uns" is in the menu and the footer, and leads to the section about the founder | Tapped at 320, 390 and 820 px: the section comes into view |
-| 3 | The Back button closes the legal notice | Opened at the end of the home page at 390 and 1280 px: Back closes it, same spot as before |
-| 4 | The chat button disappears while a form is on screen | Scrolled the contact form at 390 and 1280 px and the booking page at 390 px: no field covered |
+| A | The error page has the normal menu and footer, and links to the home page, "Preis", "Referenzen" and "Kontakt" | Opened `/preise` at 320, 390 and 820 px: normal text size, no sideways scrolling |
+| B | "Über uns" is in the menu and the footer, and leads to the section about the founder | Tapped at 320, 390 and 820 px: the section comes into view |
+| C | The Back button closes the legal notice | Opened at the end of the home page at 390 and 1280 px: Back closes it, same spot as before |
+| D | The chat button disappears while a form is on screen | Scrolled the contact form at 390 and 1280 px and the booking page at 390 px: no field covered |
 
 The checks ran in an automated browser (Chromium), not on real phones and not with real users. The check at 1280 px also showed that the chat button covered the contact form on a laptop, which the audit had missed. The fix covers that too.
 
@@ -38,18 +38,18 @@ The checks ran in an automated browser (Chromium), not on real phones and not wi
 
 ## Findings at a glance
 
-| No. | Severity | Effort | Finding | Place | Evidence |
+| Finding | Severity | Effort | What to do | Place | Evidence |
 |---|---|---|---|---|---|
-| 1 | 🟠 3 | small | Give the error page the normal menu | Error page | measured |
-| 2 | 🟡 2 | small | Add "Über uns" to the menu | Menu, footer | seen |
-| 3 | 🟡 2 | small | Let the Back button close the legal notice | Legal notice | measured |
-| 4 | ⚪ 1 | small | Keep the chat button off the form fields | Contact form, book a call | seen |
+| A | 🟠 3 | small | Give the error page the normal menu | Error page | measured |
+| B | 🟡 2 | small | Add "Über uns" to the menu | Menu, footer | seen |
+| C | 🟡 2 | small | Let the Back button close the legal notice | Legal notice | measured |
+| D | ⚪ 1 | small | Keep the chat button off the form fields | Contact form, book a call | seen |
 
 ## Findings in detail
 
-### 1. Give the error page the normal menu
+### A. Give the error page the normal menu
 
-![Error page on a phone. Mark 1 is on the only line of text, which is tiny.](images/real-not-found-marked.png)
+![Error page on a phone. Mark A is on the only line of text, which is tiny.](images/real-not-found-marked.png)
 
 - **Place:** Error page, for example after typing `/preise` (prices) or `/impressum` (legal notice)
 - **Observation:** The page has one line, "Diese Seite gibt es nicht. Zur Startseite" (this page does not exist, to the home page). There is no logo, no menu and no contact.
@@ -60,9 +60,9 @@ The checks ran in an automated browser (Chromium), not on real phones and not wi
 - **Effort:** small, one page. The code was not checked.
 - **Principle:** 6, use error robustness
 
-### 2. Add "Über uns" to the menu
+### B. Add "Über uns" to the menu
 
-![Open menu on a phone. Mark 2 is a dashed box with the words Über uns below Kontakt.](images/real-menu-marked.png)
+![Open menu on a phone. Mark B is a dashed box with the words Über uns below Kontakt.](images/real-menu-marked.png)
 
 - **Place:** Main menu and footer
 - **Observation:** The menu says Referenzen, Leistungen, Automatisierung, Branchen, Preis, Kontakt. Nothing points to the people behind the company. A section about the founder is on the contact page and at the very end of the home page.
@@ -73,7 +73,7 @@ The checks ran in an automated browser (Chromium), not on real phones and not wi
 - **Effort:** small, one link. The code was not checked.
 - **Principle:** 3, conformity with user expectations
 
-### 3. Let the Back button close the legal notice
+### C. Let the Back button close the legal notice
 
 - **Place:** Footer, "Impressum" (legal notice)
 - **Observation:** The legal notice opens as a layer over the page. The browser's Back button does not just close it, it leaves the page.
@@ -84,7 +84,7 @@ The checks ran in an automated browser (Chromium), not on real phones and not wi
 - **Effort:** small, one component. The code was not checked.
 - **Principle:** 5, controllability
 
-### 4. Keep the chat button off the form fields
+### D. Keep the chat button off the form fields
 
 - **Place:** Phone, contact form on the home page and day selection under "Termin" (book a call)
 - **Observation:** While scrolling, the round chat button covers the right end of a field or part of a day.

@@ -83,6 +83,7 @@ Nach den Aufgaben und den Bedienelementen einmal gezielt danach suchen. Jeder Pu
 - **Klickbar oder nicht**: Sieht etwas anklickbar aus, das es nicht ist, etwa unterstrichener Text oder eine Karte, die wie ein Knopf wirkt? Führt, was gleich aussieht, auch auf jeder Seite zur gleichen Art von Ziel?
 - **Text**: Beginnt die Seite mit dem, wofür man gekommen ist, in Alltagsworten, oder mit einer Einleitung? Kann man den Rest überfliegen? Lange Absätze ohne Zwischenüberschrift nennen.
 - **Zusammengehöriges**: Sieht man auf einen Blick, welche Beschriftung zu welchem Feld gehört, welcher Preis zu welchem Angebot, welche Überschrift zu welchem Text? Was zusammengehört, steht näher beieinander als am Nächsten, auch am Handy.
+- **Gleiches Zeichen, gleiche Bedeutung**: Bedeutet eine Zahl, eine Farbe, ein Symbol oder eine Abkürzung überall auf der Seite dasselbe? Lies jedes Bild, jedes Diagramm und jede Legende wie jemand, der sie zum ersten Mal sieht und den Rest nicht gelesen hat.
 - **Lesbarkeit**: Schrift auf unruhigen Bildern, sehr kleine oder blasse Schrift?
 - **Störer**: Was legt sich beim Laden oder Scrollen über den Inhalt, und wie wird man es los?
 - **Handy**: Rutscht die Seite seitlich? Liegen Tippflächen zu dicht oder sind sie kleiner als etwa 44 mal 44 Pixel?
@@ -101,7 +102,7 @@ Nimm dann den Aufsatz dazu, der zur Seite passt:
 Höchstens zwei, und nur für die Seiten, die es betrifft. Eine Firmenwebsite mit kurzem Kontaktformular braucht keinen. Nenn im Bericht, welchen du genommen hast und warum. Aus den Aufsätzen entstehen Befunde, keine zweite Liste mit Noten. Trifft eine Frage dasselbe wie ein Prinzip, zählt es einmal.
 
 ## 6. Befunde
-Jeder Befund nennt:
+Befunde bekommen Buchstaben: A, B, C. Nummern würde man mit der Schwere verwechseln. Jeder Befund nennt:
 - **Ort**: Seite, Bildschirm, Element
 - **Beobachtung**: was da ist oder fehlt, in einem Satz
 - **Folge**: welche Aufgabe wen bremst
@@ -125,7 +126,7 @@ Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn alle Stellen. 
 **Bewusste Entscheidungen sind keine Fehler.** Hat der Betreiber gesagt oder festgehalten, dass etwas so sein soll, etwa erst die Hilfeseiten und dann der Kontakt, führ es als Entscheidung auf und schreib dazu, was sie Besucher kostet, ohne Schwere und Vorschlag. Rate die Absicht nicht: Ist es nur vielleicht gewollt, bleibt es ein Befund, und die Frage danach kommt unter „Offen“.
 
 ### Markierte Screenshots, wenn es geht
-Hast du einen Screenshot der Stelle und kannst eine HTML-Datei im Browser öffnen, markier darauf die Befunde mit Schwere 3 und 4. Die Vorlage steht in [references/markierte-screenshots.md](references/markierte-screenshots.md). Die Nummern sind die der Befunde. Ein fehlendes Wort bekommt einen gestrichelten Kasten an der Stelle, wo es hingehört. Sieh dir jedes Ergebnis an: Sitzt eine Markierung falsch, korrigier sie einmal, und sitzt sie dann noch falsch, lass das Bild weg. Keine Screenshots mit persönlichen Daten nehmen. Auch ohne Bilder ist der Bericht vollständig.
+Hast du einen Screenshot der Stelle und kannst eine HTML-Datei im Browser öffnen, markier darauf die Befunde mit Schwere 3 und 4. Die Vorlage steht in [references/markierte-screenshots.md](references/markierte-screenshots.md). Die Buchstaben sind die der Befunde. Ein fehlendes Wort bekommt einen gestrichelten Kasten an der Stelle, wo es hingehört. Sieh dir jedes Ergebnis an: Sitzt eine Markierung falsch, korrigier sie einmal, und sitzt sie dann noch falsch, lass das Bild weg. Keine Screenshots mit persönlichen Daten nehmen. Auch ohne Bilder ist der Bericht vollständig.
 
 ## Bericht
 Nimm den Aufbau aus [references/berichtsvorlage.md](references/berichtsvorlage.md): Fazit, Einstieg und Tabellen zuerst, Einzelheiten darunter. Ist ein anderes Format verlangt, gilt das, der Inhalt bleibt.

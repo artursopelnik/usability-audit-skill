@@ -4,9 +4,10 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 ## Rules for the layout
 - **Summary first.** Someone who reads only the top part knows what works, what does not and the biggest obstacle.
-- **"Start with" names three findings at most**, by number, with the reason. Severity 4 always comes first, then the most severe findings that take the least effort. It is a suggestion. Leave the line out if there is only one finding.
+- **"Start with" names three findings at most**, by letter, with the reason. Severity 4 always comes first, then the most severe findings that take the least effort. It is a suggestion. Leave the line out if there is only one finding.
 - **No "passed", no overall score, no confidence in percent.** An inspection cannot prove that people succeed. Count tasks instead: "3 of 5 tasks work without guessing".
 - **Titles are requests**, under 80 characters: "Add contact to the menu", not "Contact problem".
+- **Findings get letters, severity gets numbers.** A, B, C in the order of the table, and the same letter everywhere: in the table, the titles and on the screenshots.
 - **Symbols never stand alone.** Always write the number or the word next to them. Severity: 🔴 4, 🟠 3, 🟡 2, ⚪ 1.
 - **Evidence** is "seen" or "measured". A suspicion without evidence belongs under "Still open".
 - **Sort by severity**, the worst first. With more than ten findings, put severity 1 in a short list after the details.
@@ -21,7 +22,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 **Summary:** [How many tasks work without guessing. The biggest obstacle. What works well. Two or three sentences.]
 
-**Start with:** [No. 1 and No. 3, and why in one sentence]
+**Start with:** [A and C, and why in one sentence]
 
 ## Visitors and tasks
 
@@ -33,13 +34,13 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 ## Findings at a glance
 
-| No. | Severity | Effort | Finding | Place | Evidence |
+| Finding | Severity | Effort | What to do | Place | Evidence |
 |---|---|---|---|---|---|
-| 1 | 🟠 3 | small / medium / large | [request, under 80 characters] | [page, element] | seen / measured |
+| A | 🟠 3 | small / medium / large | [request, under 80 characters] | [page, element] | seen / measured |
 
 ## Findings in detail
 
-### 1. [same title as in the table]
+### A. [same title as in the table]
 
 [Marked screenshot, if there is one. The alt text says what is marked.]
 

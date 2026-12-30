@@ -4,7 +4,7 @@ One HTML file next to the screenshot, nothing to install. Copy the template, put
 
 - **Picture:** `src` is the file name of the screenshot, in the same folder.
 - **Position:** `left`, `top`, `width` and `height` in percent of the picture. A mark must not reach beyond the edge.
-- **Number:** the number of the finding, on the mark and in the list below.
+- **Letter:** the letter of the finding, on the mark and in the list below.
 - **Missing word:** add the class `x` and write the word into the box. It gets a dashed frame where the word belongs.
 - **Text from the page:** write `&` as `&amp;`, `<` as `&lt;` and `>` as `&gt;`, so a label is shown as text and never runs as code. Add no scripts and nothing that loads from the internet.
 - **Colour `--c` by severity:** 4 `#b3261e`, 3 `#b45309`, 2 `#7a6200`, 1 `#5f6368`
@@ -24,11 +24,11 @@ li{margin-top:6px;text-wrap:balance}
 li strong{color:var(--c)}
 </style>
 <figure><img alt="" src="menu.png">
-<div class="m" style="--c:#b45309;left:5%;top:20%;width:90%;height:8%"><b>1</b></div>
-<div class="m x" style="--c:#7a6200;left:5%;top:60%;width:50%;height:8%"><b>2</b>Contact</div>
+<div class="m" style="--c:#b45309;left:5%;top:20%;width:90%;height:8%"><b>A</b></div>
+<div class="m x" style="--c:#7a6200;left:5%;top:60%;width:50%;height:8%"><b>B</b>Contact</div>
 </figure>
 <ul>
-<li style="--c:#b45309"><strong>1.</strong> Make the phone number a link <strong>(severity 3, major)</strong></li>
-<li style="--c:#7a6200"><strong>2.</strong> Add "Contact" to the menu <strong>(severity 2, minor)</strong></li>
+<li style="--c:#b45309"><strong>A.</strong> Make the phone number a link <strong>(severity 3, major)</strong></li>
+<li style="--c:#7a6200"><strong>B.</strong> Add "Contact" to the menu <strong>(severity 2, minor)</strong></li>
 </ul></html>
 ```
