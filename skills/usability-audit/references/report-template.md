@@ -9,7 +9,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 - **Titles are requests**, under 80 characters: "Add contact to the menu", not "Contact problem".
 - **Findings get letters, severity gets numbers.** A, B, C in the order of the table, and the same letter everywhere: in the table, the titles and on the screenshots.
 - **Symbols never stand alone.** Always write the number or the word next to them. Severity: 🔴 4, 🟠 3, 🟡 2, ⚪ 1.
-- **Evidence** is "seen" or "measured". A suspicion without evidence belongs under "Still open".
+- **Evidence** is "seen", "measured" or "read in code". A suspicion without evidence belongs under "Still open".
 - **Sort by severity**, the worst first. With more than ten findings, put severity 1 in a short list after the details.
 - No findings is a valid result. Do not fill the table for its own sake.
 
@@ -26,7 +26,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 ## Visitors and tasks
 
-[One sentence per visitor group. Mark assumptions as assumptions.]
+[One sentence per visitor group. Mark assumptions as assumptions. Add what is at stake, if a mistake can cost health, money, rights or something that cannot be undone.]
 
 | Task | Result | Steps | Where it gets stuck |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 | Finding | Severity | Effort | What to do | Place | Evidence |
 |---|---|---|---|---|---|
-| A | 🟠 3 | small / medium / large | [request, under 80 characters] | [page, element] | seen / measured |
+| A | 🟠 3 | small / medium / large | [request, under 80 characters] | [page, element] | seen / measured / read in code |
 
 ## Findings in detail
 

@@ -94,7 +94,7 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 
 Every finding gets a severity from 1 to 4. In the [example at the top](#usability-audit-skill), A is a 3 and B is a 2.
 
-Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back?
+Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money, rights or something that cannot be undone, a 1 or 2 goes up one level.
 
 | Severity | Meaning |
 |---|---|
@@ -198,6 +198,6 @@ Found a vulnerability? Report it privately via [GitHub private vulnerability rep
 
 ## Credits
 
-Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti, and its list of frameworks prompted the new questions in version 1.3.0. The "Start with" line and the form question about work the page could do are prompted by the [UX skills](https://www.tommyjepsen.com/skills) of Tommy Jepsen.
+Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti, and its list of frameworks prompted the new questions in version 1.3.0. The "Start with" line and the form question about work the page could do are prompted by the [UX skills](https://www.tommyjepsen.com/skills) of Tommy Jepsen. The questions about empty states, what is at stake and the way out are prompted by [another ux-audit-skill](https://github.com/paulunemoon/ux-audit-skill) by Pauline Mila Alonso.
 
 [MIT License](LICENSE)

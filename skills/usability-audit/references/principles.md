@@ -51,4 +51,4 @@ Good: photos of the real team, reviews with a source, a full address.
 
 Nielsen: no direct counterpart
 
-The opposite is a finding too: fake scarcity, hidden costs, or buttons that make people feel guilty.
+The opposite is a finding too: fake scarcity, hidden costs, or buttons that make people feel guilty. So is a way out that is harder than the way in, such as refusing cookies compared with accepting them, or cancelling compared with signing up.

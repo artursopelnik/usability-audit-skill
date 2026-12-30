@@ -30,6 +30,8 @@ Write the report in the language the user writes in. Quote labels in their origi
 ## 1. Context of use: who comes, with what, in which situation?
 Describe two or three visitor groups in one sentence each: who, which device, which situation, what they already know. Example: "Homeowner, evening, on the phone, water stain on the ceiling, does not know the company." Use what the owner tells you, search terms and visitor numbers. If there is nothing, make assumptions and label them.
 
+Also say what is at stake for them: can a mistake here cost health, money, rights or something that cannot be undone? On most company websites the answer is no, then leave it out.
+
 ## 2. Tasks: what do they want to get done?
 List the three to five most common tasks from the visitor's point of view, not as features of the site. "Find out whether they take small jobs", not "view services page". On the website of a company people want to hire or visit, **getting in touch is almost always one of them**, and price, opening hours, directions and who is behind the site often are too. In a web app or an internal tool it often is not: there people want to get their work done and, when stuck, look for help. A missing "Contact" is only a finding if these visitors need it.
 
@@ -109,7 +111,7 @@ Findings get letters: A, B, C. Numbers would be mistaken for the severity. Each 
 - **Place**: page, screen, element
 - **Observation**: what is there or missing, in one sentence
 - **Consequence**: which task it slows down, and for whom
-- **Evidence**: seen or measured. For a missing word, also where the expected word comes from (step 3)
+- **Evidence**: seen, measured or read in the code. Code shows what exists, not how it looks or responds, so leave that part open. For a missing word, also where the expected word comes from (step 3)
 - **Cause**, if you can tell: why the person gets stuck here, such as a missing word or missing feedback. "User error" is never the cause. If several findings share one, merge them
 - **Suggestion**: the smallest change that removes the cause, and how to check that it worked. Give the direction, not the design. For labels, give the exact words. It is a proposal, not tested
 - **Effort**, estimated: small (a text or a setting), medium (one page or component), large (several pages or a new flow). If you have the code, look before you estimate: where the place is, how many files it touches, and whether something similar already exists. One level higher if it touches login, payment or stored data. If you have not seen the code, it is a guess, so say so
@@ -119,6 +121,8 @@ Findings get letters: A, B, C. Numbers would be mistaken for the severity. Each 
   - **3 major**: they get past it only by guessing or with a detour, and it keeps coming back
   - **2 minor**: it slows a task down once, or it blocks something that is not one of the tasks
   - **1 cosmetic**: people notice it, but it holds nobody up
+
+  If the flaw can lead to a mistake that costs health, money, rights or something that cannot be undone, a 1 or 2 goes up one level. Say so in the finding. The limits for estimates in steps 3 and 4 still apply.
 
 The same flaw on every page is one finding, not ten. List every place. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
 
