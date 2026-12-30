@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110">
-  <img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop">
-  <img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills">
+  <a href="#what-it-checks"><img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110"></a>
+  <a href="#what-it-checks"><img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills"></a>
   <a href="https://skills.sh/artursopelnik/usability-audit-skill"><img src="https://img.shields.io/badge/skills.sh-usability--audit-black" alt="Listed on skills.sh"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
@@ -41,11 +41,13 @@
 
 ## Install
 
+Your agent needs a way to open web pages, such as a browser tool.
+
 ```bash
 npx skills add artursopelnik/usability-audit-skill
 ```
 
-Or as a plugin in Claude Code:
+Or as a plugin in Claude Code (2.1.275 or later):
 
 ```
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
@@ -106,7 +108,7 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 **Can I give it screenshots or a design draft?** Yes, but more stays open. It is made for the live website, because a picture does not show what happens after a click.
 
-**Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
+**Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent audits only the website you name. It may look at two or three comparable sites to see which words they use.
 
 **Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
 
@@ -114,7 +116,13 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 **Can it audit a single component?** No. A component needs a user story: who uses it, on which page, and to get what done.
 
-**Is there a German version?** Ja: [translations/de](translations/de/SKILL.md)
+**Can I get the report in my language?** Yes, just ask in it. The report comes in the language you write in.
+
+**Is there a German version?** Ja. You do not need it for a German report, but the [skill itself is translated](translations/de/SKILL.md) too. It has the same name, so install one or the other:
+
+```bash
+npx skills add https://github.com/artursopelnik/usability-audit-skill/tree/main/translations/de
+```
 
 More answers, such as how to update or use your own branding, are in the [background](docs/background.md#questions), along with all sources and a comparison with other skills.
 
