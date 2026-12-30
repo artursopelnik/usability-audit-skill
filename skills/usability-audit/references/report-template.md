@@ -60,6 +60,8 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 Add-on: [which one and why, or "none" and why]
 
+Controls tried: [number of links and buttons per page, and how many did not respond. If you could not try them: open, and why]
+
 ## What works well
 
 - [keep this in the next redesign]

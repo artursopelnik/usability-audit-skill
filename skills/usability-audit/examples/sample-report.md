@@ -82,6 +82,8 @@
 
 Add-on: none. The contact form has three fields, and there is no booking, dashboard or shop.
 
+Controls tried: home page 24, services 15, prices 14, emergency 11, contact 17. All of them respond to mouse and keyboard. The emergency number is not among them, because it is not a link.
+
 ## What works well
 
 - Prices are given as a range, with an example for a small job.
@@ -90,6 +92,14 @@ Add-on: none. The contact form has three fields, and there is no booking, dashbo
 ## Odd, but can stay
 
 - The menu item "Emergency" is red. It stands out, but that is what it is for.
+
+## Checked and ruled out
+
+- The contact form seemed to lose its entries after going back. That was the automated browser. In a normal browser, the test words were still there.
+
+## Deliberate decisions
+
+- The site shows no email address. The owner wants every request to come through the form, so that none gets lost. The cost: people who would rather write from their own mailbox cannot.
 
 ## Still open
 

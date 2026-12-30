@@ -1,6 +1,8 @@
 # Usability audit: sotec-solutions.com
 
 > This is a real audit of our own website, run by an AI agent (Claude) with this skill. The findings show the site as it was at the time of the audit. All four were fixed the same day, see [After the audit](#after-the-audit). Labels are quoted in German, with a translation.
+>
+> It was written with an earlier version of the skill, which did not count steps and controls yet.
 
 27 December 2026 · home page, contact, book a call, how it works, legal notice, error page · phone 390 px, home page, contact and legal notice also on desktop 1280 px · Inspection without real users
 

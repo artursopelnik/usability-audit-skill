@@ -60,6 +60,8 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 
 Aufsatz: [welcher und warum, oder „keiner“ und warum]
 
+Bedienelemente probiert: [Zahl der Links und Knöpfe je Seite, und wie viele nicht reagiert haben. Ging es nicht: offen, und warum]
+
 ## Was gut ist
 
 - [das soll beim Umbau bleiben]
