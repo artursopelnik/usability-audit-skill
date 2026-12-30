@@ -13,11 +13,31 @@
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
-![Two phone menus of the same website. Before: a dashed box says that Kontakt (contact) is missing. After: a yellow frame marks Kontakt as the last menu item.](docs/images/missing-words.png)
+![Two phone screens with numbered marks. Mark 1, severity 3: an error page with one tiny line of text and no menu. Mark 2, severity 2: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
 
 <p align="center">
-  <sub>Our own website: the contact page was missing from the menu, and the automated check said nothing.</sub>
+  <sub>Example output: two screens of our own website, marked by severity (orange = major, amber = minor, dashed = missing).</sub>
 </p>
+
+<p align="center">
+  <a href="#what-you-get">What you get</a> &bull;
+  <a href="#install">Install</a> &bull;
+  <a href="#usage">Usage</a> &bull;
+  <a href="#why-it-works">Why it works</a> &bull;
+  <a href="#what-it-checks">What it checks</a> &bull;
+  <a href="#severity">Severity</a> &bull;
+  <a href="#faq">FAQ</a>
+</p>
+
+## What you get
+
+- **A result for every task**, such as "find the price" or "ask a question": done, done with guessing, or not done
+- **Findings sorted by severity**, each with evidence, the smallest fix and a rough effort
+- **Marked screenshots** of the worst findings, if your agent can take them
+- **What already works**, so it survives the next redesign
+- **What is still open**, because the agent could not check it
+
+**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings, all fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
 
 ## Install
 
@@ -31,19 +51,21 @@ Or as a plugin in Claude Code:
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-Then ask in your own words:
+## Usage
+
+Ask in your own words:
 
 > Do a usability audit of example.com. Visitors are mostly homeowners on their phones.
 
-## How it works
+![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
+
+## Why it works
+
+Our own menu once had no "Kontakt" (contact), and our automated check said nothing. It only looked at what was there. So this skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
 3. **Report what gets in the way.** Each finding comes with evidence and the smallest fix.
-
-![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
-
-**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings, all fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
 
 ## What it checks
 
@@ -61,20 +83,38 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 
 **Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few single questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 
-[Background, sources and comparison with other skills](docs/background.md)
+## Severity
 
-## Good to know
+Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back?
 
-- It is an inspection by an AI agent, not a test with real users.
-- What visitors of an electrician or a dentist look for comes from the AI model, unless you tell it. The skill makes it label such guesses as assumptions. What your customers really ask is always better.
-- Tested with Claude Opus 5.6. Other models may find more, less or something else.
-- It does not audit standalone components. A component needs a user story: who uses it, on which page, and to get what done.
-- It does not check accessibility or loading speed, they have audits of their own.
-- Your agent needs a way to open the page, such as a browser tool.
-- It changes nothing and submits nothing on the site. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
-- Auf Deutsch: [translations/de](translations/de/SKILL.md)
+| Severity | Meaning |
+|---|---|
+| 🔴 4 prevents the task | People do not get past it |
+| 🟠 3 major | They get past it only by guessing or with a detour, and it keeps coming back |
+| 🟡 2 minor | It slows a task down once, or it blocks something that is not one of the tasks |
+| ⚪ 1 cosmetic | People notice it, but it holds nobody up |
 
-More answers, such as how to update, are in the [background](docs/background.md#questions).
+It is an estimate. What to fix first is up to whoever knows the business.
+
+## FAQ
+
+**Does it replace a test with real users?** No. It is an inspection by an AI agent and finds likely problems.
+
+**How does it know what my visitors look for?** From you, if you tell it. Otherwise it is a guess by the AI model, and the skill makes it label such guesses as assumptions. What your customers really ask is always better.
+
+**What does my agent need?** A way to open the page, such as a browser tool.
+
+**Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
+
+**Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
+
+**Does it check accessibility or loading speed?** No, they have audits of their own.
+
+**Can it audit a single component?** No. A component needs a user story: who uses it, on which page, and to get what done.
+
+**Is there a German version?** Ja: [translations/de](translations/de/SKILL.md)
+
+More answers, such as how to update or use your own branding, are in the [background](docs/background.md#questions), along with all sources and a comparison with other skills.
 
 ## Tell us what it missed
 
