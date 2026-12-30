@@ -1,6 +1,6 @@
 # Report template
 
-Use this layout for every report, in the language the user writes in. Translate the headings. Replace everything in square brackets and leave out rows that do not apply. A filled-in example is in [../examples/sample-report.md](../examples/sample-report.md).
+Use this layout for every report, in the language the user writes in. Translate the headings, the results and the severity words. For the seven principles, use the official names of the standard in that language if you know them, such as "Aufgabenangemessenheit" in German. Replace everything in square brackets and leave out rows that do not apply. A filled-in example is in [../examples/sample-report.md](../examples/sample-report.md).
 
 ## Rules for the layout
 - **Summary first.** Someone who reads only the top part knows what works, what does not and the biggest obstacle.

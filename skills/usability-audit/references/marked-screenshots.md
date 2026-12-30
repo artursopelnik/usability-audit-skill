@@ -20,7 +20,7 @@ img{display:block;max-width:100%}
 .x{border-style:dashed;background:#fff;color:var(--c);font-weight:700;display:flex;align-items:center;justify-content:center}
 b{position:absolute;left:-15px;top:-15px;min-width:28px;height:28px;padding:0 6px;border-radius:14px;background:var(--c);color:#fff;border:2px solid #fff;font-size:15px;line-height:24px;text-align:center}
 ul{list-style:none;padding:0;margin-top:16px;width:0;min-width:100%}
-li{margin-top:6px;text-wrap:balance}
+li{margin-top:6px;text-wrap:pretty}
 li strong{color:var(--c)}
 </style>
 <figure><img alt="" src="menu.png">
