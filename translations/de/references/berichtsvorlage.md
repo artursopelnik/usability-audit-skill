@@ -68,6 +68,10 @@ Aufsatz: [welcher und warum, oder „keiner“ und warum]
 
 - [was, und warum es bleiben kann]
 
+## Geprüft und verworfen
+
+- [was wie ein Fehler aussah, und woran du gemerkt hast, dass es keiner ist. Gibt es nichts, fällt der Abschnitt weg]
+
 ## Bewusste Entscheidungen
 
 - [was der Betreiber entschieden hat, woher du das weißt, und was es Besucher kostet. Gibt es keine, fällt der Abschnitt weg]

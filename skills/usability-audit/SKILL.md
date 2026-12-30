@@ -120,6 +120,8 @@ Each finding names:
 
 The same flaw on every page is one finding, not ten. List every place. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
 
+**Try to disprove a suspicion before you report it**, for example a second way, in another browser. Your own tool can cause a flaw that visitors never see. If a suspicion turns out wrong, list it under "Checked and ruled out" with how you checked it, so nobody reports it again.
+
 **If the site has a design system or shared components**, look there first. If the flaw sits in a shared component, name the component and suggest the fix there, not page by page. Breaking the design system is not a finding by itself, only if it slows someone down. And following it is no excuse: a component can be used correctly and still confuse people.
 
 **Deliberate decisions are not flaws.** If the owner has told you or written down that something is meant to be this way, such as leading to help pages before contact, list it as a decision together with what it costs visitors, and leave out severity and suggestion. Do not guess the intent: if it only might be deliberate, keep the finding and ask in "Still open".

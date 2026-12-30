@@ -68,6 +68,10 @@ Add-on: [which one and why, or "none" and why]
 
 - [what, and why it can stay]
 
+## Checked and ruled out
+
+- [what looked like a flaw, and how you found out it is not. Leave this section out if there is none]
+
 ## Deliberate decisions
 
 - [what the owner decided, how you know, and what it costs visitors. Leave this section out if there are none]
