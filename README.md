@@ -104,6 +104,8 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 **What does my agent need?** A way to open the page, such as a browser tool.
 
+**Can I give it screenshots or a design draft?** Yes, but more stays open. It is made for the live website, because a picture does not show what happens after a click.
+
 **Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
 
 **Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
