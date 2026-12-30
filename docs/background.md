@@ -99,6 +99,10 @@ Yes, just ask your agent. The skill itself only writes text (Markdown), so your 
 
 Next time, say "use `report-layout.html`" and your reports keep the same look.
 
+### Why is there a German translation of the skill?
+
+For people who want to read or adapt the instructions in German. You do not need it for a German report. It is in [translations/de](../translations/de/SKILL.md).
+
 ### Can I contribute?
 
 Yes, issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data and only show websites you are allowed to show.

@@ -54,7 +54,7 @@ Or as a plugin in Claude Code (2.1.275 or later):
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-The report comes in the language you ask in, so you need only this one version. The skill changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
+The report comes in the language you ask in. The skill changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
 
 ## Usage
 
@@ -178,28 +178,6 @@ No. A component needs a user story: who uses it, on which page, and to get what 
 <summary><b>Does it check accessibility or loading speed?</b></summary>
 
 No, they have audits of their own.
-
-</details>
-
-### Language
-
-<details>
-<summary><b>Can I get the report in my language?</b></summary>
-
-Yes, just ask in it. The report comes in the language you write in.
-
-</details>
-
-<details>
-<summary><b>Do I need the German version for a German report?</b></summary>
-
-No. The install commands above give you the English skill, and it writes the report in the language you ask in. Nein, frag einfach auf Deutsch, dann kommt auch der Bericht auf Deutsch.
-
-The [German translation](translations/de/SKILL.md) is for you if you want to read or change the skill itself in German. It has the same name, so install it instead of the English one, not in addition:
-
-```bash
-npx skills add https://github.com/artursopelnik/usability-audit-skill/tree/main/translations/de
-```
 
 </details>
 
