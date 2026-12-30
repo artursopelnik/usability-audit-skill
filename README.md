@@ -58,7 +58,7 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-**Safe:** it changes nothing on your website and submits nothing. It brings no scripts and sends nothing anywhere. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
+**Safe:** it changes nothing on your website and submits nothing. It brings no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
 
 **Effort, one example:** a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly pages and screenshots, so a larger website takes more.
 
