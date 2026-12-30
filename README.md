@@ -34,7 +34,7 @@ Example output: two findings on our own website.
 
 - **A result for every task**, such as "find the price" or "ask a question": done, done with guessing, or not done
 - **Findings sorted by severity**, each with evidence, the smallest fix and a rough effort
-- **Marked screenshots** of the worst findings, if your agent can take them
+- **Marked screenshots** of the worst findings and of missing words, if your agent can take them
 - **What already works**, so it survives the next redesign
 - **What is still open**, because the agent could not check it
 
@@ -84,7 +84,7 @@ The seven principles of **ISO 9241-110**, as plain questions:
 - **Errors:** Does it prevent mistakes and help to fix them?
 - **Trust:** Does it invite people and earn their trust?
 
-Based on the interaction principles of ISO 9241-110 and human-centred design (ISO 9241-210), as summarised in the free [CPUX-F curriculum](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf) by UXQB.
+Based on the interaction principles of ISO 9241-110 and human-centred design (ISO 9241-210), as summarised in the free [CPUX-F curriculum (PDF)](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf) by UXQB.
 
 **Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few single questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 

@@ -42,7 +42,7 @@ You can read every question in [principles.md](../skills/usability-audit/referen
 
 The questions and examples are our own wording. They are based on:
 
-- UXQB e.V., [CPUX-F Curriculum](https://www.uxqb.org/public/documents/CPUX-F_DE_Curriculum.pdf) (German), version 4.01
+- UXQB e.V., [CPUX-F Curriculum (PDF)](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf), version 4.01
 - ISO 9241-11, ISO 9241-110, ISO 9241-112 and ISO 9241-210
 - Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994
 - Ben Shneiderman, [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/~ben/goldenrules.html)
