@@ -10,7 +10,7 @@ Gut: Die Telefonnummer lässt sich am Handy direkt antippen. Jeder Bildschirm ha
 Nielsen: 7 Abkürzungen, 8 Nur das Wesentliche
 
 ## 2. Selbstbeschreibungsfähigkeit
-Ist auf jedem Bildschirm klar, wo man ist, was es hier gibt und was nach dem Klick passiert? Hat die Website mehrere Ebenen: Sieht jemand, der über Google mitten hinein kommt, wozu die Seite gehört und wie es eine Ebene höher geht? Sieht man einem Link vorher an, wenn er die Website verlässt, einen neuen Tab öffnet, eine Datei lädt oder ein anderes Programm startet? Auf dem Screenshot fällt das nicht auf: Sieh bei jedem Link in Menü, Inhalt und Fuß Adresse und `target` nach. Ein Hinweis nur für Screenreader zählt hier nicht, Sehende brauchen ein Symbol oder ein Wort. Und es muss überall gleich gekennzeichnet sein. Sieht man jedem Link und Knopf in Ruhe an, dass man klicken kann, und antwortet er auf Maus, Tastatur und Klick, überall auf dieselbe Weise? Auch das zeigt kein Screenshot: Probier es aus, wie in Schritt 4 beschrieben.
+Ist auf jedem Bildschirm klar, wo man ist, was es hier gibt und was nach dem Klick passiert? Hat die Website mehrere Ebenen: Sieht jemand, der über Google mitten hinein kommt, wozu die Seite gehört und wie es eine Ebene höher geht? Sieht man, was sich anklicken lässt und wohin es führt, und antwortet jedes Bedienelement? Wie man das ausprobiert, steht in Schritt 4.
 
 Gut: Der aktive Menüpunkt ist markiert. Nach dem Absenden steht da, wie es weitergeht.
 

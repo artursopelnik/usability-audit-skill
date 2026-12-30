@@ -51,8 +51,6 @@ Nenn die Quelle im Befund. Bei 3 und 4 ist die Erwartung eine Annahme, schreib d
 
 Es gilt die Sprache der Seite, nicht die des Berichts. Prüf jede Sprachversion für sich und übersetz Beschriftungen nicht Wort für Wort.
 
-Das ist eine Prüfung durch Fachleute, angelehnt an den Cognitive Walkthrough. Es ist kein First-Click-Test, dafür braucht es echte Nutzer.
-
 ## 4. Jede Aufgabe bis zum Ende durchgehen
 Am Handy und am Computer, von der ganzen Seite aus, wie Besucher sie sehen, nicht nur vom Menü. Jede Stelle, an der du raten musst, ist ein Befund. Hör auf, bevor etwas abgeschickt, gebucht oder gekauft wird.
 
@@ -64,20 +62,20 @@ Usability heißt nach ISO 9241-11: Bestimmte Menschen erreichen in ihrer Lage ih
 
 ### Bedienelemente anfassen, nicht nur ansehen
 Reaktionen sieht man auf keinem Screenshot und beim Lesen des Textes auch nicht. Geh deshalb auf jeder geprüften Seite in Desktopbreite **alle** Links und Knöpfe durch, in Menü, Inhalt, Formular und Fuß. Gerade die kleinen werden übersehen, etwa „Datenschutz“ unter einem Formular:
-1. **Ruhe**: Erkennt man ohne Maus, dass man klicken kann?
+1. **Ruhe**: Erkennt man ohne Maus, dass man klicken kann? Verlässt der Link die Website, öffnet er einen neuen Tab, lädt er eine Datei oder startet er ein anderes Programm: Sagt das ein Symbol oder ein Wort, überall auf dieselbe Weise? Sieh Adresse und `target` nach. Ein Hinweis nur für Screenreader zählt hier nicht.
 2. **Maus**: Fahr mit einem echten Mauszeiger darüber und vergleich vorher und nachher. Ändert sich Farbe, Strich, Fläche oder Rahmen? Der Handzeiger allein zählt nicht als Reaktion. Kannst du Skripte im Browser ausführen, lies die berechneten Stile davor und danach aus, das findet mehr als das Auge. Ein per Skript ausgelöstes Ereignis `mouseover` löst `:hover` nicht aus.
 3. **Tastatur**: Geh mit Tab durch. Sieht man, wo man ist?
-4. **Klick**: Kommt sofort eine Rückmeldung? Nichts abschicken.
+4. **Klick**: Kommt sofort eine Rückmeldung, und löst das Ziel ein, was die Beschriftung verspricht? Nichts abschicken.
 
-Vergleich dann Gleiches mit Gleichem: Reagieren die Links im Menü, aber die im Text nicht, ist das ein Befund, einer für die ganze Website, mit allen Stellen. Schwere 1, wenn der Link auch so klar erkennbar ist, etwa unterstrichen. Schwere 2 oder mehr, wenn man ihn nicht als Link erkennt oder nach dem Klick nicht weiß, ob etwas passiert. Das ist keine Geschmacksfrage. Am Handy gibt es keine Maus, dort zählen nur Ruhe und Klick. Schreib in den Bericht, wie viele Elemente du je Seite probiert hast. Ging es nicht, ist der Punkt offen.
+Vergleich dann Gleiches mit Gleichem: Reagieren die Links im Menü, aber die im Text nicht, ist das ein Befund. Schwere 1, wenn der Link auch so klar erkennbar ist, etwa unterstrichen. Schwere 2 oder mehr, wenn man ihn nicht als Link erkennt oder nach dem Klick nicht weiß, ob etwas passiert. Am Handy gibt es keine Maus, dort zählen nur Ruhe und Klick. Schreib in den Bericht, wie viele Elemente du je Seite probiert hast. Ging es nicht, ist der Punkt offen.
 
-### Das Offensichtliche zuerst
-Nach den Aufgaben und den Bedienelementen einmal gezielt nach den häufigsten Stolpersteinen suchen. Jeder Punkt wird nachgesehen oder gemessen, sonst ist er offen. Was hier auffällt, wird ein normaler Befund, keine zweite Liste:
+### Die häufigsten Stolpersteine
+Nach den Aufgaben und den Bedienelementen einmal gezielt danach suchen. Jeder Punkt wird nachgesehen oder gemessen, sonst ist er offen. Was hier auffällt, wird ein normaler Befund, keine zweite Liste:
 - **Menü**: Stecken Ziele hinter mehreren Ebenen, oder wechseln Menü und Suche von Seite zu Seite Platz oder Namen?
-- **Beschriftung**: Sagt jeder Knopf und jeder Link auch ohne den Satz davor, was passiert? „Hier klicken“ und „Mehr erfahren“ sagen es nicht. Klick darauf: Löst das Ziel ein, was die Beschriftung verspricht?
+- **Beschriftung**: Sagt jeder Knopf und jeder Link auch ohne den Satz davor, was passiert? „Hier klicken“ und „Mehr erfahren“ sagen es nicht.
 - **Klickbar oder nicht**: Sieht etwas anklickbar aus, das es nicht ist, etwa unterstrichener Text oder eine Karte, die wie ein Knopf wirkt? Führt, was gleich aussieht, auch auf jeder Seite zur gleichen Art von Ziel?
 - **Text**: Kann man die Seite überfliegen? Lange Absätze ohne Zwischenüberschrift nennen.
-- **Lesbarkeit**: Schrift auf unruhigen Bildern, sehr kleine oder blasse Schrift? Kontrast messen, nicht schätzen.
+- **Lesbarkeit**: Schrift auf unruhigen Bildern, sehr kleine oder blasse Schrift?
 - **Störer**: Was legt sich beim Laden oder Scrollen über den Inhalt, und wie wird man es los?
 - **Handy**: Rutscht die Seite seitlich? Liegen Tippflächen zu dicht oder sind sie kleiner als etwa 44 mal 44 Pixel?
 
@@ -106,7 +104,7 @@ Jeder Befund nennt:
 - **Prinzip**: Nummer, dazu der Aufsatz, falls er den Befund geliefert hat
 - **Schwere**, geschätzt: 1 kosmetisch, 2 klein, 3 groß, 4 verhindert die Aufgabe
 
-Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
+Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn alle Stellen. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
 
 **Gibt es ein Design-System oder gemeinsame Bausteine**, sieh zuerst dort nach. Steckt der Fehler in einem gemeinsamen Baustein, nenn ihn und schlag die Änderung dort vor, nicht Seite für Seite. Eine Abweichung vom Design-System allein ist kein Befund, erst wenn sie jemanden aufhält. Und dass etwas dem Design-System entspricht, entschuldigt nichts: Ein Baustein kann richtig eingesetzt sein und trotzdem verwirren.
 
@@ -116,16 +114,7 @@ Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn auch, was gut 
 Hast du einen Screenshot der Stelle und kannst eine HTML-Datei im Browser öffnen, markier darauf die Befunde mit Schwere 3 und 4. Die Vorlage steht in [references/markierte-screenshots.md](references/markierte-screenshots.md). Die Nummern sind die der Befunde. Ein fehlendes Wort bekommt einen gestrichelten Kasten an der Stelle, wo es hingehört. Sieh dir jedes Ergebnis an: Sitzt eine Markierung falsch, korrigier sie einmal, und sitzt sie dann noch falsch, lass das Bild weg. Keine Screenshots mit persönlichen Daten nehmen. Auch ohne Bilder ist der Bericht vollständig.
 
 ## Bericht
-Nimm den Aufbau aus [references/berichtsvorlage.md](references/berichtsvorlage.md): Fazit und Tabellen zuerst, Einzelheiten darunter. Ist ein anderes Format verlangt, gilt das, der Inhalt bleibt.
-
-1. Annahmen zu Besuchern und Anliegen
-2. Ergebnis je Anliegen: geschafft, mit Raten, nicht geschafft
-3. Befunde nach Schwere
-4. Die sieben Prinzipien mit Stand, dazu der gewählte Aufsatz
-5. Was gut ist
-6. Was offen blieb und nur ein Test mit echten Nutzern klären kann
-
-Schlag oben vor, womit man anfängt: höchstens drei Befunde, zuerst Schwere 4, dann die schwersten mit dem kleinsten Aufwand. Was wirklich zuerst dran ist, entscheidet, wer Betrieb und Ziele kennt.
+Nimm den Aufbau aus [references/berichtsvorlage.md](references/berichtsvorlage.md): Fazit, Einstieg und Tabellen zuerst, Einzelheiten darunter. Ist ein anderes Format verlangt, gilt das, der Inhalt bleibt.
 
 ## Quellen
 Eigene Zusammenfassung und eigene Prüffragen auf Grundlage von:

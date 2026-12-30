@@ -39,7 +39,7 @@ You can read every question in [principles.md](../skills/usability-audit/referen
 The questions and examples are our own wording. They are based on:
 
 - UXQB e.V., [CPUX-F Curriculum](https://www.uxqb.org/public/documents/CPUX-F_DE_Curriculum.pdf) (German), version 4.01
-- ISO 9241-110, ISO 9241-112 and ISO 9241-210
+- ISO 9241-11, ISO 9241-110, ISO 9241-112 and ISO 9241-210
 - Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994
 - Ben Shneiderman, [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/~ben/goldenrules.html)
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
@@ -64,15 +64,9 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 
 ## Questions
 
-### How do I install it as a plugin, and how do I update it?
+### How do I update it?
 
-As a plugin in Claude Code:
-
-```
-/plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
-```
-
-To update, run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
+Run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
 
 ### What does my agent need?
 

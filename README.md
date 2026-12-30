@@ -65,12 +65,12 @@ The seven principles of **ISO 9241-110**, as plain questions:
 
 - It is an inspection by an AI agent, not a test with real users.
 - It does not audit standalone components. A component needs a user story: who uses it, on which page, and to get what done.
-- It does not check accessibility. Use a WCAG audit for that.
+- It does not check accessibility or loading speed, they have audits of their own.
 - Your agent needs a way to open the page, such as a browser tool.
 - It changes nothing and submits nothing on the site. It brings no scripts and sends nothing anywhere: your agent opens only the website you name.
 - Auf Deutsch: [translations/de](translations/de/SKILL.md)
 
-More answers, such as plugin install and updates, are in the [background](docs/background.md#questions).
+More answers, such as how to update, are in the [background](docs/background.md#questions).
 
 ## Tell us what it missed
 

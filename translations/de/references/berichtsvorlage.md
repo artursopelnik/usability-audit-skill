@@ -7,17 +7,10 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 - **„Damit anfangen“ nennt höchstens drei Befunde**, mit Nummer und Grund. Schwere 4 steht immer vorn, danach kommen die schwersten Befunde mit dem kleinsten Aufwand. Es ist ein Vorschlag. Bei nur einem Befund fällt die Zeile weg.
 - **Kein „bestanden“, keine Gesamtnote, keine Sicherheit in Prozent.** Eine Inspektion kann nicht beweisen, dass Menschen zum Ziel kommen. Zähl stattdessen Anliegen: „3 von 5 Anliegen klappen ohne Raten“.
 - **Titel sind Aufforderungen**, unter 80 Zeichen: „Kontakt ins Menü aufnehmen“, nicht „Problem mit Kontakt“.
-- **Symbole stehen nie allein.** Immer die Zahl oder das Wort dazuschreiben.
+- **Symbole stehen nie allein.** Immer die Zahl oder das Wort dazuschreiben. Schwere: 🔴 4, 🟠 3, 🟡 2, ⚪ 1.
 - **Beleg** ist „gesehen“ oder „gemessen“. Ein Verdacht ohne Beleg gehört unter „Offen“.
 - **Nach Schwere sortieren**, das Schlimmste zuerst. Bei mehr als zehn Befunden kommt Schwere 1 als kurze Liste hinter die Einzelheiten.
 - Kein Befund ist ein gültiges Ergebnis. Die Tabelle nicht um ihrer selbst willen füllen.
-
-| Schwere | Bedeutung |
-|---|---|
-| 🔴 4 | verhindert die Aufgabe |
-| 🟠 3 | groß |
-| 🟡 2 | klein |
-| ⚪ 1 | kosmetisch |
 
 ## Aufbau
 
@@ -34,7 +27,7 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 
 [Ein Satz je Besuchergruppe. Annahmen als Annahmen kennzeichnen.]
 
-| Anliegen | Ergebnis | Aufwand | Wo es hakt |
+| Anliegen | Ergebnis | Schritte | Wo es hakt |
 |---|---|---|---|
 | [in den Worten der Besucher] | ✅ geschafft / ⚠️ mit Raten / ❌ nicht geschafft / ❔ offen | [Klicks, Seiten, Pflichtfelder] | [Seite und Element, oder „nirgends“] |
 

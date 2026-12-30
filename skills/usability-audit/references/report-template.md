@@ -7,17 +7,10 @@ Use this layout for every report, in the language the user writes in. Translate 
 - **"Start with" names three findings at most**, by number, with the reason. Severity 4 always comes first, then the most severe findings that take the least effort. It is a suggestion. Leave the line out if there is only one finding.
 - **No "passed", no overall score, no confidence in percent.** An inspection cannot prove that people succeed. Count tasks instead: "3 of 5 tasks work without guessing".
 - **Titles are requests**, under 80 characters: "Add contact to the menu", not "Contact problem".
-- **Symbols never stand alone.** Always write the number or the word next to them.
+- **Symbols never stand alone.** Always write the number or the word next to them. Severity: 🔴 4, 🟠 3, 🟡 2, ⚪ 1.
 - **Evidence** is "seen" or "measured". A suspicion without evidence belongs under "Still open".
 - **Sort by severity**, the worst first. With more than ten findings, put severity 1 in a short list after the details.
 - No findings is a valid result. Do not fill the table for its own sake.
-
-| Severity | Meaning |
-|---|---|
-| 🔴 4 | prevents the task |
-| 🟠 3 | major |
-| 🟡 2 | minor |
-| ⚪ 1 | cosmetic |
 
 ## Layout
 

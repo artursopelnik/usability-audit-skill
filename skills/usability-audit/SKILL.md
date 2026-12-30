@@ -53,8 +53,6 @@ Name the source in the finding. With 3 or 4 the expectation is an assumption, so
 
 Use the language of the page, not the language of the report. Check each language version on its own, and do not translate labels word for word.
 
-This is an expert check, inspired by the cognitive walkthrough. It is not a first-click test, which needs real users.
-
 ## 4. Walk every task to the end
 On phone and desktop, starting from the whole page as visitors see it, not only from the menu. Every place where you have to guess is a finding. Stop before anything is sent, booked or bought.
 
@@ -66,20 +64,20 @@ ISO 9241-11 defines usability as specified people reaching their goals in their 
 
 ### Try the controls, do not just look at them
 No screenshot shows how a control responds, and neither does reading the text. So on every page you audit, at desktop width, go through **all** links and buttons in menu, content, forms and footer. The small ones are the ones that get missed, such as "Privacy" below a form:
-1. **At rest**: can people tell without a mouse that it can be clicked?
+1. **At rest**: can people tell without a mouse that it can be clicked? If it leaves the site, opens a new tab, downloads a file or starts another program, does an icon or a word say so, the same way everywhere? Check its address and `target`. A hint for screen readers alone does not count here.
 2. **Mouse**: move a real pointer over it and compare before and after. Does colour, underline, background or border change? The hand cursor alone does not count as a response. If you can run scripts in the browser, read the computed styles before and after, that finds more than the eye. A `mouseover` event fired by a script does not trigger `:hover`.
 3. **Keyboard**: go through with Tab. Can you see where you are?
-4. **Click**: is there feedback at once? Submit nothing.
+4. **Click**: is there feedback at once, and does the destination deliver what the label promises? Submit nothing.
 
-Then compare like with like: if the links in the menu respond and those in the text do not, that is a finding, one for the whole site, listing every place. Severity 1 if the link is clearly recognisable anyway, for example underlined. Severity 2 or more if people cannot tell it is a link, or do not know after the click whether anything happened. This is not a matter of taste. Phones have no mouse, so only rest and click count there. State in the report how many elements you tried per page. If you could not try them, the point is open.
+Then compare like with like: if the links in the menu respond and those in the text do not, that is a finding. Severity 1 if the link is clearly recognisable anyway, for example underlined. Severity 2 or more if people cannot tell it is a link, or do not know after the click whether anything happened. Phones have no mouse, so only rest and click count there. State in the report how many elements you tried per page. If you could not try them, the point is open.
 
-### The obvious first
-After the tasks and the controls, look once for the most common stumbling blocks. Check or measure every point, otherwise it is open. What turns up here becomes a normal finding, not a second list:
+### The most common stumbling blocks
+After the tasks and the controls, look once for these. Check or measure every point, otherwise it is open. What turns up here becomes a normal finding, not a second list:
 - **Menu**: are destinations buried several levels deep, or do menu and search change place or name from page to page?
-- **Labels**: does every button and link say what happens, even without the sentence before it? "Click here" and "Learn more" do not. Click it: does the destination deliver what the label promises?
+- **Labels**: does every button and link say what happens, even without the sentence before it? "Click here" and "Learn more" do not.
 - **Clickable or not**: does anything look clickable that is not, such as underlined text or a card that looks like a button? And do things that look the same lead to the same kind of destination on every page?
 - **Text**: can people skim the page? Name long passages without subheadings.
-- **Legibility**: text on busy images, very small or pale text? Measure contrast, do not guess.
+- **Legibility**: text on busy images, very small or pale text?
 - **Interruptions**: what covers the content on load or while scrolling, and how do people get rid of it?
 - **Phone**: does the page slide sideways? Are touch targets too close together or smaller than about 44 by 44 pixels?
 
@@ -108,28 +106,17 @@ Each finding names:
 - **Principle**: its number, plus the add-on if that produced the finding
 - **Severity**, estimated: 1 cosmetic, 2 minor, 3 major, 4 prevents the task
 
-The same flaw on every page is one finding, not ten. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
+The same flaw on every page is one finding, not ten. List every place. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
 
 **If the site has a design system or shared components**, look there first. If the flaw sits in a shared component, name the component and suggest the fix there, not page by page. Breaking the design system is not a finding by itself, only if it slows someone down. And following it is no excuse: a component can be used correctly and still confuse people.
 
 **Deliberate decisions are not flaws.** If the owner has told you or written down that something is meant to be this way, such as leading to help pages before contact, list it as a decision together with what it costs visitors, and leave out severity and suggestion. Do not guess the intent: if it only might be deliberate, keep the finding and ask in "Still open".
 
-A short list is a valid result.
-
 ### Marked screenshots, if you can
 If you have a screenshot of the place and can open an HTML file in a browser, mark the findings of severity 3 and 4 on it. The template is in [references/marked-screenshots.md](references/marked-screenshots.md). The numbers are those of the findings. A missing word gets a dashed box where it belongs. Look at every result: if a mark sits in the wrong place, correct it once, and if it is still wrong, leave the picture out. Do not use screenshots that show personal data. Without pictures the report is still complete.
 
 ## Report
-Use the layout in [references/report-template.md](references/report-template.md): summary and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.
-
-1. Assumptions about visitors and tasks
-2. Result per task: done, done with guessing, not done
-3. Findings by severity
-4. The seven principles with their state, and the add-on you chose
-5. What works well
-6. What stayed open and only a test with real users can answer
-
-At the top, suggest where to start: three findings at most, severity 4 first, then the most severe ones that take the least effort. What is really fixed first is decided by whoever knows the business and its goals.
+Use the layout in [references/report-template.md](references/report-template.md): summary, where to start and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.
 
 ## Sources
 Own summary and own questions, based on:

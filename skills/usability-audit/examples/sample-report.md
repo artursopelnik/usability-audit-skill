@@ -13,13 +13,13 @@
 - Homeowner, in the evening, on the phone, water on the floor, does not know the company. (assumption)
 - Property manager, at a desk, compares three companies and needs a contact person. (told by the owner)
 
-| Task | Result | Where it gets stuck |
-|---|---|---|
-| Call someone now, there is water everywhere | ❌ not done | Emergency page, number is part of the picture |
-| Find out whether they take small jobs | ✅ done | nowhere |
-| See what a visit costs | ✅ done | nowhere |
-| Ask a quick question in writing | ⚠️ done with guessing | Menu, "Project start" |
-| Find out who will come | ✅ done | nowhere |
+| Task | Result | Steps | Where it gets stuck |
+|---|---|---|---|
+| Call someone now, there is water everywhere | ❌ not done | 1 click, then stuck | Emergency page, number is part of the picture |
+| Find out whether they take small jobs | ✅ done | 1 click | nowhere |
+| See what a visit costs | ✅ done | 1 click | nowhere |
+| Ask a quick question in writing | ⚠️ done with guessing | 1 click, 3 required fields | Menu, "Project start" |
+| Find out who will come | ✅ done | 1 click | nowhere |
 
 ## Findings at a glance
 
