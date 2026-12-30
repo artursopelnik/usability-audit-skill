@@ -42,13 +42,13 @@ Example output: two findings on our own website.
 
 ## Install
 
-Your agent needs a way to open web pages, such as a browser tool.
+Your agent needs a way to open web pages, such as a browser tool. Run this in your terminal:
 
 ```bash
 npx skills add artursopelnik/usability-audit-skill
 ```
 
-Or as a plugin in Claude Code (2.1.275 or later):
+Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 
 ```
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
@@ -58,9 +58,11 @@ It changes nothing on your website and submits nothing. One example of the effor
 
 ## Usage
 
-Ask in your own words:
+Ask your agent in your own words:
 
 > Do a usability audit of example.com. Visitors are mostly homeowners on their phones.
+
+The report comes as the answer in your chat. If you want a file, just ask for one.
 
 ![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
 
@@ -138,13 +140,6 @@ Yes. Ask in your language, and the report comes in it. The website can be in ano
 </details>
 
 <details>
-<summary><b>What does my agent need?</b></summary>
-
-A way to open the page, such as a browser tool.
-
-</details>
-
-<details>
 <summary><b>Which model was it tested with?</b></summary>
 
 Claude Opus 5.6. Other models may find more, less or something else.
@@ -198,6 +193,12 @@ Found a vulnerability? Report it privately via [GitHub private vulnerability rep
 
 ## Credits
 
-Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti, and its list of frameworks prompted the new questions in version 1.3.0. The "Start with" line and the form question about work the page could do are prompted by the [UX skills](https://www.tommyjepsen.com/skills) of Tommy Jepsen. The questions about empty states, what is at stake and the way out are prompted by [another ux-audit-skill](https://github.com/paulunemoon/ux-audit-skill) by Pauline Mila Alonso.
+Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com).
+
+Ideas from other skills:
+
+- [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti: marked screenshots, effort estimates and the list of frameworks that prompted the new questions in version 1.3.0
+- [UX skills](https://www.tommyjepsen.com/skills) by Tommy Jepsen: the "Start with" line and the form question about work the page could do
+- [ux-audit-skill](https://github.com/paulunemoon/ux-audit-skill) by Pauline Mila Alonso: the questions about empty states, what is at stake and the way out
 
 [MIT License](LICENSE)
