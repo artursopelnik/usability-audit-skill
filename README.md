@@ -57,6 +57,8 @@ The seven principles of **ISO 9241-110**, as plain questions:
 - **Errors:** Does it prevent mistakes and help to fix them?
 - **Trust:** Does it invite people and earn their trust?
 
+Based on the interaction principles of ISO 9241-110 and human-centred design (ISO 9241-210), as summarised in the free [CPUX-F curriculum](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf) by UXQB.
+
 **Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own.
 
 [Background, sources and comparison with other skills](docs/background.md)
