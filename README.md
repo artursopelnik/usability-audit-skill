@@ -15,7 +15,7 @@
 
 ![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
 
-One finding from a real audit of our own website, told as a short story. The visitor is an AI-generated illustration. It plays twice and stops at the end.
+One finding from a real audit of our own website, told as a short story.
 
 <p align="center">
   <a href="#what-you-get">What you get</a> &bull;
@@ -37,16 +37,18 @@ One finding from a real audit of our own website, told as a short story. The vis
 
 ![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
 
-Example output: two findings on our own website.
+Example output: two findings from the [first audit of our own website](https://github.com/artursopelnik/usability-audit-skill/blob/v1.3.3/skills/usability-audit/examples/real-report.md), both fixed.
 
 - **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and people may think the site is broken.
 - **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
 
-**[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings, all fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
+**[Read a real report](skills/usability-audit/examples/real-report.md)** from a later audit of the same website: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a severity 4 and a missing word.
 
 ## Install
 
-Your agent needs a way to open web pages, such as a browser tool. Run this in your terminal:
+It works in Claude Code, Cursor, Codex and other agents that support skills. Your agent needs a way to open web pages, such as a browser tool.
+
+Run this in your terminal:
 
 ```bash
 npx skills add artursopelnik/usability-audit-skill
@@ -58,7 +60,9 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-It changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
+**Safe:** it changes nothing on your website and submits nothing. It brings no scripts and sends nothing anywhere. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
+
+**Effort, one example:** a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly pages and screenshots, so a larger website takes more.
 
 ## Usage
 
@@ -110,20 +114,6 @@ It is an estimate. What to fix first is up to whoever knows the business.
 ## FAQ
 
 ### Before you try it
-
-<details>
-<summary><b>Does it change anything on my site?</b></summary>
-
-No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent audits only the website you name. It may look at two or three comparable sites to see which words they use.
-
-</details>
-
-<details>
-<summary><b>How long does it take, and what does it use up?</b></summary>
-
-One example: a check of a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly the pages and screenshots your agent looks at, so a larger website takes more.
-
-</details>
 
 <details>
 <summary><b>My website has thousands of pages. Will it ever finish?</b></summary>
@@ -197,8 +187,8 @@ Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usabilit
 
 Ideas from other skills:
 
-- [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti: marked screenshots, effort estimates and the list of frameworks that prompted the new questions in version 1.3.0
-- [UX skills](https://www.tommyjepsen.com/skills) by Tommy Jepsen: the "Start with" line and the form question about work the page could do
-- [ux-audit-skill](https://github.com/paulunemoon/ux-audit-skill) by Pauline Mila Alonso: the questions about empty states, what is at stake and the way out
+- [ux-audit-skill by Elia Alberti](https://github.com/EliaAlberti/ux-audit-skill): marked screenshots, effort estimates and the list of frameworks that prompted the new questions in version 1.3.0
+- [UX skills by Tommy Jepsen](https://www.tommyjepsen.com/skills): the "Start with" line and the form question about work the page could do
+- [ux-audit-skill by Pauline Mila Alonso](https://github.com/paulunemoon/ux-audit-skill): the questions about empty states, what is at stake and the way out
 
 [MIT License](LICENSE)
