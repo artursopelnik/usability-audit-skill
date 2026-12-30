@@ -82,7 +82,11 @@ Every finding needs evidence you can check. Severity and effort are estimates, a
 
 ### Can I use my own branding or format?
 
-Yes, just ask your agent, for example: "Make a PDF of the report in our colours, with our logo." The skill itself only writes text (Markdown), so your agent needs a way to create the file.
+Yes, just ask your agent. The skill itself only writes text (Markdown), so your agent needs a way to create the file.
+
+> Make a PDF of the report in our colours, with our logo. Save the layout as `report-layout.html` in this project.
+
+Next time, say "use `report-layout.html`" and your reports keep the same look.
 
 ### Can I contribute?
 
