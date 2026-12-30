@@ -64,9 +64,9 @@ Ask your agent in your own words:
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
-![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
+![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
 
-Shortened replay of a real audit of our own website. It plays twice and stops at the findings.
+One finding from a real audit of our own website, told as a short story. The visitor is an AI-generated illustration. It plays twice and stops at the end.
 
 ## Why it works
 
