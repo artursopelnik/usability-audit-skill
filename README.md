@@ -54,7 +54,7 @@ Or as a plugin in Claude Code (2.1.275 or later):
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-It changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
+The report comes in the language you ask in, so you need only this one version. The skill changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
 
 ## Usage
 
