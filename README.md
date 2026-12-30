@@ -54,7 +54,7 @@ Or as a plugin in Claude Code (2.1.275 or later):
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-The report comes in the language you ask in. The skill changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
+It changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
 
 ## Usage
 
@@ -127,6 +127,13 @@ One example: a check of a single page and some of the pages it links to took abo
 <summary><b>My website has thousands of pages. Will it ever finish?</b></summary>
 
 Yes. It does not follow every link. It walks the three to five most common tasks and looks at the pages they need, about ten at most. If many pages share one layout, such as product pages, it checks one or two of them. The report says what it checked and what it left out. To keep it small, name the tasks or pages that matter most to you.
+
+</details>
+
+<details>
+<summary><b>Does it work in my language?</b></summary>
+
+Yes. Ask in your language, and the report comes in it. The website can be in another one: the skill checks it for the words its own visitors would use. We have used it in English and German. How well other languages work depends on your AI model.
 
 </details>
 
