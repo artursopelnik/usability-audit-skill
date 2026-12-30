@@ -15,9 +15,10 @@
 
 ![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
 
-<p align="center">
-  <sub>Example output: two findings on our own website, A&nbsp;and&nbsp;B.<br>Orange = severity 3, amber = severity 2, dashed&nbsp;=&nbsp;missing.</sub>
-</p>
+Example output: two findings on our own website.
+
+- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and people may think the site is broken.
+- **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
 
 <p align="center">
   <a href="#what-you-get">What you get</a> &bull;
@@ -60,6 +61,8 @@ Ask in your own words:
 > Do a usability audit of example.com. Visitors are mostly homeowners on their phones.
 
 ![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
+
+Shortened replay of a real audit of our own website. It plays twice and stops at the findings.
 
 ## Why it works
 
@@ -112,6 +115,8 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 **Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent audits only the website you name. It may look at two or three comparable sites to see which words they use.
 
+**How long does it take?** One example: a check of a single page and the pages it links to took about 3 minutes and 285,000 tokens. A whole website usually takes more.
+
 **Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
 
 **Does it check accessibility or loading speed?** No, they have audits of their own.
@@ -130,7 +135,7 @@ More answers, such as how to update or use your own branding, are in the [backgr
 
 ## Tell us what it missed
 
-Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues) and say which problem it overlooked or got wrong.
+Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) and say which problem it overlooked or got wrong.
 
 ## Credits
 
