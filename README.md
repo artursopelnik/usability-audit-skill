@@ -13,12 +13,9 @@
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
-![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
+![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
 
-Example output: two findings on our own website.
-
-- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and people may think the site is broken.
-- **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
+One finding from a real audit of our own website, told as a short story. The visitor is an AI-generated illustration. It plays twice and stops at the end.
 
 <p align="center">
   <a href="#what-you-get">What you get</a> &bull;
@@ -37,6 +34,13 @@ Example output: two findings on our own website.
 - **Marked screenshots** of the worst findings and of missing words, if your agent can take them
 - **What already works**, so it survives the next redesign
 - **What is still open**, because the agent could not check it
+
+![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
+
+Example output: two findings on our own website.
+
+- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and people may think the site is broken.
+- **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
 
 **[Read the real report](skills/usability-audit/examples/real-report.md)** on our own website, with four findings, all fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) that shows more of the format.
 
@@ -64,10 +68,6 @@ Ask your agent in your own words:
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
-![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
-
-One finding from a real audit of our own website, told as a short story. The visitor is an AI-generated illustration. It plays twice and stops at the end.
-
 ## Why it works
 
 Our own menu once had no "Kontakt" (contact), and our automated check said nothing. It only looked at what was there. So this skill starts with people:
@@ -94,7 +94,7 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 
 ## Severity
 
-Every finding gets a severity from 1 to 4. In the [example at the top](#usability-audit-skill), A is a 3 and B is a 2.
+Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and B is a 2.
 
 Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money, rights or something that cannot be undone, a 1 or 2 goes up one level.
 
