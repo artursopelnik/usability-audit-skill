@@ -54,6 +54,8 @@ Or as a plugin in Claude Code (2.1.275 or later):
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
+It changes nothing on your website and submits nothing. One example of the effort: a single page and some of the pages it links to took about 3 minutes and 285,000 tokens.
+
 ## Usage
 
 Ask in your own words:
@@ -105,33 +107,101 @@ It is an estimate. What to fix first is up to whoever knows the business.
 
 ## FAQ
 
-**Does it replace a test with real users?** No. It is an inspection by an AI agent and finds likely problems.
+### Before you try it
 
-**How does it know what my visitors look for?** From you, if you tell it. Otherwise it is a guess by the AI model, and the skill makes it label such guesses as assumptions. What your customers really ask is always better.
+<details>
+<summary><b>Does it change anything on my site?</b></summary>
 
-**What does my agent need?** A way to open the page, such as a browser tool.
+No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent audits only the website you name. It may look at two or three comparable sites to see which words they use.
 
-**Can I give it screenshots or a design draft?** Yes, but more stays open. It is made for the live website, because a picture does not show what happens after a click.
+</details>
 
-**Does it change anything on my site?** No, and it submits nothing. It brings no scripts and sends nothing anywhere: your agent audits only the website you name. It may look at two or three comparable sites to see which words they use.
+<details>
+<summary><b>How long does it take, and what does it use up?</b></summary>
 
-**How long does it take, and what does it use up?** One example: a check of a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly the pages and screenshots your agent looks at, so a larger website takes more.
+One example: a check of a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly the pages and screenshots your agent looks at, so a larger website takes more.
 
-**My website has thousands of pages. Will it ever finish?** Yes. It does not follow every link. It walks the three to five most common tasks and looks at the pages they need, about ten at most. If many pages share one layout, such as product pages, it checks one or two of them. The report says what it checked and what it left out. To keep it small, name the tasks or pages that matter most to you.
+</details>
 
-**Which model was it tested with?** Claude Opus 5.6. Other models may find more, less or something else.
+<details>
+<summary><b>My website has thousands of pages. Will it ever finish?</b></summary>
 
-**Does it check accessibility or loading speed?** No, they have audits of their own.
+Yes. It does not follow every link. It walks the three to five most common tasks and looks at the pages they need, about ten at most. If many pages share one layout, such as product pages, it checks one or two of them. The report says what it checked and what it left out. To keep it small, name the tasks or pages that matter most to you.
 
-**Can it audit a single component?** No. A component needs a user story: who uses it, on which page, and to get what done.
+</details>
 
-**Can I get the report in my language?** Yes, just ask in it. The report comes in the language you write in.
+<details>
+<summary><b>What does my agent need?</b></summary>
 
-**Is there a German version?** Ja. You do not need it for a German report, but the [skill itself is translated](translations/de/SKILL.md) too. It has the same name, so install one or the other:
+A way to open the page, such as a browser tool.
+
+</details>
+
+<details>
+<summary><b>Which model was it tested with?</b></summary>
+
+Claude Opus 5.6. Other models may find more, less or something else.
+
+</details>
+
+### What it can and cannot do
+
+<details>
+<summary><b>Does it replace a test with real users?</b></summary>
+
+No. It is an inspection by an AI agent and finds likely problems.
+
+</details>
+
+<details>
+<summary><b>How does it know what my visitors look for?</b></summary>
+
+From you, if you tell it. Otherwise it is a guess by the AI model, and the skill makes it label such guesses as assumptions. What your customers really ask is always better.
+
+</details>
+
+<details>
+<summary><b>Can I give it screenshots or a design draft?</b></summary>
+
+Yes, but more stays open. It is made for the live website, because a picture does not show what happens after a click.
+
+</details>
+
+<details>
+<summary><b>Can it audit a single component?</b></summary>
+
+No. A component needs a user story: who uses it, on which page, and to get what done.
+
+</details>
+
+<details>
+<summary><b>Does it check accessibility or loading speed?</b></summary>
+
+No, they have audits of their own.
+
+</details>
+
+### Language
+
+<details>
+<summary><b>Can I get the report in my language?</b></summary>
+
+Yes, just ask in it. The report comes in the language you write in.
+
+</details>
+
+<details>
+<summary><b>Do I need the German version for a German report?</b></summary>
+
+No. The install commands above give you the English skill, and it writes the report in the language you ask in. Nein, frag einfach auf Deutsch, dann kommt auch der Bericht auf Deutsch.
+
+The [German translation](translations/de/SKILL.md) is for you if you want to read or change the skill itself in German. It has the same name, so install it instead of the English one, not in addition:
 
 ```bash
 npx skills add https://github.com/artursopelnik/usability-audit-skill/tree/main/translations/de
 ```
+
+</details>
 
 More answers, such as how to update or use your own branding, are in the [background](docs/background.md#questions), along with all sources and a comparison with other skills.
 
