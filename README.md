@@ -66,7 +66,10 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 
 Ask your agent in your own words:
 
-> Do a usability audit of example.com. Visitors are mostly homeowners on their phones.
+```
+Do a usability audit of example.com.
+Visitors are mostly homeowners on their phones.
+```
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
