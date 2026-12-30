@@ -80,6 +80,16 @@ Often it does not know, it estimates. Words from site search, emails or calls th
 
 Every finding needs evidence you can check. Severity and effort are estimates, and two runs can find different things. The skill is new and has been used on very few websites. There is no study behind it.
 
+### Can I use my own branding or format?
+
+Yes. The report is plain Markdown, so there is nothing to hook into. Pick what suits you:
+
+- **Ask for it:** "Give me the report as a PDF in our colours, the logo is in `logo.svg`." Your agent needs a tool that can create the file.
+- **Bring your own template:** copy the [report template](../skills/usability-audit/references/report-template.md), change it, and tell your agent to use your copy. An update would overwrite changes to the original.
+- **Convert it yourself:** save the Markdown and turn it into a PDF, a Word file or tickets with your own script.
+
+Whatever the format, please keep the evidence and the note that it was not a test with real users.
+
 ### Can I contribute?
 
 Yes, issues and pull requests are welcome, above all real problems the skill did not find. Please leave out personal data and only show websites you are allowed to show.
