@@ -104,7 +104,11 @@ Each finding names:
 - **Suggestion**: the smallest change that removes the cause, and how to check that it worked. Give the direction, not the design. For labels, give the exact words. It is a proposal, not tested
 - **Effort**, estimated: small (a text or a setting), medium (one page or component), large (several pages or a new flow). If you have the code, look before you estimate: where the place is, how many files it touches, and whether something similar already exists. One level higher if it touches login, payment or stored data. If you have not seen the code, it is a guess, so say so
 - **Principle**: its number, plus the add-on if that produced the finding
-- **Severity**, estimated: 1 cosmetic, 2 minor, 3 major, 4 prevents the task
+- **Severity**, estimated from three questions: does it get in the way of a task from step 2, can people get past it on their own, and does it keep coming back, on several pages or at every visit?
+  - **4 prevents the task**: people do not get past it
+  - **3 major**: they get past it only by guessing or with a detour, and it keeps coming back
+  - **2 minor**: it slows a task down once, or it blocks something that is not one of the tasks
+  - **1 cosmetic**: people notice it, but it holds nobody up
 
 The same flaw on every page is one finding, not ten. List every place. Also name what works well, so it survives the next redesign. And name what looks odd but can stay, with the reason.
 

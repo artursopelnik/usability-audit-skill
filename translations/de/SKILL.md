@@ -102,7 +102,11 @@ Jeder Befund nennt:
 - **Vorschlag**: die kleinste Änderung, die die Ursache behebt, und woran man merkt, dass es geholfen hat. Nenn die Richtung, nicht den Entwurf. Bei Beschriftungen die genauen Wörter. Es ist ein Vorschlag, nicht getestet
 - **Aufwand**, geschätzt: klein (ein Text oder eine Einstellung), mittel (eine Seite oder ein Baustein), groß (mehrere Seiten oder ein neuer Ablauf). Liegt der Code vor, sieh vor dem Schätzen hinein: wo die Stelle ist, wie viele Dateien sie berührt und ob es Ähnliches schon gibt. Eine Stufe höher, wenn Anmeldung, Zahlung oder gespeicherte Daten betroffen sind. Kennst du den Code nicht, ist es geraten, schreib das dazu
 - **Prinzip**: Nummer, dazu der Aufsatz, falls er den Befund geliefert hat
-- **Schwere**, geschätzt: 1 kosmetisch, 2 klein, 3 groß, 4 verhindert die Aufgabe
+- **Schwere**, geschätzt nach drei Fragen: Stört es bei einer Aufgabe aus Schritt 2, kommt man allein daran vorbei, und tritt es immer wieder auf, auf mehreren Seiten oder bei jedem Besuch?
+  - **4 verhindert die Aufgabe**: Man kommt nicht daran vorbei
+  - **3 groß**: Man kommt nur mit Raten oder Umweg vorbei, und es tritt immer wieder auf
+  - **2 klein**: Es bremst eine Aufgabe einmal, oder es versperrt etwas, das keine der Aufgaben ist
+  - **1 kosmetisch**: Es fällt auf, hält aber niemanden auf
 
 Derselbe Fehler auf allen Seiten ist ein Befund, nicht zehn. Nenn alle Stellen. Nenn auch, was gut funktioniert, damit es beim Umbau nicht verloren geht. Und nenn, was auffällt, aber so bleiben kann, mit Grund.
 
