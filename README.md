@@ -13,10 +13,10 @@
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
 
-![Two phone screens with numbered marks. Mark 1, severity 3: an error page with one tiny line of text and no menu. Mark 2, severity 2: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
+![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
 
 <p align="center">
-  <sub>Example output: two screens of our own website, marked by severity (orange = major, amber = minor, dashed = missing).</sub>
+  <sub>Example output: two findings on our own website, A and B. The colour shows the severity: orange = 3 major, amber = 2 minor. Dashed = missing.</sub>
 </p>
 
 <p align="center">
@@ -86,6 +86,8 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 **Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few single questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 
 ## Severity
+
+Every finding gets a severity from 1 to 4. In the [example at the top](#usability-audit-skill), A is a 3 and B is a 2.
 
 Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back?
 
