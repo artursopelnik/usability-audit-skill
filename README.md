@@ -66,6 +66,8 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 ## Good to know
 
 - It is an inspection by an AI agent, not a test with real users.
+- What visitors of an electrician or a dentist look for comes from the AI model, unless you tell it. The skill makes it label such guesses as assumptions. What your customers really ask is always better.
+- Tested with Claude Opus 5.6. Other models may find more, less or something else.
 - It does not audit standalone components. A component needs a user story: who uses it, on which page, and to get what done.
 - It does not check accessibility or loading speed, they have audits of their own.
 - Your agent needs a way to open the page, such as a browser tool.
