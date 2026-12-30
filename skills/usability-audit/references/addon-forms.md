@@ -11,7 +11,7 @@ Use it when visitors do more than read: booking, a longer form, an account, a we
 7. Does the user set the pace, or do time limits, pop-ups and automation push them?
 8. Do people have to remember something from one step to the next that the page could show?
 9. Do people have to do work the page could do for them, such as typing what it already knows, adding up a total or choosing between options without any help? A suggested choice has to suit the visitor. Paid extras and consent are never preselected.
-10. Is what people typed still there after going back, reloading or signing in again? Try it with made-up entries and submit nothing. If the page clears them on purpose, such as card details, does it say so?
+10. Is what people typed still there after going back, reloading or signing in again? Try it with made-up entries and submit nothing. If the page clears them on purpose, such as card details, does it say so? Automated browsers often switch off the memory for the Back button. If entries are gone there, check in a normal browser or leave the point open.
 
 Sources:
 - Ben Shneiderman, The Eight Golden Rules of Interface Design, https://www.cs.umd.edu/~ben/goldenrules.html
