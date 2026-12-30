@@ -85,3 +85,38 @@ Controls tried: [number of links and buttons per page, and how many did not resp
 
 Severity and effort are estimates. What to fix first is decided by whoever knows the business and its goals.
 ```
+
+## Layout for a re-audit
+
+Only if there is an earlier report. "Start with" names only what is left. Leave out empty sections.
+
+```markdown
+# Usability re-audit: [website]
+
+[Date] · compared with the report of [date] · [pages checked] · [devices and widths] · Inspection without real users
+
+**Progress:** [3 of 5 findings fixed, 1 partly fixed, 1 still open, 1 new]
+
+**Summary:** [What visitors can do now that they could not do before. The biggest obstacle left.]
+
+**Start with:** [letters, and why in one sentence]
+
+## Earlier findings
+
+| Finding | Status | Severity before → now | What changed | How it was checked |
+|---|---|---|---|---|
+| A. [title] | ✅ fixed / ⚠️ partly fixed / ❌ still open / ❔ not checkable / decided by the owner | [3 → none] | [short, or "nothing"] | [seen / measured / read in code, and where] |
+
+## Tasks, before and now
+
+| Task | Before | Now | Where it gets stuck |
+|---|---|---|---|
+
+## New findings
+
+[Same form as "Findings in detail"]
+
+## Still open
+
+- [what you could not check, and which parts of the first audit you did not repeat]
+```

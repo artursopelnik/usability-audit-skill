@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "is my website intuitive", "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
+description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "is my website intuitive", "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Also for a re-audit: which findings of an earlier report are fixed. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
 license: MIT
 ---
 
@@ -138,6 +138,22 @@ If you have a screenshot of the place and can open an HTML file in a browser, ma
 
 ## Report
 Use the layout in [references/report-template.md](references/report-template.md): summary, where to start and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.
+
+## Re-audit: did the changes work?
+If the user gives you an earlier report and asks what has improved, compare instead of starting over. The rules above still apply.
+
+1. **Keep the frame**: same visitors, tasks, devices and widths, unless the user changes them. The earlier report is material to check, not proof.
+2. **Check every earlier finding again on the live page**, the way its evidence was found, and give it a status:
+   - **fixed**: the cause is gone and people get through. Say what changed
+   - **partly fixed**: better, but someone still gets stuck. Say who and where
+   - **still open**: nothing changed for visitors
+   - **not checkable**: you could not look. Say why
+
+   "We fixed it" from the owner, a commit or a ticket is not evidence. If the place no longer exists, check whether people still reach the goal another way.
+3. **Walk the tasks again**, because a change can break something nearby. New findings follow step 6. Look at the changed pages first. You do not have to repeat the whole audit, but say which parts you left out.
+4. **Keep the letters.** Earlier findings keep theirs, new ones take the next free letter. What is not fixed gets a severity for how it is now, and if that differs from before, say why. If the owner has decided to leave something as it is, list it under "Deliberate decisions" and count it on its own.
+
+Use the re-audit layout in the report template. The first line counts: "3 of 5 findings fixed, 1 partly fixed, 1 still open, 1 new".
 
 ## Sources
 Own summary and own questions, based on:

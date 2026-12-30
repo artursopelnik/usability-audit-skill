@@ -73,6 +73,14 @@ Visitors are mostly homeowners on their phones.
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
+**After you changed something**, hand over the earlier report:
+
+```
+Do a re-audit of example.com. Here is the earlier report: report.md
+```
+
+You see which findings are fixed, partly fixed or still open, and whether the changes brought new ones.
+
 ## Why it works
 
 Our own menu once had no "Kontakt" (contact), and our automated check said nothing. It only looked at what was there. So this skill starts with people:
@@ -184,12 +192,13 @@ Found a vulnerability? Report it privately via [GitHub private vulnerability rep
 
 ## Credits
 
-Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com).
+Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for SMEs at [SoTec Solutions](https://sotec-solutions.com).
 
 Ideas from other skills:
 
 - [ux-audit-skill by Elia Alberti](https://github.com/EliaAlberti/ux-audit-skill): marked screenshots, effort estimates and the list of frameworks that prompted the new questions in version 1.3.0
 - [UX skills by Tommy Jepsen](https://www.tommyjepsen.com/skills): the "Start with" line and the form question about work the page could do
 - [ux-audit-skill by Pauline Mila Alonso](https://github.com/paulunemoon/ux-audit-skill): the questions about empty states, what is at stake and the way out
+- [ux-audit-skill by Andrii Hubanov](https://github.com/andhubanov/ux-audit-skill): the re-audit with a status per finding
 
 [MIT License](LICENSE)
