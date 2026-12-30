@@ -62,6 +62,13 @@ ISO 9241-11 defines usability as specified people reaching their goals in their 
 - **Efficiency**: how many clicks, pages and required fields does it take, and which of them are unnecessary? Count, do not estimate. A short path is no end in itself, every step has to be clear.
 - **Satisfaction**: an inspection cannot measure it. Name what may cause annoyance or doubt, as an assumption, and leave the rest open for a test with real users.
 
+### Just before the next step
+People can find the button and still not press it. For each task that ends with a step such as calling, asking, booking or signing up, look at the place where they decide:
+- **Within reach**: is the next step there once people have read what they needed, or do they have to go back and look for it?
+- **Open questions**: what would this person want to know first, such as the price, the effort, or what happens afterwards and when? Is it answered there, or one clear link away?
+
+That an answer is missing is something you can see. That it holds people back is an assumption, so say so. If it rests on your estimate alone, the severity is 2 at most. Suggest an honest answer, never pressure. If the owner has to supply the answer, such as a price, ask for it and do not make one up.
+
 ### Try the controls, do not just look at them
 No screenshot shows how a control responds, and neither does reading the text. So on every page you audit, at desktop width, go through **all** links and buttons in menu, content, forms and footer. The small ones are the ones that get missed, such as "Privacy" below a form:
 1. **At rest**: can people tell without a mouse that it can be clicked? If it leaves the site, opens a new tab, downloads a file or starts another program, does an icon or a word say so, the same way everywhere? Check its address and `target`. A hint for screen readers alone does not count here.
@@ -76,7 +83,8 @@ After the tasks and the controls, look once for these. Check or measure every po
 - **Menu**: are destinations buried several levels deep, or do menu and search change place or name from page to page?
 - **Labels**: does every button and link say what happens, even without the sentence before it? "Click here" and "Learn more" do not.
 - **Clickable or not**: does anything look clickable that is not, such as underlined text or a card that looks like a button? And do things that look the same lead to the same kind of destination on every page?
-- **Text**: can people skim the page? Name long passages without subheadings.
+- **Text**: does the page start with what people came for, in everyday words, or with an introduction? Can they skim the rest? Name long passages without subheadings.
+- **Belongs together**: can people see at a glance which label goes with which field, which price with which offer, which heading with which text? Things that belong together sit closer to each other than to the next thing, on the phone too.
 - **Legibility**: text on busy images, very small or pale text?
 - **Interruptions**: what covers the content on load or while scrolling, and how do people get rid of it?
 - **Phone**: does the page slide sideways? Are touch targets too close together or smaller than about 44 by 44 pixels?
@@ -129,6 +137,9 @@ Own summary and own questions, based on:
 - Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, as inspiration for step 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
+- BJ Fogg, Fogg Behavior Model, www.behaviormodel.org, as inspiration for "Just before the next step"
+- The Gestalt principle of proximity, for "Belongs together", and the inverted pyramid from journalism, for "Text"
+- Bruce Tognazzini, First Principles of Interaction Design, www.asktog.com, for one question in the forms add-on
 - Jakob Nielsen, 10 Usability Heuristics for User Interface Design, www.nngroup.com, as a cross reference only
 
 Not offered, reviewed or endorsed by any of these organisations or people.

@@ -38,7 +38,7 @@ Then ask in your own words:
 ## How it works
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
-2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task?
+2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
 3. **Report what gets in the way.** Each finding comes with evidence and the smallest fix.
 
 ![Shortened replay of an audit: the request, the visitor's question, the menu with the missing words Über uns (about us), and the list of findings.](docs/images/demo.gif)
@@ -59,7 +59,7 @@ The seven principles of **ISO 9241-110**, as plain questions:
 
 Based on the interaction principles of ISO 9241-110 and human-centred design (ISO 9241-210), as summarised in the free [CPUX-F curriculum](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf) by UXQB.
 
-**Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own.
+**Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few single questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 
 [Background, sources and comparison with other skills](docs/background.md)
 
@@ -82,6 +82,6 @@ Did you try it on a real website? [Open an issue](https://github.com/artursopeln
 
 ## Credits
 
-Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti. The "Start with" line and the form question about work the page could do are prompted by the [UX skills](https://www.tommyjepsen.com/skills) of Tommy Jepsen.
+Built by [Artur Sopelnik](https://artursopelnik.de), [UXQB certified in usability and UX (CPUX-F)](https://skillshub.isqi.org/e31d3f4b-b926-4d6e-8e7c-2d5eabcd0623) since 2021, who builds websites for small companies at [SoTec Solutions](https://sotec-solutions.com). Marked screenshots and effort estimates are inspired by [ux-audit-skill](https://github.com/EliaAlberti/ux-audit-skill) by Elia Alberti, and its list of frameworks prompted the new questions in version 1.3.0. The "Start with" line and the form question about work the page could do are prompted by the [UX skills](https://www.tommyjepsen.com/skills) of Tommy Jepsen.
 
 [MIT License](LICENSE)

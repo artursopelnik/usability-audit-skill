@@ -1,6 +1,6 @@
 # Add-on: forms and apps
 
-Use it when visitors do more than read: booking, a longer form, an account, a web app. Our own questions. The first eight are inspired by Ben Shneiderman's eight golden rules.
+Use it when visitors do more than read: booking, a longer form, an account, a web app. Our own questions. The first eight are inspired by Ben Shneiderman's eight golden rules, the tenth by Bruce Tognazzini.
 
 1. Does the same thing work the same way everywhere, including colour, position and label of buttons?
 2. Do beginners and practised users both get through, also with a keyboard or on a small screen?
@@ -11,5 +11,8 @@ Use it when visitors do more than read: booking, a longer form, an account, a we
 7. Does the user set the pace, or do time limits, pop-ups and automation push them?
 8. Do people have to remember something from one step to the next that the page could show?
 9. Do people have to do work the page could do for them, such as typing what it already knows, adding up a total or choosing between options without any help? A suggested choice has to suit the visitor. Paid extras and consent are never preselected.
+10. Is what people typed still there after going back, reloading or signing in again? Try it with made-up entries and submit nothing. If the page clears them on purpose, such as card details, does it say so?
 
-Source: Ben Shneiderman, The Eight Golden Rules of Interface Design, https://www.cs.umd.edu/~ben/goldenrules.html
+Sources:
+- Ben Shneiderman, The Eight Golden Rules of Interface Design, https://www.cs.umd.edu/~ben/goldenrules.html
+- Bruce Tognazzini, First Principles of Interaction Design, https://asktog.com/atc/principles-of-interaction-design/

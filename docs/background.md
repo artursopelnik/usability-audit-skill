@@ -22,11 +22,15 @@ The mapping is ours and a reading aid. Many findings touch more than one princip
 
 **The add-ons: more questions for some pages.**
 
-- **Forms and apps** follow Ben Shneiderman's eight golden rules: consistency, usability for everyone, feedback, a clear end, error prevention, undo, control, and little to remember. They fit where people do something step by step.
+- **Forms and apps** follow Ben Shneiderman's eight golden rules: consistency, usability for everyone, feedback, a clear end, error prevention, undo, control, and little to remember. They fit where people do something step by step. One more question, whether entries survive going back or reloading, comes from Bruce Tognazzini's principle of protecting users' work.
 - **Data** takes its idea from Jill Gerhardt-Powals: the page should do the thinking work, such as calculating and comparing, so that people do not have to.
 - **Shop** has our own questions from practice. For research, we point to the [Baymard Institute](https://baymard.com/blog). Its content is protected, so none of it is in here.
 
 **The missing words: our own step, inspired by the cognitive walkthrough.** That method asks, step by step, whether people will notice the right action and connect it with what they want. We ask it first about the navigation, because there you can see what is not on offer.
+
+**Just before the next step: inspired by BJ Fogg.** His model says that people act when motivation, ability and a prompt come together. We turned it into two questions about the place where visitors decide: is the next step within reach, and is what they want to know first answered? It is about removing doubt, not about persuasion. Pressure stays a finding.
+
+**Two small checks for every page.** Things that belong together should sit together, which is the Gestalt principle of proximity. And a page should start with what people came for, which journalists call the inverted pyramid.
 
 **One question from the sister standard.** ISO 9241-112 is about presenting information. From it we took the question whether something distracts from the task.
 
@@ -43,6 +47,9 @@ The questions and examples are our own wording. They are based on:
 - Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994
 - Ben Shneiderman, [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/~ben/goldenrules.html)
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
+- BJ Fogg, [Fogg Behavior Model](https://www.behaviormodel.org/)
+- Bruce Tognazzini, [First Principles of Interaction Design](https://asktog.com/atc/principles-of-interaction-design/)
+- Nielsen Norman Group on the [principle of proximity](https://www.nngroup.com/articles/gestalt-proximity/) and the [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/), for further reading
 - Jakob Nielsen, [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), as a cross reference
 
 The CPUX-F certificate is personal to the author. This skill is not offered, reviewed or endorsed by any of these organisations or people.
@@ -67,6 +74,10 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 ### How do I update it?
 
 Run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
+
+### Why not more frameworks?
+
+Many of them ask the same thing in other words, and then one problem is counted twice. We add a question only if it finds something the others miss. We leave out what an inspection cannot measure, such as how people remember a visit, and rules of thumb that are often misapplied to menus, such as "seven plus or minus two". Accessibility has audits of its own.
 
 ### What does my agent need?
 

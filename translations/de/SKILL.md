@@ -60,6 +60,13 @@ Usability heißt nach ISO 9241-11: Bestimmte Menschen erreichen in ihrer Lage ih
 - **Effizienz**: Wie viele Klicks, Seiten und Pflichtfelder braucht der Weg, und welche davon sind unnötig? Zählen, nicht schätzen. Ein kurzer Weg ist kein Selbstzweck, jeder Schritt muss klar sein.
 - **Zufriedenstellung**: Das kann eine Inspektion nicht messen. Nenn, was Ärger oder Zweifel auslösen kann, als Vermutung, und lass den Rest für einen Test mit echten Nutzern offen.
 
+### Kurz vor dem nächsten Schritt
+Man kann den Knopf finden und trotzdem nicht drücken. Sieh dir bei jeder Aufgabe, die mit einem Schritt wie Anrufen, Anfragen, Buchen oder Anmelden endet, die Stelle an, an der sich die Person entscheidet:
+- **Griffbereit**: Steht der nächste Schritt da, sobald man gelesen hat, was man wissen wollte, oder muss man zurück und ihn suchen?
+- **Offene Fragen**: Was würde diese Person vorher wissen wollen, etwa den Preis, den Aufwand oder was danach wann passiert? Steht die Antwort dort oder hinter einem klaren Link?
+
+Dass eine Antwort fehlt, kannst du sehen. Dass es jemanden abhält, ist eine Annahme, schreib das dazu. Beruht sie nur auf deiner Einschätzung, ist die Schwere höchstens 2. Schlag eine ehrliche Antwort vor, nie Druck. Kann nur der Betreiber sie geben, etwa einen Preis, frag danach und erfinde keine.
+
 ### Bedienelemente anfassen, nicht nur ansehen
 Reaktionen sieht man auf keinem Screenshot und beim Lesen des Textes auch nicht. Geh deshalb auf jeder geprüften Seite in Desktopbreite **alle** Links und Knöpfe durch, in Menü, Inhalt, Formular und Fuß. Gerade die kleinen werden übersehen, etwa „Datenschutz“ unter einem Formular:
 1. **Ruhe**: Erkennt man ohne Maus, dass man klicken kann? Verlässt der Link die Website, öffnet er einen neuen Tab, lädt er eine Datei oder startet er ein anderes Programm: Sagt das ein Symbol oder ein Wort, überall auf dieselbe Weise? Sieh Adresse und `target` nach. Ein Hinweis nur für Screenreader zählt hier nicht.
@@ -74,7 +81,8 @@ Nach den Aufgaben und den Bedienelementen einmal gezielt danach suchen. Jeder Pu
 - **Menü**: Stecken Ziele hinter mehreren Ebenen, oder wechseln Menü und Suche von Seite zu Seite Platz oder Namen?
 - **Beschriftung**: Sagt jeder Knopf und jeder Link auch ohne den Satz davor, was passiert? „Hier klicken“ und „Mehr erfahren“ sagen es nicht.
 - **Klickbar oder nicht**: Sieht etwas anklickbar aus, das es nicht ist, etwa unterstrichener Text oder eine Karte, die wie ein Knopf wirkt? Führt, was gleich aussieht, auch auf jeder Seite zur gleichen Art von Ziel?
-- **Text**: Kann man die Seite überfliegen? Lange Absätze ohne Zwischenüberschrift nennen.
+- **Text**: Beginnt die Seite mit dem, wofür man gekommen ist, in Alltagsworten, oder mit einer Einleitung? Kann man den Rest überfliegen? Lange Absätze ohne Zwischenüberschrift nennen.
+- **Zusammengehöriges**: Sieht man auf einen Blick, welche Beschriftung zu welchem Feld gehört, welcher Preis zu welchem Angebot, welche Überschrift zu welchem Text? Was zusammengehört, steht näher beieinander als am Nächsten, auch am Handy.
 - **Lesbarkeit**: Schrift auf unruhigen Bildern, sehr kleine oder blasse Schrift?
 - **Störer**: Was legt sich beim Laden oder Scrollen über den Inhalt, und wie wird man es los?
 - **Handy**: Rutscht die Seite seitlich? Liegen Tippflächen zu dicht oder sind sie kleiner als etwa 44 mal 44 Pixel?
@@ -127,6 +135,9 @@ Eigene Zusammenfassung und eigene Prüffragen auf Grundlage von:
 - Cathleen Wharton, John Rieman, Clayton Lewis und Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, als Anregung für Schritt 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996
+- BJ Fogg, Fogg Behavior Model, www.behaviormodel.org, als Anregung für „Kurz vor dem nächsten Schritt“
+- Das Gestaltgesetz der Nähe für „Zusammengehöriges“ und die umgekehrte Pyramide aus dem Journalismus für „Text“
+- Bruce Tognazzini, First Principles of Interaction Design, www.asktog.com, für eine Frage im Aufsatz für Formulare
 - Jakob Nielsen, 10 Usability Heuristics for User Interface Design, www.nngroup.com, nur als Querverweis
 
 Kein Angebot der genannten Organisationen und Personen und nicht von ihnen geprüft.
