@@ -34,9 +34,9 @@ Use this layout for every report, in the language the user writes in. Translate 
 
 [One sentence per visitor group. Mark assumptions as assumptions.]
 
-| Task | Result | Where it gets stuck |
-|---|---|---|
-| [in the visitor's words] | ✅ done / ⚠️ done with guessing / ❌ not done / ❔ open | [page and element, or "nowhere"] |
+| Task | Result | Steps | Where it gets stuck |
+|---|---|---|---|
+| [in the visitor's words] | ✅ done / ⚠️ done with guessing / ❌ not done / ❔ open | [clicks, pages, required fields] | [page and element, or "nowhere"] |
 
 ## Findings at a glance
 

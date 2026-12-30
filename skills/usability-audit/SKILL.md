@@ -58,6 +58,32 @@ This is an expert check, inspired by the cognitive walkthrough. It is not a firs
 ## 4. Walk every task to the end
 On phone and desktop, starting from the whole page as visitors see it, not only from the menu. Every place where you have to guess is a finding. Stop before anything is sent, booked or bought.
 
+### Effective, efficient, satisfying
+ISO 9241-11 defines usability as specified people reaching their goals in their situation effectively, efficiently and with satisfaction. Note for each task:
+- **Effectiveness**: do people reach the goal, and is the result right? That is the result per task in the report.
+- **Efficiency**: how many clicks, pages and required fields does it take, and which of them are unnecessary? Count, do not estimate. A short path is no end in itself, every step has to be clear.
+- **Satisfaction**: an inspection cannot measure it. Name what may cause annoyance or doubt, as an assumption, and leave the rest open for a test with real users.
+
+### Try the controls, do not just look at them
+No screenshot shows how a control responds, and neither does reading the text. So on every page you audit, at desktop width, go through **all** links and buttons in menu, content, forms and footer. The small ones are the ones that get missed, such as "Privacy" below a form:
+1. **At rest**: can people tell without a mouse that it can be clicked?
+2. **Mouse**: move a real pointer over it and compare before and after. Does colour, underline, background or border change? The hand cursor alone does not count as a response. If you can run scripts in the browser, read the computed styles before and after, that finds more than the eye. A `mouseover` event fired by a script does not trigger `:hover`.
+3. **Keyboard**: go through with Tab. Can you see where you are?
+4. **Click**: is there feedback at once? Submit nothing.
+
+Then compare like with like: if the links in the menu respond and those in the text do not, that is a finding, one for the whole site, listing every place. Severity 1 if the link is clearly recognisable anyway, for example underlined. Severity 2 or more if people cannot tell it is a link, or do not know after the click whether anything happened. This is not a matter of taste. Phones have no mouse, so only rest and click count there. State in the report how many elements you tried per page. If you could not try them, the point is open.
+
+### The obvious first
+After the tasks and the controls, look once for the most common stumbling blocks. Check or measure every point, otherwise it is open. What turns up here becomes a normal finding, not a second list:
+- **Menu**: are destinations buried several levels deep, or do menu and search change place or name from page to page?
+- **Labels**: does every button and link say what happens, even without the sentence before it? "Click here" and "Learn more" do not.
+- **Clickable or not**: does anything look clickable that is not, such as underlined text or a card that looks like a button?
+- **Text**: can people skim the page? Name long passages without subheadings.
+- **Legibility**: text on images, very small text, pale text. Measure contrast, do not guess.
+- **Interruptions**: what covers the content on load or while scrolling, and how do people get rid of it?
+- **Phone**: does the page slide sideways? Are touch targets too close together or smaller than about 44 by 44 pixels?
+- **Speed**: how long until the main thing is visible? Give the measured value with device and connection, otherwise leave it open.
+
 ## 5. Seven principles and add-on
 Read [references/principles.md](references/principles.md) and judge **all seven** principles every time: good, partly, missing or open, each with evidence.
 
@@ -109,7 +135,7 @@ At the top, suggest where to start: three findings at most, severity 4 first, th
 ## Sources
 Own summary and own questions, based on:
 - UXQB e.V., CPUX-F Curriculum, version 4.01, www.uxqb.org
-- ISO 9241-110 (interaction principles), ISO 9241-112 (presentation of information) and ISO 9241-210 (human-centred design)
+- ISO 9241-11 (definition of usability), ISO 9241-110 (interaction principles), ISO 9241-112 (presentation of information) and ISO 9241-210 (human-centred design)
 - Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, as inspiration for step 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996

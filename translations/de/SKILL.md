@@ -56,6 +56,32 @@ Das ist eine Prüfung durch Fachleute, angelehnt an den Cognitive Walkthrough. E
 ## 4. Jede Aufgabe bis zum Ende durchgehen
 Am Handy und am Computer, von der ganzen Seite aus, wie Besucher sie sehen, nicht nur vom Menü. Jede Stelle, an der du raten musst, ist ein Befund. Hör auf, bevor etwas abgeschickt, gebucht oder gekauft wird.
 
+### Wirksam, zügig, zufrieden
+Usability heißt nach ISO 9241-11: Bestimmte Menschen erreichen in ihrer Lage ihr Ziel effektiv, effizient und zufriedenstellend. Halt je Anliegen fest:
+- **Effektivität**: Kommt man ans Ziel, und stimmt das Ergebnis? Das ist das Ergebnis je Anliegen im Bericht.
+- **Effizienz**: Wie viele Klicks, Seiten und Pflichtfelder braucht der Weg, und welche davon sind unnötig? Zählen, nicht schätzen. Ein kurzer Weg ist kein Selbstzweck, jeder Schritt muss klar sein.
+- **Zufriedenstellung**: Das kann eine Inspektion nicht messen. Nenn, was Ärger oder Zweifel auslösen kann, als Vermutung, und lass den Rest für einen Test mit echten Nutzern offen.
+
+### Bedienelemente anfassen, nicht nur ansehen
+Reaktionen sieht man auf keinem Screenshot und beim Lesen des Textes auch nicht. Geh deshalb auf jeder geprüften Seite in Desktopbreite **alle** Links und Knöpfe durch, in Menü, Inhalt, Formular und Fuß. Gerade die kleinen werden übersehen, etwa „Datenschutz“ unter einem Formular:
+1. **Ruhe**: Erkennt man ohne Maus, dass man klicken kann?
+2. **Maus**: Fahr mit einem echten Mauszeiger darüber und vergleich vorher und nachher. Ändert sich Farbe, Strich, Fläche oder Rahmen? Der Handzeiger allein zählt nicht als Reaktion. Kannst du Skripte im Browser ausführen, lies die berechneten Stile davor und danach aus, das findet mehr als das Auge. Ein per Skript ausgelöstes Ereignis `mouseover` löst `:hover` nicht aus.
+3. **Tastatur**: Geh mit Tab durch. Sieht man, wo man ist?
+4. **Klick**: Kommt sofort eine Rückmeldung? Nichts abschicken.
+
+Vergleich dann Gleiches mit Gleichem: Reagieren die Links im Menü, aber die im Text nicht, ist das ein Befund, einer für die ganze Website, mit allen Stellen. Schwere 1, wenn der Link auch so klar erkennbar ist, etwa unterstrichen. Schwere 2 oder mehr, wenn man ihn nicht als Link erkennt oder nach dem Klick nicht weiß, ob etwas passiert. Das ist keine Geschmacksfrage. Am Handy gibt es keine Maus, dort zählen nur Ruhe und Klick. Schreib in den Bericht, wie viele Elemente du je Seite probiert hast. Ging es nicht, ist der Punkt offen.
+
+### Das Offensichtliche zuerst
+Nach den Aufgaben und den Bedienelementen einmal gezielt nach den häufigsten Stolpersteinen suchen. Jeder Punkt wird nachgesehen oder gemessen, sonst ist er offen. Was hier auffällt, wird ein normaler Befund, keine zweite Liste:
+- **Menü**: Stecken Ziele hinter mehreren Ebenen, oder wechseln Menü und Suche von Seite zu Seite Platz oder Namen?
+- **Beschriftung**: Sagt jeder Knopf und jeder Link auch ohne den Satz davor, was passiert? „Hier klicken“ und „Mehr erfahren“ sagen es nicht.
+- **Klickbar oder nicht**: Sieht etwas anklickbar aus, das es nicht ist, etwa unterstrichener Text oder eine Karte, die wie ein Knopf wirkt?
+- **Text**: Kann man die Seite überfliegen? Lange Absätze ohne Zwischenüberschrift nennen.
+- **Lesbarkeit**: Schrift auf Bildern, sehr kleine Schrift, blasse Schrift. Kontrast messen, nicht schätzen.
+- **Störer**: Was legt sich beim Laden oder Scrollen über den Inhalt, und wie wird man es los?
+- **Handy**: Rutscht die Seite seitlich? Liegen Tippflächen zu dicht oder sind sie kleiner als etwa 44 mal 44 Pixel?
+- **Tempo**: Wie lange dauert es, bis das Wichtigste zu sehen ist? Messwert mit Gerät und Verbindung nennen, sonst offen lassen.
+
 ## 5. Sieben Prinzipien und Aufsatz
 Lies [references/prinzipien.md](references/prinzipien.md) und beurteile **immer alle sieben** Prinzipien: gut, teilweise, fehlt oder offen, je mit Beleg.
 
@@ -105,7 +131,7 @@ Schlag oben vor, womit man anfängt: höchstens drei Befunde, zuerst Schwere 4, 
 ## Quellen
 Eigene Zusammenfassung und eigene Prüffragen auf Grundlage von:
 - UXQB e.V., CPUX-F Curriculum, Version 4.01 DE, 9. Januar 2023, www.uxqb.org
-- ISO 9241-110 (Interaktionsprinzipien), ISO 9241-112 (Darstellung von Informationen) und ISO 9241-210 (Menschzentrierte Gestaltung)
+- ISO 9241-11 (Begriff der Gebrauchstauglichkeit), ISO 9241-110 (Interaktionsprinzipien), ISO 9241-112 (Darstellung von Informationen) und ISO 9241-210 (Menschzentrierte Gestaltung)
 - Cathleen Wharton, John Rieman, Clayton Lewis und Peter Polson, The Cognitive Walkthrough Method: A Practitioner's Guide, 1994, als Anregung für Schritt 3
 - Ben Shneiderman, The Eight Golden Rules of Interface Design
 - Jill Gerhardt-Powals, Cognitive engineering principles for enhancing human-computer performance, 1996

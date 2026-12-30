@@ -34,9 +34,9 @@ Diesen Aufbau für jeden Bericht nutzen. Alles in eckigen Klammern ersetzen, unp
 
 [Ein Satz je Besuchergruppe. Annahmen als Annahmen kennzeichnen.]
 
-| Anliegen | Ergebnis | Wo es hakt |
-|---|---|---|
-| [in den Worten der Besucher] | ✅ geschafft / ⚠️ mit Raten / ❌ nicht geschafft / ❔ offen | [Seite und Element, oder „nirgends“] |
+| Anliegen | Ergebnis | Aufwand | Wo es hakt |
+|---|---|---|---|
+| [in den Worten der Besucher] | ✅ geschafft / ⚠️ mit Raten / ❌ nicht geschafft / ❔ offen | [Klicks, Seiten, Pflichtfelder] | [Seite und Element, oder „nirgends“] |
 
 ## Befunde im Überblick
 
