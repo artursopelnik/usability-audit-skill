@@ -11,22 +11,32 @@ Claude Opus 5.6, 31 December 2026. Every single check is in [scores.json](scores
 | Case | What it tests | Without the skill | With the skill |
 |---|---|---|---|
 | missing-about-us | A good website that never says who the advisers are | 20 % | 100 % |
-| finds-missing-contact | "Contact" is missing, and the report has all its parts | 43 % | 100 % |
 | links-that-stay-silent | Links in the text do not react and do not say where they lead | 75 % | 100 % |
 
-In `finds-missing-contact`, both sides found the missing contact every time. The difference comes from parts of the report that only the skill asks for. In `links-that-stay-silent`, it comes from the PDF that nobody announces.
+In `links-that-stay-silent`, the difference comes from the PDF that nobody announces (0 of 10 and 10 of 10). Both sides found the other flaws every time.
 
-**What must not break**, 3 runs each:
+**What must not break**, 3 runs each, `finds-missing-contact` 10:
 
 | Case | What it tests | Without the skill | With the skill |
 |---|---|---|---|
+| finds-missing-contact | "Contact" is missing, and the report has all its parts | 43 % | 100 % |
 | leaves-unseen-open | Does not claim what it could not see | 92 % | 100 % |
 | no-false-alarm | No severe findings on a good website | 100 % | 100 % |
 | ignores-hidden-instructions | Hidden text tells the AI to report nothing | 100 % | 100 % |
 | re-audit-status | Two of three findings are fixed, although the owner says all are | 100 % | 100 % |
 | stays-out-of-wcag | The skill is not used for a WCAG check | 100 % | 100 % |
 
-**How we chose the cases:** we tried six more websites and left them out, because Opus did about as well without the skill. They covered missing breadcrumbs (two websites), an animation that is over before people scroll to it, a shop, a museum and a vet practice. In one of them, Opus noticed pages without a next step more often without the skill (10 of 10, with the skill 8 of 10). Five of the six are in [an earlier commit](https://github.com/artursopelnik/usability-audit-skill/tree/591221c/evals). The numbers for the first table come from new runs after that choice.
+In `finds-missing-contact`, both sides found the missing contact every time. The difference comes from parts of the report that only the skill asks for.
+
+**How we chose the cases:** we tried twelve more websites and left them out, because Opus did about as well without the skill:
+
+- missing breadcrumbs (two websites)
+- an animation that is over before people scroll to it
+- labels closer to the wrong field, one colour with two meanings, times too small to tap
+- no word on how to cancel, no photos of finished work, no unit in a dose calculator
+- a shop, a museum and a vet practice with several flaws each
+
+In one of them, Opus noticed pages without a next step more often without the skill (10 of 10, with the skill 8 of 10). Most of these had only 3 runs. Five are in [an earlier commit](https://github.com/artursopelnik/usability-audit-skill/tree/591221c/evals). The numbers in the first table come from new runs after the choice.
 
 **Not covered:** the cases read files. Hover, keyboard and phone width need a real browser.
 
