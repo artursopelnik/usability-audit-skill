@@ -1,6 +1,6 @@
 ---
 name: usability-audit
-description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "is my website intuitive", "can people find their way around", "why does nobody get in touch", or a menu nobody understands. Also for a re-audit: which findings of an earlier report are fixed. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
+description: Audits an existing website or web app for usability, with evidence for every finding. Starts with visitors and their tasks, checks whether the words they look for are missing from the menu, walks every task to the end, then judges the seven interaction principles of ISO 9241-110, with add-ons for forms and apps, dashboards and shops. Use for a usability audit, UX audit, heuristic evaluation, usability inspection, "is my website intuitive", "can people find their way around", "why does nobody get in touch", "optimize the usability", "improve the UX", or a menu nobody understands. Also for a re-audit: which findings of an earlier report are fixed. Not for visual design critique or WCAG conformance, and no replacement for testing with real users.
 license: MIT
 ---
 
@@ -16,7 +16,7 @@ Write the report in the language the user writes in. Quote labels in their origi
 - Every finding needs evidence others can check: page and screen, the exact label, or a measured value.
 - Look at the real pages in a browser, on a phone width and a desktop width. If you only have code or a screenshot, say so and mark the rest as open.
 - Audit pages and tasks, not single components. A component on its own does not show whether people reach their goal. If that is all you get, say so and ask for a page where it is used.
-- Change nothing, submit nothing, enter no real data.
+- During the audit, change nothing, submit nothing, enter no real data. If the user wants changes, they come after it, see "If the user wants changes".
 - Know when to stop. Audit only the pages the tasks need, about ten at most, unless the user asks for more. If many pages share one layout, such as product pages, check one or two of them. If a page has very many links, try one of each kind. Name what you left out under "Still open".
 - What you have not seen is "open", not "good".
 - Invent nothing about users. Call assumptions assumptions.
@@ -138,6 +138,16 @@ If you have a screenshot of the place and can open an HTML file in a browser, ma
 
 ## Report
 Use the layout in [references/report-template.md](references/report-template.md): summary, where to start and tables first, details below. If the user or their tool asks for another format, follow that and keep the content.
+
+## If the user wants changes
+"Optimize our website" or "improve the UX" asks for changes, not for a report. The audit still comes first. Whoever starts editing right away improves what is there and misses what is not.
+
+1. **Do steps 1 to 6 before you edit anything**, all tasks and all missing words included. Keep the findings as your list.
+2. **Change what you can without the owner**: the smallest change per finding. If a finding needs facts or a decision only the owner has, such as names, prices or an address, do not make them up. Say what you need.
+3. **Look at the changed pages again**, the same way you found the problem.
+4. **Answer with every finding**, not only with what you changed. A short table is enough: the finding, whom it slows down, and "changed" with the place or "needs you" with the question. Missing words come first. A finding does not become optional because you could not fix it.
+
+The seven principles and the full report can stay out of the answer, offer them in one sentence. If you cannot edit the website, write the normal report.
 
 ## Re-audit: did the changes work?
 If the user gives you an earlier report and asks what has improved, compare instead of starting over. The rules above still apply.

@@ -5,7 +5,7 @@
 //   node evals/run.mjs --baseline            also without the skill, to see what it adds
 //   node evals/run.mjs --model <id>          another model
 //   node evals/run.mjs --from <file> ...     store finished runs (aggregate-result.json)
-//   node evals/run.mjs --check               no AI, no cost: used by the pre-push hook
+//   node evals/run.mjs --check               no AI, no cost: are the scores still up to date?
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -16,7 +16,7 @@ import { browserCase } from './browser.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const scoresFile = path.join(root, 'evals/scores.json');
-/** The model that decides whether a push is allowed. */
+/** The model that --check looks at. */
 const MAIN_MODEL = 'claude-opus-5-6';
 const JUDGE = 'claude-sonnet-5-6';
 /** Models never answer twice the same way, so a few missed checks are allowed. */
@@ -47,7 +47,7 @@ if (o.check) {
     return c.with.score < PASS ? [`${name}: ${c.with.score}, needs ${PASS}`] : [];
   });
   if (problems.length === 0) process.exit(0);
-  console.error(`Evals are not up to date or not passed:\n  ${problems.join('\n  ')}\nRun "node evals/run.mjs" and commit evals/scores.json. To push anyway: git push --no-verify`);
+  console.error(`Evals are not up to date or not passed:\n  ${problems.join('\n  ')}\nRun "node evals/run.mjs"`);
   process.exit(1);
 }
 

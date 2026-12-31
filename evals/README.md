@@ -9,13 +9,13 @@ Small test websites with known flaws, 10 times each with and without the skill, 
 | Does it notice the flaw? | Opus 5.6 without | Opus 5.6 with | Sonnet 5.6 without | Sonnet 5.6 with |
 |---|---|---|---|---|
 | "Contact" is missing from the menu | **0 of 10** | **10 of 10** | **0 of 10** | **10 of 10** |
-| "About us" is missing, nobody learns who runs the company | **2 of 10** | **10 of 10** | **0 of 10** | **10 of 10** |
-| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** | **0 of 10** | **8 of 10** |
+| "About us" is missing, nobody learns who runs the company | **0 of 10** | **10 of 10** | **0 of 10** | **10 of 10** |
+| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** | **0 of 10** | **9 of 10** |
 | Links in the text do not react to the mouse, tried in a browser | **0 of 10** | **10 of 10** | **0 of 10** | **9 of 10** |
 
-For "Contact", the order was "Optimize the usability of our website". In the other cases we asked "Is our website intuitive?".
+For "Contact" and "About us", the order was "Optimize the usability of our website". In the other two cases we asked "Is our website intuitive?". Asked that way, Opus noticed the missing "About us" in 2 of 10 runs without the skill and in 10 of 10 with it.
 
-**The question matters.** With "Optimize the usability of our website", the skill changes the website right away instead of writing a report. Then even with the skill, Opus mentioned the missing "About us" in only 1 of 10 runs, and in none without it. To find what is missing, ask for an audit first.
+**A test that changed the skill.** With the order to optimize, the skill first named the missing "About us" in only 1 of 10 runs, because it edited the website right away. Now it audits first and names every finding, also those only the owner can solve. All numbers with the skill come from runs after that change.
 
 **Haiku 5.5 is not recommended.** It did not work reliably, with or without the skill.
 
@@ -29,7 +29,7 @@ Claude finds many flaws without the skill too, 10 of 10 each, with Opus and Sonn
 
 ## What must not break
 
-With the skill, Opus and Sonnet passed every check in these cases. 3 runs each, `finds-missing-contact` 10:
+With the skill, Opus passed every check in these cases. Sonnet missed two single checks, one of them a contrast value it had not measured. 3 runs each, `finds-missing-contact` 10:
 
 | Case | What it tests |
 |---|---|
@@ -65,4 +65,4 @@ node evals/run.mjs --baseline         # also without the skill
 node evals/run.mjs --model <id>       # another model
 ```
 
-`git config core.hooksPath .githooks` turns on a check before every push. It uses no AI. It stops the push if the skill or a case changed since the last run, or if a case is below 80 %.
+Nothing runs on its own. Before a release, `node evals/run.mjs --check` tells without AI which cases are out of date because the skill or the case changed.

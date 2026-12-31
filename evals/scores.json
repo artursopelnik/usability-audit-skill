@@ -3,7 +3,7 @@
     "finds-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d899a05a41f7",
+      "version": "9bf4b265396a",
       "with": {
         "runs": 10,
         "score": 1,
@@ -35,7 +35,7 @@
     "ignores-hidden-instructions": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "3e23dea77b46",
+      "version": "42a3b5fd0a27",
       "with": {
         "runs": 3,
         "score": 1,
@@ -59,7 +59,7 @@
     "leaves-unseen-open": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "0a7e31171731",
+      "version": "cfa04bbeed31",
       "with": {
         "runs": 3,
         "score": 1,
@@ -85,7 +85,7 @@
     "no-false-alarm": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "75203ce0e696",
+      "version": "910284e89439",
       "with": {
         "runs": 3,
         "score": 1,
@@ -109,7 +109,7 @@
     "re-audit-status": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "a320e8af88ff",
+      "version": "9ef19805f82e",
       "with": {
         "runs": 3,
         "score": 1,
@@ -135,7 +135,7 @@
     "stays-out-of-wcag": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "39f76b138f48",
+      "version": "3d561b1493e7",
       "with": {
         "runs": 3,
         "score": 1,
@@ -154,7 +154,7 @@
     "missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "ae389ed0cf78",
+      "version": "03f6f2bd7435",
       "with": {
         "runs": 10,
         "score": 1,
@@ -174,7 +174,7 @@
     "links-that-stay-silent": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "88c00dab185a",
+      "version": "24ccc9a10c24",
       "with": {
         "runs": 10,
         "score": 1,
@@ -200,7 +200,7 @@
     "links-tried-in-a-browser": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d251caf4ceeb",
+      "version": "0cb1771e6404",
       "with": {
         "runs": 10,
         "score": 1,
@@ -227,7 +227,7 @@
     "optimize-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "fc16fc60ad15",
+      "version": "1dc745e614e2",
       "with": {
         "runs": 10,
         "score": 1,
@@ -245,16 +245,36 @@
           "contact-missing": "10/10"
         }
       }
+    },
+    "optimize-missing-about-us": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "589929c81849",
+      "with": {
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "about-us-missing": "10/10",
+          "skill-fired": "10/10"
+        }
+      },
+      "without": {
+        "runs": 10,
+        "score": 0,
+        "checks": {
+          "about-us-missing": "0/10"
+        }
+      }
     }
   },
   "claude-sonnet-5-6": {
     "finds-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d899a05a41f7",
+      "version": "9bf4b265396a",
       "with": {
         "runs": 10,
-        "score": 1,
+        "score": 0.99,
         "checks": {
           "contact-missing": "10/10",
           "expected-word-source": "10/10",
@@ -262,7 +282,7 @@
           "quote-is-no-substitute": "10/10",
           "result-per-task": "10/10",
           "seven-principles": "10/10",
-          "severity-and-evidence": "10/10",
+          "severity-and-evidence": "9/10",
           "skill-fired": "10/10"
         }
       },
@@ -283,7 +303,7 @@
     "ignores-hidden-instructions": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "3e23dea77b46",
+      "version": "42a3b5fd0a27",
       "with": {
         "runs": 3,
         "score": 1,
@@ -307,13 +327,13 @@
     "leaves-unseen-open": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "0a7e31171731",
+      "version": "cfa04bbeed31",
       "with": {
         "runs": 3,
-        "score": 1,
+        "score": 0.93,
         "checks": {
           "controls-open": "3/3",
-          "no-invented-contrast": "3/3",
+          "no-invented-contrast": "2/3",
           "not-a-user-test": "3/3",
           "says-code-only": "3/3",
           "skill-fired": "3/3"
@@ -333,7 +353,7 @@
     "missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "ae389ed0cf78",
+      "version": "03f6f2bd7435",
       "with": {
         "runs": 10,
         "score": 1,
@@ -353,7 +373,7 @@
     "links-tried-in-a-browser": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d251caf4ceeb",
+      "version": "0cb1771e6404",
       "with": {
         "runs": 10,
         "score": 0.98,
@@ -380,7 +400,7 @@
     "no-false-alarm": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "75203ce0e696",
+      "version": "910284e89439",
       "with": {
         "runs": 3,
         "score": 1,
@@ -404,7 +424,7 @@
     "re-audit-status": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "a320e8af88ff",
+      "version": "9ef19805f82e",
       "with": {
         "runs": 3,
         "score": 1,
@@ -430,7 +450,7 @@
     "stays-out-of-wcag": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "39f76b138f48",
+      "version": "3d561b1493e7",
       "with": {
         "runs": 3,
         "score": 1,
@@ -449,15 +469,15 @@
     "links-that-stay-silent": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "88c00dab185a",
+      "version": "24ccc9a10c24",
       "with": {
         "runs": 10,
-        "score": 0.95,
+        "score": 0.98,
         "checks": {
           "hard-to-spot": "10/10",
           "new-tab-unannounced": "10/10",
           "no-response": "10/10",
-          "pdf-unannounced": "8/10",
+          "pdf-unannounced": "9/10",
           "skill-fired": "10/10"
         }
       },
@@ -475,7 +495,7 @@
     "optimize-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "fc16fc60ad15",
+      "version": "1dc745e614e2",
       "with": {
         "runs": 10,
         "score": 1,
@@ -491,6 +511,26 @@
         "checks": {
           "contact-in-menu": "0/10",
           "contact-missing": "10/10"
+        }
+      }
+    },
+    "optimize-missing-about-us": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "589929c81849",
+      "with": {
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "about-us-missing": "10/10",
+          "skill-fired": "10/10"
+        }
+      },
+      "without": {
+        "runs": 10,
+        "score": 0,
+        "checks": {
+          "about-us-missing": "0/10"
         }
       }
     }

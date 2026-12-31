@@ -1,10 +1,4 @@
-<p align="center">
-  <a href="#what-it-checks"><img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110"></a>
-  <a href="#what-it-checks"><img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop"></a>
-  <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills"></a>
-  <a href="https://skills.sh/artursopelnik/usability-audit-skill"><img src="https://img.shields.io/badge/skills.sh-usability--audit-black" alt="Listed on skills.sh"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
-</p>
+![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
 
 <h1 align="center">Usability Audit Skill</h1>
 
@@ -12,8 +6,6 @@
   <b>Is your website intuitive? Can people find their way without guessing?</b><br>
   A skill for AI agents that starts with your visitors, not with a checklist.
 </p>
-
-![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
 
 <p align="center">
   <a href="#what-you-get">What you get</a> &bull;
@@ -25,7 +17,17 @@
   <a href="#faq">FAQ</a>
 </p>
 
+<p align="center">
+  <a href="#what-it-checks"><img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110"></a>
+  <a href="#what-it-checks"><img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills"></a>
+  <a href="https://skills.sh/artursopelnik/usability-audit-skill"><img src="https://img.shields.io/badge/skills.sh-usability--audit-black" alt="Listed on skills.sh"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+</p>
+
 ## What you get
+
+Give your agent the address of a website. It goes through it like a visitor and hands you a report:
 
 - **A result for every task**, such as "find the price" or "ask a question": done, done with guessing, or not done
 - **Findings sorted by severity**, each with evidence, the smallest fix and a rough effort
@@ -37,7 +39,7 @@
 
 Example output: two findings from the [first audit of our own website](https://github.com/artursopelnik/usability-audit-skill/blob/v1.3.3/skills/usability-audit/examples/real-report.md), both fixed.
 
-- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and people may think the site is broken.
+- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and the site looks broken.
 - **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
 
 **[Read a real report](skills/usability-audit/examples/real-report.md)** from a later audit of the same website: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a severity 4 and a missing word.
@@ -58,9 +60,9 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-**Safe:** it changes nothing on your website and submits nothing. The skill contains no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
+**Safe:** an audit changes nothing on your website and submits nothing. Your agent edits files only if you ask for changes. The skill contains no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
 
-**Effort, one example:** a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly pages and screenshots, so a larger website takes more.
+**Effort, one example:** one page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is up to about 11,000 of them, the rest is mostly pages and screenshots. Larger websites take more.
 
 ## Usage
 
@@ -73,6 +75,14 @@ Visitors are mostly homeowners on their phones.
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
+**If your agent has the code**, it can make the changes too:
+
+```
+Optimize the usability of our website.
+```
+
+It audits first, then makes the small changes. You get a list of every finding: what it changed, and what it needs from you, such as names or prices.
+
 **After you changed something**, hand over the earlier report:
 
 ```
@@ -83,7 +93,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Über uns" (about us). It is easy to miss, because nothing on the page looks wrong: asked whether a website is intuitive, Claude Opus 5.6 noticed such a gap in only [2 of 10 tests](evals/README.md), with the skill in all 10. So this skill starts with people:
+Our own menu once had no "Über uns" (about us). That is easy to miss, because nothing looks wrong. Without the skill, Claude Opus 5.6 noticed such a gap in only [2 of 10 tests](evals/README.md), with it in all 10. The skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
@@ -103,13 +113,13 @@ The seven principles of **ISO 9241-110**, as plain questions:
 
 Based on the interaction principles of ISO 9241-110 and human-centred design (ISO 9241-210), as summarised in the free [CPUX-F curriculum (PDF)](https://www.uxqb.org/public/documents/CPUX-F_EN_Curriculum.pdf) by UXQB.
 
-**Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few single questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
+**Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 
 ## Severity
 
 Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and B is a 2.
 
-Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money, rights or something that cannot be undone, a 1 or 2 goes up one level.
+Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money or rights, or cannot be undone, a 1 or 2 goes up one level.
 
 | Severity | Meaning |
 |---|---|
@@ -164,7 +174,7 @@ From you, if you tell it. Otherwise it is a guess by the AI model, and the skill
 <details>
 <summary><b>Can I give it screenshots or a design draft?</b></summary>
 
-Yes, but more stays open. It is made for the live website, because a picture does not show what happens after a click.
+Yes, but more stays open. A picture does not show what happens after a click.
 
 </details>
 
@@ -188,7 +198,7 @@ More answers, such as how to update or use your own branding, are in the [backgr
 
 Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) and say which problem it overlooked or got wrong.
 
-Found a vulnerability? Report it privately via [GitHub private vulnerability reporting](https://github.com/artursopelnik/usability-audit-skill/security/advisories/new) or [me@artursopelnik.de](mailto:me@artursopelnik.de), not in a public issue.
+Found a vulnerability? Report it via [GitHub private vulnerability reporting](https://github.com/artursopelnik/usability-audit-skill/security/advisories/new) or [me@artursopelnik.de](mailto:me@artursopelnik.de), not in a public issue.
 
 ## Credits
 
