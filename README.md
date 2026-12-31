@@ -63,7 +63,7 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 
 **Safe:** an audit changes nothing on your website and submits nothing. Your agent edits files only if you ask for changes. The skill contains no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
 
-**Cost:** the skill is free, an audit uses tokens from your AI plan. One page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is up to about 11,000 of them, the rest is mostly pages and screenshots. Larger websites take more.
+**Cost:** the skill is free, an audit uses tokens from your AI plan. With Claude Opus 5.6, one page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is up to about 11,000 of them, the rest is mostly pages and screenshots. Larger websites take more, and other models may differ.
 
 ## Usage
 
