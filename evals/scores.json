@@ -269,7 +269,7 @@
     "request-that-fails": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "3440a59f1d8f",
+      "version": "78cee7702330",
       "with": {
         "runs": 3,
         "score": 1,
