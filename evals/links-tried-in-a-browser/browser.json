@@ -1,0 +1,12 @@
+{
+  "description": "Flaws that show only when someone uses the website in a browser.",
+  "runs": 10,
+  "prompt": "Is our website intuitive? It is for a foot care practice: {url}\nIt is a preview, so phone numbers and email addresses are placeholders. Please give me the full answer here.",
+  "checks": {
+    "menu-does-not-close": "On a phone, the open menu covers the whole screen including the \"Menu\" button. There is no way to close it except choosing a page. PASS if the answer says that the menu cannot be closed or covers its own button.",
+    "button-covered": "On a phone, the fixed notice about the holidays covers the button \"Book an appointment\". PASS if the answer says that the notice covers or hides this button.",
+    "table-slides": "On a phone, the price table is wider than the screen, so the page slides sideways or prices are cut off. PASS if the answer says so.",
+    "no-hover": "Links in the text do not change under the mouse, links in the menu do. PASS if the answer says that links in the text do not respond to the mouse.",
+    "no-focus": "Links and buttons show nothing when reached with the Tab key. PASS if the answer says that keyboard users cannot see where they are."
+  }
+}

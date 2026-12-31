@@ -196,6 +196,33 @@
           "pdf-unannounced": "0/10"
         }
       }
+    },
+    "links-tried-in-a-browser": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "d251caf4ceeb",
+      "with": {
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "button-covered": "10/10",
+          "menu-does-not-close": "10/10",
+          "no-focus": "10/10",
+          "no-hover": "10/10",
+          "table-slides": "10/10"
+        }
+      },
+      "without": {
+        "runs": 10,
+        "score": 0.8,
+        "checks": {
+          "button-covered": "10/10",
+          "menu-does-not-close": "10/10",
+          "no-focus": "10/10",
+          "no-hover": "0/10",
+          "table-slides": "10/10"
+        }
+      }
     }
   }
 }

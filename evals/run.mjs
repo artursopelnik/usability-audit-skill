@@ -12,6 +12,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } fro
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
+import { browserCase } from './browser.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const scoresFile = path.join(root, 'evals/scores.json');
@@ -61,8 +62,7 @@ function arm(runs) {
   };
 }
 
-function store(file) {
-  const r = JSON.parse(readFileSync(file, 'utf8'));
+function store(r) {
   const failed = r.cases.flatMap((c) => Object.values(c.arms).flat()).find((run) => run.error);
   if (r.partial || failed) throw new Error(`Not stored, the run is incomplete. ${failed?.error ?? ''}`);
   const files = filesOnDisk();
@@ -70,17 +70,23 @@ function store(file) {
     const model = (stored[o.model] ??= {});
     // Without the skill the result does not depend on it, so an earlier baseline stays valid.
     const without = c.arms.without?.length ? arm(c.arms.without) : model[c.name]?.without;
-    model[c.name] = { date: r.startedAt.slice(0, 10), claudeCode: r.claudeVersion, version: version(files, c.name), with: arm(c.arms.with), ...(without && { without }) };
+    model[c.name] = { date: r.startedAt.slice(0, 10), claudeCode: r.claudeVersion ?? execFileSync('claude', ['--version'], { encoding: 'utf8' }).split(' ')[0], version: version(files, c.name), with: arm(c.arms.with), ...(without && { without }) };
     console.log(`${c.name}: ${model[c.name].with.score}${without ? `, without the skill ${without.score}` : ''}`);
   }
   writeFileSync(scoresFile, `${JSON.stringify(stored, null, 2)}\n`);
 }
 
-if (o.from) for (const file of positionals) store(file);
+const read = (file) => JSON.parse(readFileSync(file, 'utf8'));
+const inBrowser = (name) => existsSync(path.join(root, 'evals', name, 'browser.json'));
+
+if (o.from) for (const file of positionals) store(read(file));
 else {
-  const out = mkdtempSync(path.join(tmpdir(), 'usability-evals-'));
-  // --scaffold runs the setup.sh of each case. It only copies the test website into the empty workspace.
-  spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
-  store(path.join(out, 'aggregate-result.json'));
-  console.log(`Report: ${out}/report.html`);
+  if (!o.case || !inBrowser(o.case)) {
+    const out = mkdtempSync(path.join(tmpdir(), 'usability-evals-'));
+    // --scaffold runs the setup.sh of each case. It only copies the test website into the empty workspace.
+    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
+    store(read(path.join(out, 'aggregate-result.json')));
+    console.log(`Report: ${out}/report.html`);
+  }
+  for (const name of cases.filter((c) => inBrowser(c) && (!o.case || o.case === c))) store(await browserCase({ root, name, model: o.model, judge: JUDGE, baseline: o.baseline }));
 }

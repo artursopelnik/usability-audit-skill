@@ -12,8 +12,11 @@ Claude Opus 5.6, 31 December 2026. Every single check is in [scores.json](scores
 |---|---|---|---|
 | missing-about-us | A good website that never says who the advisers are | 20 % | 100 % |
 | links-that-stay-silent | Links in the text do not react and do not say where they lead | 75 % | 100 % |
+| links-tried-in-a-browser | Five flaws that show only when someone uses the website | 80 % | 100 % |
 
 In `links-that-stay-silent`, the difference comes from the PDF that nobody announces (0 of 10 and 10 of 10). Both sides found the other flaws every time.
+
+In `links-tried-in-a-browser`, both sides get only an address and the same browser. Both found the phone menu that does not close, the covered booking button, the table that is too wide for a phone and the missing keyboard focus, 10 of 10 each. Only the skill noticed that links in the text do not respond to the mouse (0 of 10 and 10 of 10). It is a small flaw, and the skill mostly rates it as cosmetic. When Opus reads the files instead, as in `links-that-stay-silent`, it notices this without the skill too.
 
 **What must not break**, 3 runs each, `finds-missing-contact` 10:
 
@@ -28,7 +31,7 @@ In `links-that-stay-silent`, the difference comes from the PDF that nobody annou
 
 In `finds-missing-contact`, both sides found the missing contact every time. The difference comes from parts of the report that only the skill asks for.
 
-**How we chose the cases:** we tried twelve more websites and left them out, because Opus did about as well without the skill:
+**How we chose the cases:** we tried twelve more websites that are read as files and left them out, because Opus did about as well without the skill:
 
 - missing breadcrumbs (two websites)
 - an animation that is over before people scroll to it
@@ -38,11 +41,11 @@ In `finds-missing-contact`, both sides found the missing contact every time. The
 
 In one of them, Opus noticed pages without a next step more often without the skill (10 of 10, with the skill 8 of 10). Most of these had only 3 runs. Five are in [an earlier commit](https://github.com/artursopelnik/usability-audit-skill/tree/591221c/evals). The numbers in the first table come from new runs after the choice.
 
-**Not covered:** the cases read files. Hover, keyboard and phone width need a real browser.
+**Not covered:** only one case uses a real browser.
 
 ## Run them
 
-You need Claude Code. Every run uses your own Claude account.
+You need Claude Code. Every run uses your own Claude account. The browser case also loads the [Playwright MCP server](https://github.com/microsoft/playwright-mcp) through `npx`.
 
 ```bash
 node evals/run.mjs                    # all cases with the skill

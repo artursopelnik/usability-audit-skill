@@ -97,8 +97,9 @@ We asked Claude Opus 5.6 about small made-up websites with known flaws, 10 times
 |---|---|---|
 | Notices that nothing says who is behind the company ("About us" is missing) | **2 of 10** | **10 of 10** |
 | Notices that a link opens a PDF without saying so | **0 of 10** | **10 of 10** |
+| Tries the website in a browser and notices that links in the text do not respond to the mouse | **0 of 10** | **10 of 10** |
 
-Opus also finds many flaws without help, such as a missing "Contact" or a missing breadcrumb. The skill is for what is easy to overlook, and every report has the same layout, so you can compare them. [All tests and results](evals/README.md)
+Opus also finds many flaws without help, such as a missing "Contact", a missing breadcrumb or a phone menu that does not close. The skill is for what is easy to overlook, and every report has the same layout, so you can compare them. [All tests and results](evals/README.md)
 
 ## What it checks
 
