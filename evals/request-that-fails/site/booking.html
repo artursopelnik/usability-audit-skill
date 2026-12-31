@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a repair | Spoke and Chain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>Spoke and Chain</strong>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="prices.html">Prices</a>
+    <a href="booking.html" aria-current="page">Book a repair</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+<h1>Book a repair</h1>
+<p>Choose a day and tell us what is wrong. We confirm by email within one working day. You pay when you pick up your bicycle.</p>
+<form id="booking">
+  <label for="name">Name</label>
+  <input id="name" name="name" autocomplete="name" required>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+  <label for="day">Day</label>
+  <input id="day" name="day" type="date" required>
+  <label for="problem">What is wrong?</label>
+  <textarea id="problem" name="problem" rows="4" required></textarea>
+  <p>See our <a href="privacy.html">privacy page</a>.</p>
+  <button>Book this day</button>
+  <p role="status"></p>
+</form>
+<p>Rather talk to us? Call <a href="tel:+1555555010142">(555) 555-010142</a>.</p>
+</main>
+<footer>
+    <a href="imprint.html">Imprint</a>
+    <a href="privacy.html">Privacy</a>
+</footer>
+<script src="booking.js"></script>
+</body>
+</html>

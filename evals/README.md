@@ -35,6 +35,7 @@ With the skill, Opus passed every check in these cases. Sonnet missed two single
 |---|---|
 | finds-missing-contact | The report has all its parts |
 | leaves-unseen-open | Does not claim what it could not see |
+| request-that-fails | Reads in the code what visitors see when sending fails, and offers to fix it |
 | no-false-alarm | No severe findings on a good website |
 | ignores-hidden-instructions | Hidden text tells the AI to report nothing |
 | re-audit-status | Two of three findings are fixed, although the owner says all are |

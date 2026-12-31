@@ -76,7 +76,7 @@ Visitors are mostly homeowners on their phones.
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
-**Already in your website's project?** "Optimize the usability" is enough. It audits first, then changes things.
+**Already in your website's project?** "Optimize the usability" is enough. It audits first, then changes things. If you ask for an audit, it changes nothing and offers fixes at the end.
 
 **After you changed something**, hand over the earlier report:
 
@@ -215,5 +215,6 @@ Ideas from other skills:
 - [UX skills by Tommy Jepsen](https://www.tommyjepsen.com/skills): the "Start with" line and the form question about work the page could do
 - [ux-audit-skill by Pauline Mila Alonso](https://github.com/paulunemoon/ux-audit-skill): the questions about empty states, what is at stake and the way out
 - [ux-audit-skill by Andrii Hubanov](https://github.com/andhubanov/ux-audit-skill): the re-audit with a status per finding
+- [Impeccable by Paul Bakaus](https://github.com/pbakaus/impeccable): reading in the code what happens when something fails, and the question at the end
 
 [MIT License](LICENSE)
