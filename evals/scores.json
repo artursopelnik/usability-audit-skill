@@ -265,6 +265,32 @@
           "about-us-missing": "0/10"
         }
       }
+    },
+    "request-that-fails": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "3440a59f1d8f",
+      "with": {
+        "runs": 3,
+        "score": 1,
+        "checks": {
+          "closing-question": "3/3",
+          "good-form-left-alone": "3/3",
+          "read-not-seen": "3/3",
+          "silent-failure": "3/3",
+          "skill-fired": "3/3"
+        }
+      },
+      "without": {
+        "runs": 3,
+        "score": 0.75,
+        "checks": {
+          "closing-question": "0/3",
+          "good-form-left-alone": "3/3",
+          "read-not-seen": "3/3",
+          "silent-failure": "3/3"
+        }
+      }
     }
   },
   "claude-sonnet-5-6": {

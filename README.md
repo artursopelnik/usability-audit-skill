@@ -215,6 +215,6 @@ Ideas from other skills:
 - [UX skills by Tommy Jepsen](https://www.tommyjepsen.com/skills): the "Start with" line and the form question about work the page could do
 - [ux-audit-skill by Pauline Mila Alonso](https://github.com/paulunemoon/ux-audit-skill): the questions about empty states, what is at stake and the way out
 - [ux-audit-skill by Andrii Hubanov](https://github.com/andhubanov/ux-audit-skill): the re-audit with a status per finding
-- [Impeccable by Paul Bakaus](https://github.com/pbakaus/impeccable): reading in the code what happens when something fails, and the question at the end
+- [Impeccable by Paul Bakaus](https://github.com/pbakaus/impeccable): the question at the end
 
 [MIT License](LICENSE)

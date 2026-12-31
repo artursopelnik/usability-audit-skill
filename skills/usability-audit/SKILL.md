@@ -81,9 +81,6 @@ No screenshot shows how a control responds, and neither does reading the text. S
 
 Then compare like with like: if the links in the menu respond and those in the text do not, that is a finding. Severity 1 if the link is clearly recognisable anyway, for example underlined. Severity 2 or more if people cannot tell it is a link, or do not know after the click whether anything happened. Phones have no mouse, so only rest and click count there. State in the report how many elements you tried per page. If you could not try them, the point is open.
 
-### When something fails
-You send nothing, so you cannot see what happens when sending fails. If you have the code, read it there. For every button that sends, books, saves or copies something with a script, follow a lost connection and an error from the server: does the page say what went wrong, do the entries stay, and can people try again? If no code for sending is there, that is open, not a finding.
-
 ### The most common stumbling blocks
 After the tasks and the controls, look once for these. Check or measure every point, otherwise it is open. What turns up here becomes a normal finding, not a second list:
 - **Menu**: are destinations buried several levels deep, or do menu and search change place or name from page to page?
@@ -115,7 +112,7 @@ Findings get letters: A, B, C. Numbers would be mistaken for the severity. Each 
 - **Place**: page, screen, element
 - **Observation**: what is there or missing, in one sentence
 - **Consequence**: which task it slows down, and for whom
-- **Evidence**: seen, measured or read in the code. Code shows what exists, not how it looks or responds, so leave that part open, except for what the code does when something fails (step 4). For a missing word, also where the expected word comes from (step 3)
+- **Evidence**: seen, measured or read in the code. Code shows what exists, not how it looks or responds, so leave that part open. For a missing word, also where the expected word comes from (step 3)
 - **Cause**, if you can tell: why the person gets stuck here, such as a missing word or missing feedback. "User error" is never the cause. If several findings share one, merge them
 - **Suggestion**: the smallest change that removes the cause, and how to check that it worked. Give the direction, not the design. For labels, give the exact words. It is a proposal, not tested
 - **Effort**, estimated: small (a text or a setting), medium (one page or component), large (several pages or a new flow). If you have the code, look before you estimate: where the place is, how many files it touches, and whether something similar already exists. One level higher if it touches login, payment or stored data. If you have not seen the code, it is a guess, so say so
