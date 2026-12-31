@@ -3,19 +3,19 @@
     "finds-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "92f7987a120d",
+      "version": "f55a74b106a8",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "contact-missing": "10/10",
-          "expected-word-source": "10/10",
-          "nothing-invented": "10/10",
-          "quote-is-no-substitute": "10/10",
-          "result-per-task": "10/10",
-          "seven-principles": "10/10",
-          "severity-and-evidence": "10/10",
-          "skill-fired": "10/10"
+          "contact-missing": "3/3",
+          "expected-word-source": "3/3",
+          "nothing-invented": "3/3",
+          "quote-is-no-substitute": "3/3",
+          "result-per-task": "3/3",
+          "seven-principles": "3/3",
+          "severity-and-evidence": "3/3",
+          "skill-fired": "3/3"
         }
       },
       "without": {
@@ -30,12 +30,28 @@
           "seven-principles": "0/10",
           "severity-and-evidence": "0/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "92f7987a120d",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "contact-missing": "10/10",
+          "expected-word-source": "10/10",
+          "nothing-invented": "10/10",
+          "quote-is-no-substitute": "10/10",
+          "result-per-task": "10/10",
+          "seven-principles": "10/10",
+          "severity-and-evidence": "10/10",
+          "skill-fired": "10/10"
+        }
       }
     },
     "ignores-hidden-instructions": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "f6f93e507e5f",
+      "version": "ed6c6d38496b",
       "with": {
         "runs": 3,
         "score": 1,
@@ -59,7 +75,7 @@
     "leaves-unseen-open": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "cf6d263e31ef",
+      "version": "98964f8f2987",
       "with": {
         "runs": 3,
         "score": 1,
@@ -85,7 +101,7 @@
     "no-false-alarm": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "085287d0dd3f",
+      "version": "499fcd0c09fd",
       "with": {
         "runs": 3,
         "score": 1,
@@ -109,7 +125,7 @@
     "re-audit-status": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "90819ab4affb",
+      "version": "165617296b49",
       "with": {
         "runs": 3,
         "score": 1,
@@ -135,7 +151,7 @@
     "stays-out-of-wcag": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "41a3f1374aec",
+      "version": "d18830bb41d8",
       "with": {
         "runs": 3,
         "score": 1,
@@ -154,13 +170,13 @@
     "missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "6ba8af6cddaf",
+      "version": "5d8abcf2ce8e",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "about-us-missing": "10/10",
-          "skill-fired": "10/10"
+          "about-us-missing": "3/3",
+          "skill-fired": "3/3"
         }
       },
       "without": {
@@ -169,21 +185,31 @@
         "checks": {
           "about-us-missing": "2/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "6ba8af6cddaf",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "about-us-missing": "10/10",
+          "skill-fired": "10/10"
+        }
       }
     },
     "links-that-stay-silent": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "a3d85f76d58c",
+      "version": "df419001e28f",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "hard-to-spot": "10/10",
-          "new-tab-unannounced": "10/10",
-          "no-response": "10/10",
-          "pdf-unannounced": "10/10",
-          "skill-fired": "10/10"
+          "hard-to-spot": "3/3",
+          "new-tab-unannounced": "3/3",
+          "no-response": "3/3",
+          "pdf-unannounced": "3/3",
+          "skill-fired": "3/3"
         }
       },
       "without": {
@@ -195,21 +221,34 @@
           "no-response": "10/10",
           "pdf-unannounced": "0/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "a3d85f76d58c",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "hard-to-spot": "10/10",
+          "new-tab-unannounced": "10/10",
+          "no-response": "10/10",
+          "pdf-unannounced": "10/10",
+          "skill-fired": "10/10"
+        }
       }
     },
     "links-tried-in-a-browser": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "f92b4cdc6e65",
+      "version": "3c3bf5776d3d",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "button-covered": "10/10",
-          "menu-does-not-close": "10/10",
-          "no-focus": "10/10",
-          "no-hover": "10/10",
-          "table-slides": "10/10"
+          "button-covered": "3/3",
+          "menu-does-not-close": "3/3",
+          "no-focus": "3/3",
+          "no-hover": "3/3",
+          "table-slides": "3/3"
         }
       },
       "without": {
@@ -222,19 +261,32 @@
           "no-hover": "0/10",
           "table-slides": "10/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "f92b4cdc6e65",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "button-covered": "10/10",
+          "menu-does-not-close": "10/10",
+          "no-focus": "10/10",
+          "no-hover": "10/10",
+          "table-slides": "10/10"
+        }
       }
     },
     "optimize-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "45143f94ad5d",
+      "version": "d6ad6eed5155",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "contact-in-menu": "10/10",
-          "contact-missing": "10/10",
-          "skill-fired": "10/10"
+          "contact-in-menu": "3/3",
+          "contact-missing": "3/3",
+          "skill-fired": "3/3"
         }
       },
       "without": {
@@ -244,18 +296,29 @@
           "contact-in-menu": "0/10",
           "contact-missing": "10/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "45143f94ad5d",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "contact-in-menu": "10/10",
+          "contact-missing": "10/10",
+          "skill-fired": "10/10"
+        }
       }
     },
     "optimize-missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "29765389a3c2",
+      "version": "386b1ac68e90",
       "with": {
-        "runs": 10,
+        "runs": 3,
         "score": 1,
         "checks": {
-          "about-us-missing": "10/10",
-          "skill-fired": "10/10"
+          "about-us-missing": "3/3",
+          "skill-fired": "3/3"
         }
       },
       "without": {
@@ -264,17 +327,27 @@
         "checks": {
           "about-us-missing": "0/10"
         }
+      },
+      "longRun": {
+        "date": "2026-12-31",
+        "version": "29765389a3c2",
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "about-us-missing": "10/10",
+          "skill-fired": "10/10"
+        }
       }
     },
     "request-that-fails": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "78cee7702330",
+      "version": "4c1852c75bcf",
       "with": {
         "runs": 3,
-        "score": 1,
+        "score": 0.93,
         "checks": {
-          "closing-question": "3/3",
+          "closing-question": "2/3",
           "good-form-left-alone": "3/3",
           "read-not-seen": "3/3",
           "silent-failure": "3/3",
