@@ -193,7 +193,7 @@ No. A component needs a user story: who uses it, on which page, and to get what 
 <details>
 <summary><b>We build with a design system. What does it add?</b></summary>
 
-A check whether screens use your components correctly tells you if they follow the system. This skill tells you if people reach their goal with the finished screens. A screen can follow every rule and still confuse people, so you need both. It does not rate the design system itself, such as its documentation or how well AI agents can work with it.
+A design system check tells you if screens use your components correctly. This skill tells you if people reach their goal with them. A screen can follow every rule and still confuse people, so you need both. It does not rate the design system itself, such as its documentation or how AI-ready it is.
 
 </details>
 
