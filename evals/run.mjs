@@ -46,6 +46,9 @@ if (o.check) {
     if (c.version !== version(files, name)) return [`${name}: the skill or the case changed since the last run`];
     return c.with.score < PASS ? [`${name}: ${c.with.score}, needs ${PASS}`] : [];
   });
+  // Strict readers such as "npx skills add" reject the whole skill if an unquoted value contains ": ".
+  const head = git('show', 'HEAD:skills/usability-audit/SKILL.md').split('---')[1];
+  if (/^\w+: [^'"\n].*: /m.test(head)) problems.push('SKILL.md: a value with ": " needs quotes, or the skill cannot be installed');
   if (problems.length === 0) process.exit(0);
   console.error(`Evals are not up to date or not passed:\n  ${problems.join('\n  ')}\nRun "node evals/run.mjs"`);
   process.exit(1);

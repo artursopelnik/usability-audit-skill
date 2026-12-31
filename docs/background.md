@@ -71,9 +71,10 @@ A list tells the agent what to think about, not how to work. Without a rule for 
 
 ## Questions
 
-### How do I update it?
+### How do I update or remove it?
 
-Run `npx skills update` or `/plugin marketplace update usability-audit-skill`.
+- **Installed with npx:** `npx skills update usability-audit` or `npx skills remove usability-audit`
+- **Installed as a plugin:** `/plugin marketplace update usability-audit-skill` or `/plugin uninstall usability-audit`
 
 ### Why not more frameworks?
 

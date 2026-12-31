@@ -47,7 +47,7 @@ Example output: two findings from an audit of an older version of our own websit
 
 ## Install
 
-It works in Claude Code, Cursor, Codex and other agents that support skills. Your agent needs a way to open web pages, such as a browser tool.
+It works in Claude Code, Cursor, Codex and other agents that support skills. Your agent needs a browser tool, such as [Playwright MCP](https://github.com/microsoft/playwright-mcp). Not sure? Ask it to open a page and take a screenshot.
 
 Run this in your terminal:
 
@@ -63,7 +63,7 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 
 **Safe:** an audit changes nothing on your website and submits nothing. Your agent edits files only if you ask for changes. The skill contains no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
 
-**Effort, one example:** one page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is up to about 11,000 of them, the rest is mostly pages and screenshots. Larger websites take more.
+**Cost:** the skill is free, an audit uses tokens from your AI plan. One page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is up to about 11,000 of them, the rest is mostly pages and screenshots. Larger websites take more.
 
 ## Usage
 
@@ -88,7 +88,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Kontakt" (contact). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) without the skill and in all 10 with it. The skill starts with people:
+Our own menu once had no "Kontakt" (contact). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) on small made-up websites, and in all 10 with the skill. The skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
@@ -187,11 +187,11 @@ No, they have audits of their own.
 
 </details>
 
-More answers, such as how to update or use your own branding, are in the [background](docs/background.md#questions), along with all sources and a comparison with other skills.
+More answers, such as how to update or remove it or use your own branding, are in the [background](docs/background.md#questions), along with all sources and a comparison with other skills.
 
 ## Tell us what it missed
 
-Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) and say which problem it overlooked or got wrong.
+Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) (needs a GitHub account) and say which problem it overlooked or got wrong.
 
 Found a vulnerability? Report it via [GitHub private vulnerability reporting](https://github.com/artursopelnik/usability-audit-skill/security/advisories/new) or [me@artursopelnik.de](mailto:me@artursopelnik.de), not in a public issue.
 
