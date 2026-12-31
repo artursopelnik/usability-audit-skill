@@ -83,7 +83,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Kontakt" (contact), and our automated check said nothing. It only looked at what was there. So this skill starts with people:
+Our own menu once had no "Über uns" (about us). It is easy to miss, because nothing on the page looks wrong: [without the skill](#does-it-make-a-difference), Claude Opus 5.6 noticed such a gap in only 2 of 10 tests. So this skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
@@ -91,15 +91,15 @@ Our own menu once had no "Kontakt" (contact), and our automated check said nothi
 
 ## Does it make a difference?
 
-We asked Claude Opus 5.6 about small made-up websites with known flaws, 10 times with and 10 times without the skill:
+We gave Claude Opus 5.6 small test websites with known flaws, 10 times each:
 
-| What we looked for | Without the skill | With the skill |
+| Does it notice the flaw? | Without the skill | With the skill |
 |---|---|---|
-| Notices that nothing says who is behind the company ("About us" is missing) | **2 of 10** | **10 of 10** |
-| Notices that a link opens a PDF without saying so | **0 of 10** | **10 of 10** |
-| Tries the website in a browser and notices that links in the text do not respond to the mouse | **0 of 10** | **10 of 10** |
+| "About us" is missing, nobody learns who runs the company | **2 of 10** | **10 of 10** |
+| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** |
+| Links in the text do not react to the mouse, tried in a browser | **0 of 10** | **10 of 10** |
 
-Opus also finds many flaws without help, such as a missing "Contact", a missing breadcrumb or a phone menu that does not close. The skill is for what is easy to overlook, and every report has the same layout, so you can compare them. [All tests and results](evals/README.md)
+[All tests and results](evals/README.md), including the flaws that Opus finds on its own.
 
 ## What it checks
 
