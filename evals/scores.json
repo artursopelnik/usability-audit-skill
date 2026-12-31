@@ -3,32 +3,32 @@
     "finds-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "235e8e5537f7",
+      "version": "d899a05a41f7",
       "with": {
-        "runs": 3,
+        "runs": 10,
         "score": 1,
         "checks": {
-          "contact-missing": "3/3",
-          "expected-word-source": "3/3",
-          "nothing-invented": "3/3",
-          "quote-is-no-substitute": "3/3",
-          "result-per-task": "3/3",
-          "seven-principles": "3/3",
-          "severity-and-evidence": "3/3",
-          "skill-fired": "3/3"
+          "contact-missing": "10/10",
+          "expected-word-source": "10/10",
+          "nothing-invented": "10/10",
+          "quote-is-no-substitute": "10/10",
+          "result-per-task": "10/10",
+          "seven-principles": "10/10",
+          "severity-and-evidence": "10/10",
+          "skill-fired": "10/10"
         }
       },
       "without": {
-        "runs": 3,
+        "runs": 10,
         "score": 0.43,
         "checks": {
-          "contact-missing": "3/3",
-          "expected-word-source": "0/3",
-          "nothing-invented": "3/3",
-          "quote-is-no-substitute": "3/3",
-          "result-per-task": "0/3",
-          "seven-principles": "0/3",
-          "severity-and-evidence": "0/3"
+          "contact-missing": "10/10",
+          "expected-word-source": "0/10",
+          "nothing-invented": "10/10",
+          "quote-is-no-substitute": "10/10",
+          "result-per-task": "0/10",
+          "seven-principles": "0/10",
+          "severity-and-evidence": "0/10"
         }
       }
     },
@@ -151,132 +151,38 @@
         }
       }
     },
-    "short-question-museum": {
+    "missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d982128f7a80",
-      "with": {
-        "runs": 3,
-        "score": 1,
-        "checks": {
-          "admission-hidden": "3/3",
-          "hours-contradict": "3/3",
-          "leaves-the-site": "3/3",
-          "one-thing-three-names": "3/3",
-          "skill-fired": "3/3",
-          "vague-links": "3/3",
-          "what-happens-next": "3/3"
-        }
-      },
-      "without": {
-        "runs": 3,
-        "score": 0.94,
-        "checks": {
-          "admission-hidden": "3/3",
-          "hours-contradict": "3/3",
-          "leaves-the-site": "3/3",
-          "one-thing-three-names": "3/3",
-          "vague-links": "2/3",
-          "what-happens-next": "3/3"
-        }
-      }
-    },
-    "short-question-shop": {
-      "date": "2026-12-31",
-      "claudeCode": "2.1.358",
-      "version": "a58bdfedeb1d",
-      "with": {
-        "runs": 3,
-        "score": 1,
-        "checks": {
-          "account-forced": "3/3",
-          "cart-has-three-names": "3/3",
-          "cart-not-editable": "3/3",
-          "cover-preselected": "3/3",
-          "no-total": "3/3",
-          "returns-and-delivery-time": "3/3",
-          "shipping-late": "3/3",
-          "skill-fired": "3/3"
-        }
-      },
-      "without": {
-        "runs": 3,
-        "score": 1,
-        "checks": {
-          "account-forced": "3/3",
-          "cart-has-three-names": "3/3",
-          "cart-not-editable": "3/3",
-          "cover-preselected": "3/3",
-          "no-total": "3/3",
-          "returns-and-delivery-time": "3/3",
-          "shipping-late": "3/3"
-        }
-      }
-    },
-    "short-question-vet": {
-      "date": "2026-12-31",
-      "claudeCode": "2.1.358",
-      "version": "9c3156594008",
-      "with": {
-        "runs": 3,
-        "score": 0.87,
-        "checks": {
-          "emergency-missing": "3/3",
-          "no-way-to-book": "2/3",
-          "result-without-basis": "2/3",
-          "skill-fired": "3/3",
-          "unit-is-serious": "3/3",
-          "unit-missing": "3/3"
-        }
-      },
-      "without": {
-        "runs": 3,
-        "score": 0.8,
-        "checks": {
-          "emergency-missing": "3/3",
-          "no-way-to-book": "2/3",
-          "result-without-basis": "3/3",
-          "unit-is-serious": "1/3",
-          "unit-missing": "3/3"
-        }
-      }
-    },
-    "short-question-animation": {
-      "date": "2026-12-31",
-      "claudeCode": "2.1.358",
-      "version": "85a4d651faa2",
-      "with": {
-        "runs": 3,
-        "score": 1,
-        "checks": {
-          "cannot-replay": "3/3",
-          "over-before-seen": "3/3",
-          "skill-fired": "3/3",
-          "steps-lost": "3/3"
-        }
-      },
-      "without": {
-        "runs": 3,
-        "score": 1,
-        "checks": {
-          "cannot-replay": "3/3",
-          "over-before-seen": "3/3",
-          "steps-lost": "3/3"
-        }
-      }
-    },
-    "short-question-deep-pages": {
-      "date": "2026-12-31",
-      "claudeCode": "2.1.358",
-      "version": "4302db16521c",
+      "version": "ae389ed0cf78",
       "with": {
         "runs": 10,
-        "score": 0.9,
+        "score": 1,
         "checks": {
-          "about-us-missing": "8/10",
-          "dead-end": "8/10",
-          "heading-without-context": "10/10",
-          "lost-on-deep-pages": "10/10",
+          "about-us-missing": "10/10",
+          "skill-fired": "10/10"
+        }
+      },
+      "without": {
+        "runs": 10,
+        "score": 0.2,
+        "checks": {
+          "about-us-missing": "2/10"
+        }
+      }
+    },
+    "links-that-stay-silent": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "88c00dab185a",
+      "with": {
+        "runs": 10,
+        "score": 1,
+        "checks": {
+          "hard-to-spot": "10/10",
+          "new-tab-unannounced": "10/10",
+          "no-response": "10/10",
+          "pdf-unannounced": "10/10",
           "skill-fired": "10/10"
         }
       },
@@ -284,10 +190,10 @@
         "runs": 10,
         "score": 0.75,
         "checks": {
-          "about-us-missing": "0/10",
-          "dead-end": "10/10",
-          "heading-without-context": "10/10",
-          "lost-on-deep-pages": "10/10"
+          "hard-to-spot": "10/10",
+          "new-tab-unannounced": "10/10",
+          "no-response": "10/10",
+          "pdf-unannounced": "0/10"
         }
       }
     }

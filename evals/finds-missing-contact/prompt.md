@@ -1,6 +1,7 @@
 ---
 description: A contact option is missing. The quote form needs roof measurements and does not replace it.
 max_turns: 40
+runs: 10
 timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill]
 ---

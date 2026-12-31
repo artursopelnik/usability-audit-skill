@@ -91,15 +91,15 @@ Our own menu once had no "Kontakt" (contact), and our automated check said nothi
 
 ## Does it make a difference?
 
-We test the skill on small made-up websites with known flaws, each with and without the skill. In one of them, nothing says who is behind the company. The question was only: "Is our website intuitive?"
+We asked Claude Opus 5.6 about small made-up websites with known flaws, 10 times with and 10 times without the skill:
 
-| Claude Opus 5.6, 10 runs each | Without the skill | With the skill |
+| What we looked for | Without the skill | With the skill |
 |---|---|---|
-| Notices that "About us" is missing | **0 of 10** | **8 of 10** |
-| Notices that deep pages do not show where you are | 10 of 10 | 10 of 10 |
-| Notices that service pages end without a next step | 10 of 10 | 8 of 10 |
+| Notices that nothing says who is behind the company ("About us" is missing) | **2 of 10** | **10 of 10** |
+| Notices that a link opens a PDF without saying so | **0 of 10** | **10 of 10** |
+| Gives a result for every task, judges all seven principles and rates severity from 1 to 4 | **0 of 10** | **10 of 10** |
 
-Opus finds many flaws without help, in some tests all of them. Without the skill it also noticed a missing "Contact". The skill adds a result for every task, the seven principles and a severity you can compare. The tests read files only, so hover, keyboard and phone width are not covered yet. [All tests and results](evals/README.md)
+The last row is what the skill asks for, so you can compare one report with the next. Opus also finds many flaws without help, such as a missing "Contact" or a missing breadcrumb. [All tests and results](evals/README.md)
 
 ## What it checks
 
