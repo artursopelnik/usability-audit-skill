@@ -2,6 +2,18 @@
 
 Small made-up websites with known flaws. They show whether the skill still works after a change or with a new model. An AI judges the answers against fixed rules, so a single result can be wrong.
 
+## Does it make a difference?
+
+We gave Claude Opus 5.6 small test websites with known flaws, 10 times each:
+
+| Does it notice the flaw? | Without the skill | With the skill |
+|---|---|---|
+| "About us" is missing, nobody learns who runs the company | **2 of 10** | **10 of 10** |
+| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** |
+| Links in the text do not react to the mouse, tried in a browser | **0 of 10** | **10 of 10** |
+
+Opus finds many other flaws on its own, see below.
+
 ## Results
 
 Claude Opus 5.6, 31 December 2026. Every single check is in [scores.json](scores.json).
