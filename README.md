@@ -1,4 +1,4 @@
-![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/demo.gif)
+![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/three-steps.gif)
 
 <h1 align="center">Usability Audit Skill</h1>
 
