@@ -66,3 +66,11 @@ node evals/run.mjs --model <id>       # another model
 ```
 
 Nothing runs on its own. Before a release, `node evals/run.mjs --check` tells without AI which cases are out of date because the skill or the case changed.
+
+Also before a release, check that other agents can load the skill. This runs no AI and needs no key, only [uv](https://docs.astral.sh/uv/):
+
+```bash
+uvx --python 3.13 skillevaluator harness-check skills/usability-audit
+```
+
+Read the output, because the command also ends without an error when an agent drops the skill. It only shows whether the skill loads, not how well a model follows it ([issue 2](https://github.com/artursopelnik/usability-audit-skill/issues/2)).
