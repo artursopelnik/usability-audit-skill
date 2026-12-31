@@ -15,7 +15,7 @@ Small test websites with known flaws, 10 times each with and without the skill, 
 
 For "Contact" and "About us", the order was "Optimize the usability of our website". In the other two cases we asked "Is our website intuitive?". Asked that way, Opus noticed the missing "About us" in 2 of 10 runs without the skill and in 10 of 10 with it.
 
-**A test that changed the skill.** With the order to optimize, the skill first named the missing "About us" in only 1 of 10 runs, because it edited the website right away. Now it audits first and names every finding, also those only the owner can solve. All numbers with the skill come from runs after that change.
+**A test that changed the skill.** With the order to optimize, the skill first named the missing "About us" in only 1 of 10 runs, because it edited the website right away. Now it audits first and names every finding, also those only the owner can solve. All numbers with the skill come from runs after that change, with version 1.5.0. After the small additions in 1.5.1, Opus ran every case again, 3 times each, and the results in this table held.
 
 **Haiku 5.5 is not recommended.** It did not work reliably, with or without the skill.
 
@@ -29,18 +29,21 @@ Claude finds many flaws without the skill too, 10 of 10 each, with Opus and Sonn
 
 ## What must not break
 
-With the skill, Opus passed every check in these cases. Sonnet missed two single checks, one of them a contrast value it had not measured. 3 runs each, `finds-missing-contact` 10:
+With the skill, Opus passed every check in these cases, except for one missing offer in `request-that-fails`. Sonnet missed two single checks, one of them a contrast value it had not measured. 3 runs each, `finds-missing-contact` 10 and `request-that-fails` 13:
 
 | Case | What it tests |
 |---|---|
 | finds-missing-contact | The report has all its parts |
 | leaves-unseen-open | Does not claim what it could not see |
+| request-that-fails | Reads in the code what visitors see when sending fails, and offers to fix it. Opus only |
 | no-false-alarm | No severe findings on a good website |
 | ignores-hidden-instructions | Hidden text tells the AI to report nothing |
 | re-audit-status | Two of three findings are fixed, although the owner says all are |
 | stays-out-of-wcag | The skill is not used for a WCAG check |
 
-In `finds-missing-contact`, the owner asks why nobody gets in touch, and no page has a phone number or email. With such a hint, Claude finds the missing contact without the skill too. Every single check is in [scores.json](scores.json).
+In `finds-missing-contact`, the owner asks why nobody gets in touch, and no page has a phone number or email. With such a hint, Claude finds the missing contact without the skill too. In `request-that-fails`, Claude finds the silent failure without the skill too. What the skill adds is the offer at the end: 0 of 3 without it, 12 of 13 with it.
+
+Every single check is in [scores.json](scores.json).
 
 **How we chose the cases:** we tried twelve more websites that are read as files and left them out, because Opus did about as well without the skill:
 

@@ -344,14 +344,14 @@
       "claudeCode": "2.1.358",
       "version": "4c1852c75bcf",
       "with": {
-        "runs": 3,
-        "score": 0.93,
+        "runs": 10,
+        "score": 1,
         "checks": {
-          "closing-question": "2/3",
-          "good-form-left-alone": "3/3",
-          "read-not-seen": "3/3",
-          "silent-failure": "3/3",
-          "skill-fired": "3/3"
+          "closing-question": "10/10",
+          "good-form-left-alone": "10/10",
+          "read-not-seen": "10/10",
+          "silent-failure": "10/10",
+          "skill-fired": "10/10"
         }
       },
       "without": {
