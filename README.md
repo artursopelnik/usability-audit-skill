@@ -19,9 +19,10 @@
 
 <p align="center">
   <a href="#what-it-checks"><img src="https://img.shields.io/badge/core-ISO_9241--110-26378b" alt="Core: ISO 9241-110"></a>
-  <a href="#what-it-checks"><img src="https://img.shields.io/badge/add--ons-forms_·_data_·_shop-ff7a59" alt="Add-ons: forms, data, shop"></a>
   <a href="#install"><img src="https://img.shields.io/badge/works_in-Claude_Code_·_Cursor_·_Codex-D97757" alt="Works in Claude Code, Cursor, Codex and other agents that support skills"></a>
   <a href="https://skills.sh/artursopelnik/usability-audit-skill"><img src="https://img.shields.io/badge/skills.sh-usability--audit-black" alt="Listed on skills.sh"></a>
+  <a href="evals/README.md"><img src="https://img.shields.io/badge/tests-11_passing-brightgreen" alt="Tests: 11 passing with Claude Opus 5.6"></a>
+  <a href="https://github.com/artursopelnik/usability-audit-skill/releases/latest"><img src="https://img.shields.io/github/v/release/artursopelnik/usability-audit-skill" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
 </p>
 
