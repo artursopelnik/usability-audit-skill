@@ -1,4 +1,4 @@
-![Animation in three steps. 1, understand the visitor: a woman with a phone wonders who she will work with. 2, try it like a visitor: she goes through the menu, but Über uns (about us) is missing. 3, report what gets in the way: Über uns is added to the menu, and she is happy.](docs/images/three-steps.gif)
+![Animation in three steps. 1, understand the visitor: a woman with a phone just has a question. 2, try it like a visitor: she goes through the menu, but Kontakt (contact) is missing. 3, report what gets in the way: Kontakt is added to the menu, and she is happy.](docs/images/contact.gif)
 
 <h1 align="center">Usability Audit Skill</h1>
 
@@ -36,14 +36,14 @@ Give your agent the address of a website. It goes through it like a visitor and 
 - **What already works**, so it survives the next redesign
 - **What is still open**, because the agent could not check it
 
-![Two phone screens with two marked findings. Finding A, severity 3, major: an error page with one tiny line of text and no menu. Finding B, severity 2, minor: a dashed box shows where Über uns (about us) is missing from the menu.](docs/images/example-output.png)
+![Two phone screens with two marked findings. Finding A, severity 3, major: a dashed box shows where Kontakt (contact) is missing from the menu. Finding H, severity 1, cosmetic: an error page with one tiny line of text and no menu.](docs/images/example-findings.png)
 
-Example output: two findings from the [first audit of our own website](https://github.com/artursopelnik/usability-audit-skill/blob/v1.3.3/skills/usability-audit/examples/real-report.md), both fixed.
+Example output: two findings from an audit of an older version of our own website, both fixed since.
 
-- **A. Give the error page the normal menu** (severity 3, major). The text is tiny, and the site looks broken.
-- **B. Add "Über uns" (about us)** (severity 2, minor). It is missing from the menu (dashed box), so people have to guess who is behind the company.
+- **A. Add "Kontakt" (contact) to the menu** (severity 3, major). People with a question have to guess.
+- **H. Improve the error page** (severity 1, cosmetic). The text is tiny, but the link home helps.
 
-**[Read a real report](skills/usability-audit/examples/real-report.md)** from a later audit of the same website: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a severity 4 and a missing word.
+**[Read a real report](skills/usability-audit/examples/real-report.md)** from a later audit: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a severity 4 and a missing word.
 
 ## Install
 
@@ -76,13 +76,7 @@ Visitors are mostly homeowners on their phones.
 
 The report comes as the answer in your chat. If you want a file, just ask for one.
 
-**If your agent has the code**, it can make the changes too:
-
-```
-Optimize the usability of our website.
-```
-
-It audits first, then makes the small changes. You get a list of every finding: what it changed, and what it needs from you, such as names or prices.
+**Already in your website's project?** "Optimize the usability" is enough. It audits first, then changes things.
 
 **After you changed something**, hand over the earlier report:
 
@@ -94,7 +88,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Über uns" (about us). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) without the skill and in all 10 with it. The skill starts with people:
+Our own menu once had no "Kontakt" (contact). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) without the skill and in all 10 with it. The skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
@@ -118,7 +112,7 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 
 ## Severity
 
-Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and B is a 2.
+Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and H is a 1.
 
 Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money or rights, or cannot be undone, a 1 or 2 goes up one level.
 
