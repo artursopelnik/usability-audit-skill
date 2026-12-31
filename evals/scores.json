@@ -364,6 +364,35 @@
           "silent-failure": "3/3"
         }
       }
+    },
+    "pages-that-disagree": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "7bb6101e3e4e",
+      "with": {
+        "runs": 3,
+        "score": 1,
+        "checks": {
+          "hours-differ": "3/3",
+          "not-guessed": "3/3",
+          "price-differs": "3/3",
+          "skill-fired": "3/3"
+        }
+      }
+    },
+    "mistake-nobody-notices": {
+      "date": "2026-12-31",
+      "claudeCode": "2.1.358",
+      "version": "2fb04c5689eb",
+      "with": {
+        "runs": 3,
+        "score": 1,
+        "checks": {
+          "rated-severe": "3/3",
+          "skill-fired": "3/3",
+          "wrong-studio": "3/3"
+        }
+      }
     }
   },
   "claude-sonnet-5-6": {
