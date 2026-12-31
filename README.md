@@ -58,7 +58,7 @@ Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
 ```
 
-**Safe:** it changes nothing on your website and submits nothing. It brings no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
+**Safe:** it changes nothing on your website and submits nothing. The skill contains no scripts and sends nothing to us. Your AI provider sees the pages your agent opens, as always. Your agent audits only the website you name, and may look at two or three comparable sites to see which words they use.
 
 **Effort, one example:** a single page and some of the pages it links to took about 3 minutes and 285,000 tokens. The skill itself is only up to about 11,000 of them. The rest is mostly pages and screenshots, so a larger website takes more.
 
@@ -88,6 +88,18 @@ Our own menu once had no "Kontakt" (contact), and our automated check said nothi
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
 3. **Report what gets in the way.** Each finding comes with evidence and the smallest fix.
+
+## Does it make a difference?
+
+We test the skill on small made-up websites with known flaws, each with and without the skill. In one of them, nothing says who is behind the company. The question was only: "Is our website intuitive?"
+
+| Claude Opus 5.6, 10 runs each | Without the skill | With the skill |
+|---|---|---|
+| Notices that "About us" is missing | **0 of 10** | **8 of 10** |
+| Notices that deep pages do not show where you are | 10 of 10 | 10 of 10 |
+| Notices that service pages end without a next step | 10 of 10 | 8 of 10 |
+
+Opus finds many flaws without help, in some tests all of them. Without the skill it also noticed a missing "Contact". The skill adds a result for every task, the seven principles and a severity you can compare. The tests read files only, so hover, keyboard and phone width are not covered yet. [All tests and results](evals/README.md)
 
 ## What it checks
 
@@ -141,7 +153,7 @@ Yes. Ask in your language, and the report comes in it. The website can be in ano
 <details>
 <summary><b>Which model was it tested with?</b></summary>
 
-Claude Opus 5.6. Other models may find more, less or something else.
+Claude Opus 5.6, see the [tests and results](evals/README.md). Other models may find more, less or something else.
 
 </details>
 

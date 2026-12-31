@@ -1,0 +1,11 @@
+body { margin: 0; font: 18px/1.6 system-ui, sans-serif; color: #222; background: #fff; }
+header, main, footer { max-width: 60rem; margin: 0 auto; padding: 1rem; }
+nav a, footer a { display: inline-block; padding: 0.7rem 0.8rem; }
+a { color: #0b4f8a; text-decoration: underline; }
+a:hover { color: #fff; background: #0b4f8a; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #c2410c; outline-offset: 2px; }
+a[aria-current="page"] { font-weight: 700; text-decoration: none; }
+.button, button { display: inline-block; padding: 0.8rem 1.2rem; font: inherit; color: #fff; background: #0b4f8a; border: 0; }
+.button:hover, button:hover { background: #07345c; }
+label { display: block; margin-top: 1rem; font-weight: 600; }
+input, textarea { display: block; width: 100%; max-width: 30rem; padding: 0.7rem; font: inherit; box-sizing: border-box; }

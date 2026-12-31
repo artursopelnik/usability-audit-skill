@@ -1,0 +1,3 @@
+#!/bin/sh
+# Turn on once: git config core.hooksPath .githooks
+exec node evals/run.mjs --check
