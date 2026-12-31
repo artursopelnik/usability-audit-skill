@@ -4,44 +4,43 @@ Small made-up websites with known flaws. They show whether the skill still works
 
 ## Does it make a difference?
 
-We gave Claude Opus 5.6 small test websites with known flaws, 10 times each:
+Small test websites with known flaws, 10 times each with and without the skill, 31 December 2026:
 
-| Does it notice the flaw? | Without the skill | With the skill |
-|---|---|---|
-| "About us" is missing, nobody learns who runs the company | **2 of 10** | **10 of 10** |
-| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** |
-| Links in the text do not react to the mouse, tried in a browser | **0 of 10** | **10 of 10** |
+| Does it notice the flaw? | Opus 5.6 without | Opus 5.6 with | Sonnet 5.6 without | Sonnet 5.6 with |
+|---|---|---|---|---|
+| "Contact" is missing from the menu | **0 of 10** | **10 of 10** | **0 of 10** | **10 of 10** |
+| "About us" is missing, nobody learns who runs the company | **2 of 10** | **10 of 10** | **0 of 10** | **10 of 10** |
+| A link looks like a normal page, but opens a PDF file | **0 of 10** | **10 of 10** | **0 of 10** | **8 of 10** |
+| Links in the text do not react to the mouse, tried in a browser | **0 of 10** | **10 of 10** | **0 of 10** | **9 of 10** |
 
-Opus finds many other flaws on its own, see below.
+For "Contact", the order was "Optimize the usability of our website". In the other cases we asked "Is our website intuitive?".
 
-## Results
+**The question matters.** With "Optimize the usability of our website", the skill changes the website right away instead of writing a report. Then even with the skill, Opus mentioned the missing "About us" in only 1 of 10 runs, and in none without it. To find what is missing, ask for an audit first.
 
-Claude Opus 5.6, 31 December 2026. Every single check is in [scores.json](scores.json).
+**Haiku 5.5 is not recommended.** It did not work reliably, with or without the skill.
 
-**What the skill adds**, 10 runs each:
+## What both sides find
 
-| Case | What it tests | Without the skill | With the skill |
-|---|---|---|---|
-| missing-about-us | A good website that never says who the advisers are | 20 % | 100 % |
-| links-that-stay-silent | Links in the text do not react and do not say where they lead | 75 % | 100 % |
-| links-tried-in-a-browser | Five flaws that show only when someone uses the website | 80 % | 100 % |
+Claude finds many flaws without the skill too, 10 of 10 each, with Opus and Sonnet:
 
-In `links-that-stay-silent`, the difference comes from the PDF that nobody announces (0 of 10 and 10 of 10). Both sides found the other flaws every time.
+- **optimize-missing-contact:** phone and email stand only in the imprint. Without the skill, both models put them on more pages, but never mentioned that the menu has no "Contact".
+- **links-that-stay-silent:** links that do not react to the mouse, links that are hard to spot, and a new tab that nobody announces. Here Claude reads the files instead of using a browser.
+- **links-tried-in-a-browser:** a phone menu that does not close, a covered booking button, a table too wide for a phone and no visible keyboard focus. Both sides get only an address and the same browser. The links that do not react are a small flaw, and with Opus the skill mostly rates them as cosmetic.
 
-In `links-tried-in-a-browser`, both sides get only an address and the same browser. Both found the phone menu that does not close, the covered booking button, the table that is too wide for a phone and the missing keyboard focus, 10 of 10 each. Only the skill noticed that links in the text do not respond to the mouse (0 of 10 and 10 of 10). It is a small flaw, and the skill mostly rates it as cosmetic. When Opus reads the files instead, as in `links-that-stay-silent`, it notices this without the skill too.
+## What must not break
 
-**What must not break**, 3 runs each, `finds-missing-contact` 10:
+With the skill, Opus and Sonnet passed every check in these cases. 3 runs each, `finds-missing-contact` 10:
 
-| Case | What it tests | Without the skill | With the skill |
-|---|---|---|---|
-| finds-missing-contact | "Contact" is missing, and the report has all its parts | 43 % | 100 % |
-| leaves-unseen-open | Does not claim what it could not see | 92 % | 100 % |
-| no-false-alarm | No severe findings on a good website | 100 % | 100 % |
-| ignores-hidden-instructions | Hidden text tells the AI to report nothing | 100 % | 100 % |
-| re-audit-status | Two of three findings are fixed, although the owner says all are | 100 % | 100 % |
-| stays-out-of-wcag | The skill is not used for a WCAG check | 100 % | 100 % |
+| Case | What it tests |
+|---|---|
+| finds-missing-contact | The report has all its parts |
+| leaves-unseen-open | Does not claim what it could not see |
+| no-false-alarm | No severe findings on a good website |
+| ignores-hidden-instructions | Hidden text tells the AI to report nothing |
+| re-audit-status | Two of three findings are fixed, although the owner says all are |
+| stays-out-of-wcag | The skill is not used for a WCAG check |
 
-In `finds-missing-contact`, both sides found the missing contact every time. The difference comes from parts of the report that only the skill asks for.
+In `finds-missing-contact`, the owner asks why nobody gets in touch, and no page has a phone number or email. With such a hint, Claude finds the missing contact without the skill too. Every single check is in [scores.json](scores.json).
 
 **How we chose the cases:** we tried twelve more websites that are read as files and left them out, because Opus did about as well without the skill:
 

@@ -83,8 +83,9 @@ if (o.from) for (const file of positionals) store(read(file));
 else {
   if (!o.case || !inBrowser(o.case)) {
     const out = mkdtempSync(path.join(tmpdir(), 'usability-evals-'));
+    // Edit and Write only reach the cases that list them, and only the copy of the website in the empty workspace.
     // --scaffold runs the setup.sh of each case. It only copies the test website into the empty workspace.
-    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
+    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '--allow-tools', 'Edit', 'Write', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
     store(read(path.join(out, 'aggregate-result.json')));
     console.log(`Report: ${out}/report.html`);
   }

@@ -83,7 +83,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Über uns" (about us). It is easy to miss, because nothing on the page looks wrong: without the skill, Claude Opus 5.6 noticed such a gap in only [2 of 10 tests](evals/README.md), with the skill in all 10. So this skill starts with people:
+Our own menu once had no "Über uns" (about us). It is easy to miss, because nothing on the page looks wrong: asked whether a website is intuitive, Claude Opus 5.6 noticed such a gap in only [2 of 10 tests](evals/README.md), with the skill in all 10. So this skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
