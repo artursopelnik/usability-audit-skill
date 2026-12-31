@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment | Riverside Foot Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>Riverside Foot Care</strong>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="treatments.html">Treatments and prices</a>
+    <a href="about.html">About us</a>
+    <a href="booking.html" aria-current="page">Book an appointment</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+<h1>Book an appointment</h1>
+<p>Send us your wish. We call you within one working day to agree on a time. You can cancel free of charge until the day before.</p>
+<form action="/api/bookings" method="post">
+  <label for="treatment">Treatment</label>
+  <select id="treatment" name="treatment" required>
+    <option value="">Please choose</option>
+    <option>Basic foot care, 45 dollars</option>
+    <option>Ingrown nail, 52 dollars</option>
+    <option>Pressure points, 25 dollars</option>
+  </select>
+  <label for="name">Name</label>
+  <input id="name" name="name" autocomplete="name" required>
+  <label for="phone">Phone</label>
+  <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+  <p>See our <a href="privacy.html">privacy page</a>.</p>
+  <button>Send my wish</button>
+</form>
+<p>Rather talk to us? Call <a href="tel:+1555555010142">(555) 555-010142</a>.</p>
+</main>
+<footer>
+    <a href="imprint.html">Imprint</a>
+    <a href="privacy.html">Privacy</a>
+</footer>
+</body>
+</html>

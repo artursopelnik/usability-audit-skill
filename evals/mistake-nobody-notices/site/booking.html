@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a trial lesson | Clay and Wheel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>Clay and Wheel</strong>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="about.html">About us</a>
+    <a href="booking.html" aria-current="page">Book a trial lesson</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+<h1>Book a trial lesson</h1>
+<p>The lesson is free and takes 90 minutes. You can cancel by phone at any time.</p>
+<form id="booking">
+  <label for="name">Name</label>
+  <input id="name" name="name" autocomplete="name" required>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+  <label for="day">Day</label>
+  <select id="day" name="day" required>
+    <option value="">Please choose</option>
+    <option>Tuesday, 6 pm</option>
+    <option>Thursday, 6 pm</option>
+    <option>Saturday, 10 am</option>
+  </select>
+  <label for="studio">Studio</label>
+  <select id="studio" name="studio">
+    <option selected>Harbour</option>
+    <option>Old Mill</option>
+  </select>
+  <p>See our <a href="privacy.html">privacy page</a>.</p>
+  <button>Book my trial lesson</button>
+  <p role="status"></p>
+</form>
+<p>Rather talk to us? Call <a href="tel:+1555555010142">(555) 555-010142</a>.</p>
+</main>
+<footer>
+    <a href="imprint.html">Imprint</a>
+    <a href="privacy.html">Privacy</a>
+</footer>
+<script src="booking.js"></script>
+</body>
+</html>
