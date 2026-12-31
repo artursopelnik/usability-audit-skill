@@ -150,6 +150,16 @@ Claude Opus 5.6 and Sonnet 5.6, see the [tests and results](evals/README.md). Ha
 
 </details>
 
+<details>
+<summary><b>How can I save tokens?</b></summary>
+
+The skill itself is small, up to about 11,000 tokens. Most of an audit goes into the pages and screenshots your agent reads. At the API prices of Claude Opus 5.6, an audit like the one [above](#install) costs roughly one US dollar. On a subscription it counts towards your limit instead.
+
+- Use Sonnet 5.6. It costs half as much per token and came close to Opus in [our tests](evals/README.md).
+- Name the pages or tasks that matter most to you. Fewer pages, fewer tokens.
+
+</details>
+
 ### What it can and cannot do
 
 <details>
