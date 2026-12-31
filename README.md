@@ -191,6 +191,13 @@ No. A component needs a user story: who uses it, on which page, and to get what 
 </details>
 
 <details>
+<summary><b>We build with a design system. What does it add?</b></summary>
+
+A check whether screens use your components correctly tells you if they follow the system. This skill tells you if people reach their goal with the finished screens. A screen can follow every rule and still confuse people, so you need both. It does not rate the design system itself, such as its documentation or how well AI agents can work with it.
+
+</details>
+
+<details>
 <summary><b>Does it check accessibility or loading speed?</b></summary>
 
 No, they have audits of their own.

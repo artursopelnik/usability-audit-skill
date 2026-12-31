@@ -45,11 +45,12 @@ In `finds-missing-contact`, the owner asks why nobody gets in touch, and no page
 
 Every single check is in [scores.json](scores.json).
 
-**How we chose the cases:** we tried twelve more websites that are read as files and left them out, because Opus did about as well without the skill:
+**How we chose the cases:** we tried thirteen more websites that are read as files and left them out, because Opus did about as well without the skill:
 
 - missing breadcrumbs (two websites)
 - an animation that is over before people scroll to it
 - labels closer to the wrong field, one colour with two meanings, times too small to tap
+- the same button in blue on one page and in red on the next (3 of 3, with and without the skill)
 - no word on how to cancel, no photos of finished work, no unit in a dose calculator
 - a shop, a museum and a vet practice with several flaws each
 
