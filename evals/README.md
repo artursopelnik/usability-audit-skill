@@ -63,6 +63,7 @@ node evals/run.mjs                    # all cases with the skill
 node evals/run.mjs --case <name>      # one case
 node evals/run.mjs --baseline         # also without the skill
 node evals/run.mjs --model <id>       # another model
+node evals/run.mjs --runs 3           # fewer runs, enough after a small change
 ```
 
 Nothing runs on its own. Before a release, `node evals/run.mjs --check` tells without AI which cases are out of date because the skill or the case changed.

@@ -4,6 +4,7 @@
 //   node evals/run.mjs --case <name>         one case
 //   node evals/run.mjs --baseline            also without the skill, to see what it adds
 //   node evals/run.mjs --model <id>          another model
+//   node evals/run.mjs --runs 3              fewer runs after a small change, the longer run before stays as longRun
 //   node evals/run.mjs --from <file> ...     store finished runs (aggregate-result.json)
 //   node evals/run.mjs --check               no AI, no cost: are the scores still up to date?
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -22,7 +23,7 @@ const JUDGE = 'claude-sonnet-5-6';
 /** Models never answer twice the same way, so a few missed checks are allowed. */
 const PASS = 0.8;
 
-const { values: o, positionals } = parseArgs({ allowPositionals: true, options: { check: { type: 'boolean' }, baseline: { type: 'boolean' }, from: { type: 'boolean' }, case: { type: 'string' }, model: { type: 'string', default: MAIN_MODEL } } });
+const { values: o, positionals } = parseArgs({ allowPositionals: true, options: { check: { type: 'boolean' }, baseline: { type: 'boolean' }, from: { type: 'boolean' }, case: { type: 'string' }, model: { type: 'string', default: MAIN_MODEL }, runs: { type: 'string' } } });
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' });
 const cases = readdirSync(path.join(root, 'evals'), { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'results').map((d) => d.name);
 
@@ -73,7 +74,11 @@ function store(r) {
     const model = (stored[o.model] ??= {});
     // Without the skill the result does not depend on it, so an earlier baseline stays valid.
     const without = c.arms.without?.length ? arm(c.arms.without) : model[c.name]?.without;
-    model[c.name] = { date: r.startedAt.slice(0, 10), claudeCode: r.claudeVersion ?? execFileSync('claude', ['--version'], { encoding: 'utf8' }).split(' ')[0], version: version(files, c.name), with: arm(c.arms.with), ...(without && { without }) };
+    const result = arm(c.arms.with);
+    // The numbers in the README come from the longer run, so a short one must not erase it.
+    const earlier = model[c.name]?.longRun ?? (model[c.name] && { date: model[c.name].date, version: model[c.name].version, ...model[c.name].with });
+    const longRun = earlier?.runs > result.runs ? earlier : undefined;
+    model[c.name] = { date: r.startedAt.slice(0, 10), claudeCode: r.claudeVersion ?? execFileSync('claude', ['--version'], { encoding: 'utf8' }).split(' ')[0], version: version(files, c.name), with: result, ...(without && { without }), ...(longRun && { longRun }) };
     console.log(`${c.name}: ${model[c.name].with.score}${without ? `, without the skill ${without.score}` : ''}`);
   }
   writeFileSync(scoresFile, `${JSON.stringify(stored, null, 2)}\n`);
@@ -88,9 +93,9 @@ else {
     const out = mkdtempSync(path.join(tmpdir(), 'usability-evals-'));
     // Edit and Write only reach the cases that list them, and only the copy of the website in the empty workspace.
     // --scaffold runs the setup.sh of each case. It only copies the test website into the empty workspace.
-    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '--allow-tools', 'Edit', 'Write', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
+    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '--allow-tools', 'Edit', 'Write', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), ...(o.runs ? ['--runs', o.runs] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
     store(read(path.join(out, 'aggregate-result.json')));
     console.log(`Report: ${out}/report.html`);
   }
-  for (const name of cases.filter((c) => inBrowser(c) && (!o.case || o.case === c))) store(await browserCase({ root, name, model: o.model, judge: JUDGE, baseline: o.baseline }));
+  for (const name of cases.filter((c) => inBrowser(c) && (!o.case || o.case === c))) store(await browserCase({ root, name, model: o.model, judge: JUDGE, baseline: o.baseline, runs: o.runs && Number(o.runs) }));
 }
