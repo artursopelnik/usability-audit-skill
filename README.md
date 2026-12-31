@@ -88,7 +88,7 @@ You see which findings are fixed, partly fixed or still open, and whether the ch
 
 ## Why it works
 
-Our own menu once had no "Kontakt" (contact). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) on small made-up websites, and in all 10 with the skill. The skill starts with people:
+Our own menu once had no "Kontakt" (contact). That is easy to miss, because nothing looks wrong. Asked to optimize a website, Claude Opus 5.6 noticed such a gap in [0 of 10 tests](evals/README.md) on a small made-up website, and in all 10 with the skill. The skill starts with people:
 
 1. **Understand the visitors.** Who comes, and what do they want to get done?
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
@@ -191,7 +191,7 @@ More answers, such as how to update or remove it or use your own branding, are i
 
 ## Tell us what it missed
 
-Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) (needs a GitHub account) and say which problem it overlooked or got wrong.
+Did you try it on a real website? [Open an issue](https://github.com/artursopelnik/usability-audit-skill/issues/new) (needs a GitHub account) and say what it overlooked or got wrong.
 
 Found a vulnerability? Report it via [GitHub private vulnerability reporting](https://github.com/artursopelnik/usability-audit-skill/security/advisories/new) or [me@artursopelnik.de](mailto:me@artursopelnik.de), not in a public issue.
 
