@@ -1,4 +1,4 @@
-![Animation in three steps. 1, understand the visitor: a woman with a phone just has a question. 2, try it like a visitor: she goes through the menu, but Kontakt (contact) is missing. 3, report what gets in the way: Kontakt is added to the menu, and she is happy.](docs/images/contact.gif)
+![Animation in three steps. 1, understand the visitor: a woman with a phone just has a question. 2, try it like a visitor: she goes through the menu, but Kontakt (contact) is missing. 3, report what gets in the way: Kontakt is added to the menu, and she is happy.](docs/images/missing-contact.gif)
 
 <h1 align="center">Usability Audit Skill</h1>
 
