@@ -175,6 +175,13 @@ No. It is an inspection by an AI agent and finds likely problems.
 </details>
 
 <details>
+<summary><b>Why does every new audit find something else?</b></summary>
+
+Two runs can find different things, just like two experts would. Each audit picks visitors, tasks and pages anew, and your fixes change the website too. You do not need to get to zero findings. If all tasks work without guessing and no finding has severity 3 or 4, stop and test with real people. To check only your fixes, ask for a re-audit.
+
+</details>
+
+<details>
 <summary><b>How does it know what my visitors look for?</b></summary>
 
 From you, if you tell it. Otherwise it is a guess by the AI model, and the skill makes it label such guesses as assumptions. What your customers really ask is always better.
