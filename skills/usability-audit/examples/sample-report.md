@@ -33,7 +33,7 @@
 
 ### A. Make the emergency number tappable
 
-<img src="images/emergency-marked.png" alt="Emergency page on a phone. Mark A is on the phone number in the header picture." width="360">
+[Marked screenshot: Emergency page on a phone. Mark A is on the phone number in the header picture.]
 
 - **Place:** Emergency page on the phone, header picture
 - **Observation:** The number is part of the picture. There is no text and no link.
@@ -46,7 +46,7 @@
 
 ### B. Name the contact page "Contact"
 
-<img src="images/menu-marked.png" alt="Open menu on a phone. Mark B is a dashed box with the word Contact next to Project start." width="360">
+[Marked screenshot: Open menu on a phone. Mark B is a dashed box with the word Contact next to Project start.]
 
 - **Place:** Main menu and footer, all pages
 - **Observation:** The menu says "Project start". The word "Contact" does not appear anywhere.

@@ -1,6 +1,6 @@
 {
   "name": "usability-audit",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Usability audit for websites and web apps: missing words, ISO 9241-110 interaction principles and evidence for every finding.",
   "author": {
     "name": "Artur Sopelnik",

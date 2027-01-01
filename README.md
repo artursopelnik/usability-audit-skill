@@ -43,7 +43,7 @@ Example output: two findings from an audit of an older version of our own websit
 - **A. Add "Kontakt" (contact) to the menu** (severity 3, major). People with a question have to guess.
 - **H. Improve the error page** (severity 1, cosmetic). The text is tiny, but the link home helps.
 
-**[Read a real report](skills/usability-audit/examples/real-report.md)** from a later audit: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a severity 4 and a missing word.
+**[Read a real report](docs/examples/real-report.md)** from a later audit: five findings, four of them fixed the same day. There is also a [made-up example](skills/usability-audit/examples/sample-report.md) with a [severity 4](docs/examples/images/emergency-marked.png) and a [missing word](docs/examples/images/menu-marked.png).
 
 Found something useful? A star helps others find it.
 

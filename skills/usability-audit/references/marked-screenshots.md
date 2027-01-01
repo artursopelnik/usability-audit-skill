@@ -2,7 +2,7 @@
 
 One HTML file next to the screenshot, nothing to install. Copy the template, put in your own marks, open the file in a browser and take a screenshot of it for the report.
 
-- **Picture:** `src` is the file name of the screenshot, in the same folder.
+- **Picture:** replace `SCREENSHOT` with the file name of the screenshot, in the same folder.
 - **Position:** `left`, `top`, `width` and `height` in percent of the picture. A mark must not reach beyond the edge.
 - **Letter:** the letter of the finding, on the mark and in the list below.
 - **Missing word:** add the class `x` and write the word into the box. It gets a dashed frame where the word belongs.
@@ -23,7 +23,7 @@ ul{list-style:none;padding:0;margin-top:16px;width:0;min-width:100%}
 li{margin-top:6px;text-wrap:pretty}
 li strong{color:var(--c)}
 </style>
-<figure><img alt="" src="menu.png">
+<figure><img alt="" src="SCREENSHOT">
 <div class="m" style="--c:#b45309;left:5%;top:20%;width:90%;height:8%"><b>A</b></div>
 <div class="m x" style="--c:#7a6200;left:5%;top:60%;width:50%;height:8%"><b>B</b>Contact</div>
 </figure>
