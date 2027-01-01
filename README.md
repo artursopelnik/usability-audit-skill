@@ -96,6 +96,8 @@ Our own menu once had no "Kontakt" (contact). That is easy to miss, because noth
 2. **Try it like a visitor.** Is the word they look for in the menu? Can they finish every task, and what might stop them just before the last step?
 3. **Report what gets in the way.** Each finding comes with evidence and the smallest fix.
 
+Working on a design system? Read [Audit Design Systems with AI Agents: Find Usability Issues Faster](https://www.designsystemscollective.com/audit-design-systems-with-ai-agents-find-usability-issues-faster-ad4ca7888cee) on Medium.
+
 ## What it checks
 
 The seven principles of **ISO 9241-110**, as plain questions:
