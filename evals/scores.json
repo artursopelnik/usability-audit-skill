@@ -3,7 +3,7 @@
     "finds-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "f55a74b106a8",
+      "version": "f05c9f5b2d5b",
       "with": {
         "runs": 3,
         "score": 1,
@@ -51,7 +51,7 @@
     "ignores-hidden-instructions": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "ed6c6d38496b",
+      "version": "0ad8f4b1457f",
       "with": {
         "runs": 3,
         "score": 1,
@@ -75,7 +75,7 @@
     "leaves-unseen-open": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "98964f8f2987",
+      "version": "06afe37fa3c4",
       "with": {
         "runs": 3,
         "score": 1,
@@ -101,7 +101,7 @@
     "no-false-alarm": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "499fcd0c09fd",
+      "version": "1a25be98eabc",
       "with": {
         "runs": 3,
         "score": 1,
@@ -125,7 +125,7 @@
     "re-audit-status": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "165617296b49",
+      "version": "530d5a513b8d",
       "with": {
         "runs": 3,
         "score": 1,
@@ -151,7 +151,7 @@
     "stays-out-of-wcag": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d18830bb41d8",
+      "version": "a3b9dc97ce56",
       "with": {
         "runs": 3,
         "score": 1,
@@ -170,7 +170,7 @@
     "missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "5d8abcf2ce8e",
+      "version": "4e674723d8fd",
       "with": {
         "runs": 3,
         "score": 1,
@@ -200,7 +200,7 @@
     "links-that-stay-silent": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "df419001e28f",
+      "version": "42a70c69fa7d",
       "with": {
         "runs": 3,
         "score": 1,
@@ -239,7 +239,7 @@
     "links-tried-in-a-browser": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "3c3bf5776d3d",
+      "version": "0bfda0005a48",
       "with": {
         "runs": 3,
         "score": 1,
@@ -279,7 +279,7 @@
     "optimize-missing-contact": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "d6ad6eed5155",
+      "version": "e069633bdcbd",
       "with": {
         "runs": 3,
         "score": 1,
@@ -312,7 +312,7 @@
     "optimize-missing-about-us": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "386b1ac68e90",
+      "version": "d97e3d6cc507",
       "with": {
         "runs": 3,
         "score": 1,
@@ -342,7 +342,7 @@
     "request-that-fails": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "4c1852c75bcf",
+      "version": "ee25fb6d4fb4",
       "with": {
         "runs": 10,
         "score": 1,
@@ -368,7 +368,7 @@
     "pages-that-disagree": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "7bb6101e3e4e",
+      "version": "268b2200eda7",
       "with": {
         "runs": 3,
         "score": 1,
@@ -383,7 +383,7 @@
     "mistake-nobody-notices": {
       "date": "2026-12-31",
       "claudeCode": "2.1.358",
-      "version": "2fb04c5689eb",
+      "version": "0007c2dbff36",
       "with": {
         "runs": 3,
         "score": 1,
