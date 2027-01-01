@@ -21,7 +21,7 @@ export async function browserCase({ root, name, model, judge, baseline, runs }) 
   const url = `http://127.0.0.1:${server.address().port}/`;
 
   const run = async (arm) => {
-    const events = await claude(['-p', spec.prompt.replace('{url}', url), '--model', model, '--mcp-config', PLAYWRIGHT, '--tools', 'Read,Glob,Grep,Skill', '--allowedTools', 'mcp__playwright,Read,Glob,Grep,Skill', '--max-budget-usd', '6', ...(arm === 'with' ? ['--plugin-dir', root] : [])]);
+    const events = await claude(['-p', spec.prompt.replace('{url}', url), '--model', model, '--mcp-config', PLAYWRIGHT, '--tools', 'Read,Glob,Grep,Skill', '--allowedTools', 'mcp__playwright,Read,Glob,Grep,Skill', '--max-budget-usd', '6', ...(arm === 'with' ? ['--plugin-dir', path.join(root, 'skills')] : [])]);
     const result = events.find((e) => e.type === 'result');
     if (!result || result.is_error) return { score: 0, graders: [], error: result?.result || 'no answer' };
     const graders = await judgeAnswer(spec.checks, result.result, judge);

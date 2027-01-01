@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "usability-audit",
-      "source": "./",
+      "source": "./skills",
       "description": "Usability audit for websites and web apps: missing words, ISO 9241-110 interaction principles and evidence for every finding."
     }
   ]

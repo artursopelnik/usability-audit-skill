@@ -9,7 +9,7 @@
 //   node evals/run.mjs --check               no AI, no cost: are the scores still up to date?
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
@@ -35,7 +35,7 @@ const filesOnDisk = () => {
   return files.map((f, i) => `${f} ${shas[i]}`);
 };
 /** Changes when the skill or this case changes. A new case does not make the others outdated. */
-const version = (files, name) => createHash('sha256').update(files.filter((f) => f.startsWith('skills/') || f.startsWith(`evals/${name}/`)).sort().join('\n')).digest('hex').slice(0, 12);
+const version = (files, name) => createHash('sha256').update(files.filter((f) => f.startsWith('skills/usability-audit/') || f.startsWith(`evals/${name}/`)).sort().join('\n')).digest('hex').slice(0, 12);
 
 const stored = existsSync(scoresFile) ? JSON.parse(readFileSync(scoresFile, 'utf8')) : {};
 
@@ -91,9 +91,13 @@ if (o.from) for (const file of positionals) store(read(file));
 else {
   if (!o.case || !inBrowser(o.case)) {
     const out = mkdtempSync(path.join(tmpdir(), 'usability-evals-'));
+    // The plugin is only the folder skills, so that it contains no scripts or websites. The eval command looks for the cases inside the plugin.
+    const plugin = mkdtempSync(path.join(tmpdir(), 'usability-plugin-'));
+    cpSync(path.join(root, 'skills'), plugin, { recursive: true });
+    cpSync(path.join(root, 'evals'), path.join(plugin, 'evals'), { recursive: true });
     // Edit and Write only reach the cases that list them, and only the copy of the website in the empty workspace.
     // --scaffold runs the setup.sh of each case. It only copies the test website into the empty workspace.
-    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '--allow-tools', 'Edit', 'Write', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), ...(o.runs ? ['--runs', o.runs] : []), '--no-publish', '--output-dir', out], { cwd: root, stdio: 'inherit' });
+    spawnSync('claude', ['plugin', 'eval', '.', '--trust-plugin', '--scaffold', '--allow-tools', 'Edit', 'Write', '-j', '6', '--model', o.model, '--judge-model', JUDGE, '--ablation', o.baseline ? 'with-without' : 'none', ...(o.case ? ['--case', o.case] : []), ...(o.runs ? ['--runs', o.runs] : []), '--no-publish', '--output-dir', out], { cwd: plugin, stdio: 'inherit' });
     store(read(path.join(out, 'aggregate-result.json')));
     console.log(`Report: ${out}/report.html`);
   }

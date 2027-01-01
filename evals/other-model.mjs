@@ -73,7 +73,7 @@ async function runAll() {
   await inParallel(open.slice(1), jobs, work);
   if (!existsSync(dir)) stop('Nothing was saved.');
   const version = spawnSync(command[0], ['--version'], { encoding: 'utf8', timeout: 20_000 }).stdout?.trim().split('\n').at(-1);
-  const skill = JSON.parse(readFileSync(path.join(root, '.claude-plugin/plugin.json'), 'utf8')).version;
+  const skill = JSON.parse(readFileSync(path.join(root, 'skills/.claude-plugin/plugin.json'), 'utf8')).version;
   writeFileSync(path.join(dir, 'info.json'), `${JSON.stringify({ model: o.name, agent: clean(o.agent), agentVersion: version || 'unknown', skill, date: new Date().toISOString().slice(0, 10) }, null, 2)}\n`);
   console.log(`\nAnswers: ${path.relative(process.cwd(), dir)}\nPlease read them before you share them. They must not contain anything personal.`);
   if (failed) stop(`${failed} runs failed. Start the same command again to repeat only those.`);
