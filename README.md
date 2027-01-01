@@ -4,7 +4,8 @@
 
 <p align="center">
   <b>Is your website intuitive? Can people find their way without guessing?</b><br>
-  A skill for AI agents that starts with your visitors, not with a checklist.
+  A skill for AI agents that starts with your visitors, not with a checklist.<br>
+  Free and open source. Install it with one command, then ask in your own words.
 </p>
 
 <p align="center">
@@ -13,7 +14,6 @@
   <a href="#usage">Usage</a> &bull;
   <a href="#why-it-works">Why it works</a> &bull;
   <a href="#what-it-checks">What it checks</a> &bull;
-  <a href="#severity">Severity</a> &bull;
   <a href="#faq">FAQ</a>
 </p>
 
@@ -49,13 +49,13 @@ Example output: two findings from an audit of an older version of our own websit
 
 It works in Claude Code, Cursor, Codex and other agents that support skills. Your agent needs a browser tool, such as [Playwright MCP](https://github.com/microsoft/playwright-mcp). Not sure? Ask it to open a page and take a screenshot.
 
-Run this in your terminal:
+**Best for most people**, because it works for all supported agents. Run it in your terminal:
 
 ```bash
 npx skills add artursopelnik/usability-audit-skill
 ```
 
-Or type this in Claude Code (2.1.275 or later) to install it as a plugin:
+**Only in Claude Code** (2.1.275 or later), you can install it as a plugin instead. You need one of the two, not both:
 
 ```
 /plugin install usability-audit --marketplace artursopelnik/usability-audit-skill
@@ -110,21 +110,6 @@ Based on the interaction principles of ISO 9241-110 and human-centred design (IS
 
 **Nielsen's ten heuristics** are mapped to them. Forms and dashboards get extra questions inspired by **Shneiderman** and **Gerhardt-Powals**, shops get our own. A few questions go back to **Fogg**, **Tognazzini** and the **Gestalt** principles.
 
-## Severity
-
-Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and H is a 1.
-
-Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money or rights, or cannot be undone, a 1 or 2 goes up one level.
-
-| Severity | Meaning |
-|---|---|
-| 🔴 4 prevents the task | People do not get past it |
-| 🟠 3 major | They get past it only by guessing or with a detour, and it keeps coming back |
-| 🟡 2 minor | It slows a task down once, or it blocks something that is not one of the tasks |
-| ⚪ 1 cosmetic | People notice it, but it holds nobody up |
-
-It is an estimate. What to fix first is up to whoever knows the business.
-
 ## FAQ
 
 ### Before you try it
@@ -157,6 +142,24 @@ The skill itself is small, up to about 11,000 tokens. Most of an audit goes into
 
 - Use Sonnet 5.6. It costs half as much per token and came close to Opus in [our tests](evals/README.md).
 - Name the pages or tasks that matter most to you. Fewer pages, fewer tokens.
+
+</details>
+
+<details>
+<summary><b>What do the severity numbers mean?</b></summary>
+
+Every finding gets a severity from 1 to 4. In the [example above](#what-you-get), A is a 3 and H is a 1.
+
+Severity follows three questions: does it get in the way of a task, can people get past it on their own, and does it keep coming back? If a mistake can cost health, money or rights, or cannot be undone, a 1 or 2 goes up one level.
+
+| Severity | Meaning |
+|---|---|
+| 🔴 4 prevents the task | People do not get past it |
+| 🟠 3 major | They get past it only by guessing or with a detour, and it keeps coming back |
+| 🟡 2 minor | It slows a task down once, or it blocks something that is not one of the tasks |
+| ⚪ 1 cosmetic | People notice it, but it holds nobody up |
+
+It is an estimate. What to fix first is up to whoever knows the business.
 
 </details>
 
