@@ -45,7 +45,7 @@ In `finds-missing-contact`, the owner asks why nobody gets in touch, and no page
 
 Every single check is in [scores.json](scores.json).
 
-**How we chose the cases:** we tried thirteen more websites that are read as files and left them out, because Opus did about as well without the skill:
+**How we chose the cases:** we tried fifteen more websites that are read as files and left them out, because Opus did about as well without the skill:
 
 - missing breadcrumbs (two websites)
 - an animation that is over before people scroll to it
@@ -53,6 +53,7 @@ Every single check is in [scores.json](scores.json).
 - the same button in blue on one page and in red on the next (3 of 3, with and without the skill)
 - no word on how to cancel, no photos of finished work, no unit in a dose calculator
 - a shop, a museum and a vet practice with several flaws each
+- the GitHub page of an app with the download near the end and two unexplained files, and an app website without a price, a supported system or a screenshot (5 runs each)
 
 In one of them, Opus noticed pages without a next step more often without the skill (10 of 10, with the skill 8 of 10). Most of these had only 3 runs. Five are in [an earlier commit](https://github.com/artursopelnik/usability-audit-skill/tree/591221c/evals). The numbers in the first table come from new runs after the choice.
 
