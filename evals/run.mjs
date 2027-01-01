@@ -14,18 +14,18 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { browserCase } from './browser.mjs';
+import { JUDGE } from './judge.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const scoresFile = path.join(root, 'evals/scores.json');
 /** The model that --check looks at. */
 const MAIN_MODEL = 'claude-opus-5-6';
-const JUDGE = 'claude-sonnet-5-6';
 /** Models never answer twice the same way, so a few missed checks are allowed. */
 const PASS = 0.8;
 
 const { values: o, positionals } = parseArgs({ allowPositionals: true, options: { check: { type: 'boolean' }, baseline: { type: 'boolean' }, from: { type: 'boolean' }, case: { type: 'string' }, model: { type: 'string', default: MAIN_MODEL }, runs: { type: 'string' } } });
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' });
-const cases = readdirSync(path.join(root, 'evals'), { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== 'results').map((d) => d.name);
+const cases = readdirSync(path.join(root, 'evals'), { withFileTypes: true }).filter((d) => d.isDirectory() && !['results', 'other-models'].includes(d.name)).map((d) => d.name);
 
 /** Path and content of every file that matters: committed (HEAD) or as it is on disk. */
 const filesInHead = () => git('ls-tree', '-r', 'HEAD', '--', 'skills', 'evals').split('\n').filter(Boolean).map((l) => l.replace(/^\S+ \S+ (\S+)\t(.*)$/, '$2 $1'));

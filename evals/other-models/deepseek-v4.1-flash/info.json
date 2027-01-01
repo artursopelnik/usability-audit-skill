@@ -1,0 +1,7 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "agent": "opencode run -m opencode/deepseek-v4.1-flash-free {prompt}",
+  "agentVersion": "1.19.6",
+  "skill": "1.5.1",
+  "date": "2027-01-01"
+}

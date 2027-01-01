@@ -133,7 +133,7 @@ Yes. Ask in your language, and the report comes in it. The website can be in ano
 <details>
 <summary><b>Which model was it tested with?</b></summary>
 
-Claude Opus 5.6 and Sonnet 5.6, see the [tests and results](evals/README.md). Haiku 5.5 did not work reliably, with or without the skill, so we do not recommend it. Other models may find more, less or something else.
+Claude Opus 5.6 and Sonnet 5.6, see the [tests and results](evals/README.md). Haiku 5.5 did not work reliably, with or without the skill, so we do not recommend it. Other models may find more, less or something else. Do you use one? [Test it with one command](evals/other-models/README.md) and send us the answers.
 
 </details>
 

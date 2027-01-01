@@ -19,6 +19,8 @@ For "Contact" and "About us", the order was "Optimize the usability of our websi
 
 **Haiku 5.5 is not recommended.** It did not work reliably, with or without the skill.
 
+**Do you use another model?** Run three of these websites with Qwen, GPT, Gemini or any other, [one command and a pull request](other-models/README.md). First results are there too.
+
 ## What both sides find
 
 Claude finds many flaws without the skill too, 10 of 10 each, with Opus and Sonnet:

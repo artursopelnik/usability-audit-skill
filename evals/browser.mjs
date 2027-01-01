@@ -1,32 +1,12 @@
 // Runs one case in a real browser. "claude plugin eval" locks browsers out, so this starts Claude Code itself,
 // with the same browser tool (Playwright) with and without the skill. Called by run.mjs.
-import { spawn } from 'node:child_process';
-import { existsSync, mkdtempSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
-import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { claude, judgeAnswer } from './judge.mjs';
 
 const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript' };
 const PLAYWRIGHT = JSON.stringify({ mcpServers: { playwright: { command: 'npx', args: ['-y', '@playwright/mcp@0.0.88', '--headless', '--isolated'] } } });
-// No personal settings, no other tools, an empty folder.
-const CLEAN = ['--setting-sources', '', '--strict-mcp-config', '--permission-mode', 'dontAsk', '--no-session-persistence', '--output-format', 'stream-json', '--verbose'];
-
-const claude = (args) =>
-  new Promise((done) => {
-    const child = spawn('claude', [...args, ...CLEAN], { cwd: mkdtempSync(path.join(tmpdir(), 'usability-evals-')), stdio: ['ignore', 'pipe', 'inherit'] });
-    const timer = setTimeout(() => child.kill(), 12 * 60_000);
-    let out = '';
-    child.stdout.on('data', (d) => (out += d));
-    child.on('close', () => {
-      clearTimeout(timer);
-      try {
-        done(out.trim().split('\n').map((l) => JSON.parse(l)));
-      } catch {
-        done([]);
-      }
-    });
-  });
-
 /** Returns the same shape as aggregate-result.json from "claude plugin eval". */
 export async function browserCase({ root, name, model, judge, baseline, runs }) {
   const dir = path.join(root, 'evals', name);
@@ -44,15 +24,8 @@ export async function browserCase({ root, name, model, judge, baseline, runs }) 
     const events = await claude(['-p', spec.prompt.replace('{url}', url), '--model', model, '--mcp-config', PLAYWRIGHT, '--tools', 'Read,Glob,Grep,Skill', '--allowedTools', 'mcp__playwright,Read,Glob,Grep,Skill', '--max-budget-usd', '6', ...(arm === 'with' ? ['--plugin-dir', root] : [])]);
     const result = events.find((e) => e.type === 'result');
     if (!result || result.is_error) return { score: 0, graders: [], error: result?.result || 'no answer' };
-    const verdict = await claude(['-p', `Judge the answer of an assistant against fixed checks. Reply only with JSON: {"check-name": true or false, ...}. true means PASS. If a check is not clearly met, it is false.\n\nChecks:\n${JSON.stringify(spec.checks, null, 1)}\n\nAnswer to judge:\n<answer>\n${result.result}\n</answer>`, '--model', judge, '--mcp-config', '{"mcpServers":{}}', '--tools', '']);
-    const text = verdict.find((e) => e.type === 'result')?.result ?? '';
-    let marks;
-    try {
-      marks = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
-    } catch {
-      return { score: 0, graders: [], error: 'the judge gave no readable answer' };
-    }
-    const graders = Object.keys(spec.checks).map((c) => ({ name: c, passed: marks[c] === true }));
+    const graders = await judgeAnswer(spec.checks, result.result, judge);
+    if (!graders) return { score: 0, graders: [], error: 'the judge gave no readable answer' };
     console.log(`  ${name} [${arm}]: ${graders.filter((g) => !g.passed).map((g) => `missed ${g.name}`).join(', ') || 'all checks passed'}`);
     return { score: graders.filter((g) => g.passed).length / graders.length, graders, error: null };
   };

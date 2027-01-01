@@ -1,0 +1,16 @@
+I'll start by reading the skill's instructions.
+I've read the skill and all seven pages plus the stylesheet. Now I'll record my audit findings before touching anything, then make the changes that don't need owner input.
+I ran the audit from the site's code first (no browser was available here, so real hover/keyboard checks and phone-width rendering remain open), then changed what needed no input from you. Files touched: new `site/contact.html`; `index.html`, `services.html`, `projects.html`, `about.html`, `quote.html`, `imprint.html`, `privacy.html`; `style.css` unchanged.
+
+| Finding | Whom it slows | Status |
+|---|---|---|
+| **A. "Contact" missing from the menu; phone and email only as plain text on "Imprint"** (severity 3, missing word; expected word from my estimate — no visitor data or search terms were supplied — confirmed by walking the task: no page outside `imprint.html` gave a phone number or email) | anyone with a question or a leak who wants to call or write, not order a quote | **changed** — new `contact.html` (phone, email, address, quote route); "Contact" added to the menu on all 8 pages; tap-to-call `tel:` and `mailto:` links added to every footer, the home hero, Services, quote page and About; number on Imprint is now clickable. "Imprint" stays as the legal notice |
+| **B. Quote form sends nowhere and confirms nothing** (severity 4; read in code: `action="#"`, no script, no thank-you text anywhere) | everyone requesting a quote — the request is lost | **needs you** — tell me which inbox should receive requests (or which form service you prefer) and I will wire the form and add a confirmation; then submit one test enquiry to verify it arrives |
+| **C. Quote form didn't say what to write, that all fields are required, or what happens to the data** (severity 2) | homeowners at the submit step | **changed** — "All fields are required.", an example hint for "What should we do?", taller text area, and a privacy sentence with link next to the submit button |
+| **D. No proof or practical facts to choose a roofer: Projects has two text-only entries, About is one sentence, no reviews, no opening hours, no emergency note, no price guidance beyond "from 120 euros"** (severity 2) | homeowners comparing two or three roofers | **needs you** — supply 2–3 project photos, a team photo, 2–3 reviews with their source, opening hours, whether you take emergency leaks, and any price facts you are willing to publish |
+| **E. "About us" was a dead end with no next step** (severity 2) | visitors checking who is behind the company | **changed** — added projects/contact links and a "Request a quote" button |
+| **F. Company name in the header was not a link home** (severity 1) | visitors on inner pages clicking the name out of habit | **changed** on all pages |
+
+Result: 4 of 6 changed; B and D need you, and B is the one costing you quote requests today. The full seven-principles report is available if you want it — short version: the menu was already consistent with a current-page marker, focus/hover styles and short scannable text were in place, and there were no pop-ups or moving elements.
+
+**One question:** which email address should receive the quote requests from the form, and may I connect it to a form service and add a "Thank you" confirmation page?
