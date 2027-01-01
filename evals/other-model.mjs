@@ -69,7 +69,7 @@ async function runAll() {
   };
   // The first one alone: a wrong model name or a missing login shows at once, not 18 times.
   if (open.length) await work(open[0]);
-  if (failed) stop('The first run failed, so the others were not started. Check the command, the model name and the login of your agent.');
+  if (failed) stop('The first run failed, so the others were not started. Check the command, the model name, the login and the usage limit of your agent.');
   await inParallel(open.slice(1), jobs, work);
   if (!existsSync(dir)) stop('Nothing was saved.');
   const version = spawnSync(command[0], ['--version'], { encoding: 'utf8', timeout: 20_000 }).stdout?.trim().split('\n').at(-1);

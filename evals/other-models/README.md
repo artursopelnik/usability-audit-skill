@@ -32,6 +32,7 @@ The script runs three small made-up websites, three times with the skill and thr
 - **Try it first:** add `--case optimize-missing-contact --runs 1` for two answers. Even that helps us.
 - **Faster:** add `--jobs 3` if the model does not run on your own computer.
 - **Stopped halfway?** Start the same command again. It only does what is missing.
+- **No answer for a long time?** Your usage limit may be reached. OpenCode then waits without a message, and the script gives up after 20 minutes. Free models reach their limit quickly.
 
 Every run gets an empty temporary folder with a copy of the test website. Your agent still runs with the rights you give it.
 
