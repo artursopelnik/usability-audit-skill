@@ -170,6 +170,13 @@ It is an estimate. What to fix first is up to whoever knows the business.
 ### What it can and cannot do
 
 <details>
+<summary><b>Is it a complete UX audit?</b></summary>
+
+No. It looks at usability: can people find what they need and finish their task? Product goals and conversion are not its focus. For those, try the [ux-audit-skill by Andrii Hubanov](https://github.com/andhubanov/ux-audit-skill). The two complement each other, but even together they do not replace a UX audit by humans.
+
+</details>
+
+<details>
 <summary><b>Does it replace a test with real users?</b></summary>
 
 No. It is an inspection by an AI agent and finds likely problems.
